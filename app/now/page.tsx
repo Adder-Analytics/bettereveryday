@@ -78,6 +78,32 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              Council tax and electricity behind, four other debts whose
+              minimums come to £222 a month, £166 left after essentials, and a
+              card company that texts every day, so it&rsquo;s the one getting
+              paid.{" "}
+              <Link
+                href="/budget"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Can&rsquo;t pay everyone
+              </Link>{" "}
+              writes the income and spending statement creditors ask for,{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                pays the debts that can cost you your home or liberty first and
+                shares the rest by what each is owed
+              </span>
+              , and drafts a letter to each. Several tools that said
+              &ldquo;attach a statement&rdquo; now hand off to it. A new{" "}
+              <Link
+                href="/writing/the-loudest-creditor"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               £640 behind on gas and electricity, a baby of 14 months, and a
               letter saying pay £160 a month or they&rsquo;ll fit a
               prepayment meter, a month before the price cap rises about a
@@ -151,32 +177,6 @@ export default function Now() {
                 essay
               </Link>{" "}
               and a new model, the Peak-End Rule, go with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A strip wash at the sink because the bath is impossible, two falls
-              last winter, two trips a night along the wall to the toilet, and
-              the answer to every question on the form: &ldquo;I manage.&rdquo;{" "}
-              <Link
-                href="/attendance"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Attendance Allowance
-              </Link>{" "}
-              asks what happens instead of how someone is, reads which rate that
-              points to, and drafts each answer for the form in the words that
-              count:{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                £114.60 a week, and with the Pension Credit it opens, about
-                £10,400 a year
-              </span>
-              . It dates the claim from today&rsquo;s call for the form. A new{" "}
-              <Link
-                href="/writing/what-i-manage-means"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              and a new model, Response Shift, go with it.
             </li>
           </ul>
         </section>

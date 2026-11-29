@@ -630,9 +630,9 @@ function Handoffs({ inp, read }: { inp: BailiffInputs; read: BailiffRead }) {
     note: "Check it before you pay into an account it gives. Ring the council or court on a number you find yourself.",
   });
   list.push({
-    href: withSubject("/debts", inp.what),
+    href: withSubject("/budget", inp.what),
     label: "Other debts as well?",
-    note: "Council tax and fines come first, because of what can follow. Put the rest side by side.",
+    note: "Council tax and fines come first, because of what can follow. This shares what's left fairly and writes the statement for your offer.",
   });
   return (
     <div className="mt-5 pt-5 border-t border-[var(--border)]">

@@ -743,9 +743,9 @@ function Handoffs({ inp, read }: { inp: RepairInputs; read: RepairRead }) {
     });
   if (read.rentBehind)
     list.push({
-      href: withSubject("/debts", inp.what),
+      href: withSubject("/budget", inp.what),
       label: "Behind on the rent and other things?",
-      note: "Rent comes first. See which of the rest to pay first.",
+      note: "Rent comes first. This shares what's left fairly between the rest and writes the statement.",
     });
   list.push(
     {

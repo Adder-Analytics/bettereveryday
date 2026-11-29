@@ -4055,6 +4055,50 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/energy">tool for this</a> on the site. You say how you pay, where you are and who lives with you. It flags the rules that protect your home, sizes the plan, lists the winter money you may be missing (the Warm Home Discount, Cold Weather Payments, the Debt Relief Scheme), and writes the letter. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-loudest-creditor",
+    title: "The Loudest Creditor",
+    date: "2026-11-29",
+    excerpt:
+      "When there isn't enough to go round, the money goes to whoever texted last. The council, which has gone quiet, gets nothing, and it's the one that can make the whole year due and send bailiffs. On scarcity, balance-matching, and why debts should be paid by consequence and then shared by a rule both sides can check.",
+    readTime: 5,
+    tags: ["decisions", "finance"],
+    content: `<p>Sam has about £166 a month left after rent, food, energy and the rest. Against that: two missed council tax instalments, £300 behind on electricity, and a card, a loan, an overdraft and a catalogue whose minimums add up to £222. The card company texts most days. So the card gets paid, a bit goes to the loan when it rings, and the council, which sent one reminder in October and has been quiet since, gets nothing.</p>
+
+<p>It feels like triage. It's the order that does the most damage.</p>
+
+<h2>Attention goes where the noise is</h2>
+
+<p>Sendhil Mullainathan and Eldar Shafir argue in <em>Scarcity</em> (2013) that being short of money changes how attention works. It narrows onto whatever is pressing right now. In lab games run by Anuj Shah, Mullainathan and Shafir, players given a tight budget concentrated harder on each round and borrowed from future rounds at punishing rates. Players with plenty hardly borrowed at all. Nobody was foolish; the present was simply louder than the arithmetic.</p>
+
+<p>A creditor who phones every day sits right in the middle of that narrowed attention. A council that sends one letter and waits doesn't. But in England, a council tax instalment left unpaid after the reminder can make the rest of the year due at once, then come court costs, bailiffs and deductions from wages or benefits. The quiet creditor is the dangerous one.</p>
+
+<p>Even without the noise, people don't split money well. John Gathergood, Neale Mahoney, Neil Stewart and Jörg Weber followed 1.4 million UK cardholders with two cards. Paying the minimums and putting the rest on the costlier card would have sent almost all of the extra there. People sent about half, roughly in line with each card's share of the balance, whatever the rates. When there isn't enough to go round, that instinct ends up spreading payments by habit, pressure or size. None of those is consequence.</p>
+
+<h2>Two rules instead of one feeling</h2>
+
+<p>Debt advisers use two rules, and they're worth borrowing.</p>
+
+<p><strong>First, by consequence.</strong> Priority debts are the ones whose creditors can take something you can't do without: rent and mortgage arrears (the home), council tax and court fines (bailiffs, deductions, in the end prison), child maintenance, gas and electricity (a prepayment meter), tax owed to HMRC, hire purchase on a car you need for work. They're paid first, whoever is shouting. A credit card can go to court for a judgment, but it can't take your home or liberty without a great deal more.</p>
+
+<p><strong>Then, by share.</strong> Whatever is left goes to everyone else in proportion to what each is owed. Owe the card 47% of your non-priority total and the card gets 47% of what's left. It isn't generous, but it's checkable. No lender can say you're favouring another. The one that phones most gets the same share as the one that doesn't. And because lenders recognise the split when it comes with an income and spending statement, it usually holds.</p>
+
+<p>For Sam, that's £96 to the council and £40 to the electricity supplier, then £30 shared four ways: £14.09 to the card, £10.57 to the loan, £3.52 to the overdraft, £2.05 to the catalogue. It looks small against £222 of minimums. It's every pound there is, written down so anyone can check it.</p>
+
+<h2>The sheet is the first number</h2>
+
+<p>Every arrears letter opens with the creditor's number, and every minimum payment is one too. The statement is yours: income, essential spending, what's left, and where it goes. Sent first, with a letter to each creditor on the same day, it becomes the number they respond to. Without it, each creditor sets its own number and the loudest one wins.</p>
+
+<p>The sheet also tells you things you'd rather not see. At £14 a month the card would take fourteen years. A plan that long rarely lasts, and that's a signal, not a failure. It's when a free adviser (National Debtline, StepChange, Citizens Advice) looks at whether a formal solution would end it sooner. In England and Wales a Debt Relief Order, for people with very little left each month and limited assets, writes most debts off after a year with no fee.</p>
+
+<h2>When something frees up</h2>
+
+<p>Sam's council tax arrears clear in five months. Then £96 a month frees up, and the same rule says where it goes: a new statement, a bigger share for everyone. Even the good news gets shared out by rule, not by who rang last.</p>
+
+<p>The line to keep: <em>Pay by consequence, not by who's loudest. Then the same share to everyone else.</em></p>
+
+<p>There's a <a href="/budget">tool for this</a> on the site. You put in what comes in and what has to go out, weekly or monthly, and what you owe. It writes the statement, puts the priority debts first, shares the rest by what each is owed, and drafts a letter to each creditor. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

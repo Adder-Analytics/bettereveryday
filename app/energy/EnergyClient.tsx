@@ -597,9 +597,9 @@ function Handoffs({ inp, read }: { inp: EnInputs; read: EnRead }) {
   ];
   if (read.status !== "worried" && read.status !== "ni")
     list.push({
-      href: withSubject("/debts", subject),
+      href: withSubject("/budget", subject),
       label: "Other debts as well?",
-      note: "Energy and council tax come before cards and loans, because of what can follow. Put them side by side.",
+      note: "Energy and council tax come before cards and loans, because of what can follow. This writes the income and spending statement the letter needs.",
     });
   if (read.pension)
     list.push({

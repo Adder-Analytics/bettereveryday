@@ -504,7 +504,7 @@ export function enLetters(inp: EnInputs, read: EnRead, today = todayISO()): EnLe
     out.push({
       id: "plan",
       title: read.status === "warrant" ? "To the supplier: no meter, a plan instead" : "To the supplier: the plan you can keep",
-      note: "Email it if you can, so there's a dated copy. Attach an income and spending sheet; a free debt adviser can make one in the standard format suppliers accept.",
+      note: "Email it if you can, so there's a dated copy. Attach an income and spending sheet: the Can't pay everyone tool on this site (/budget) makes one, or a free debt adviser can make the official version suppliers accept.",
       text: `${opening(inp, dated)}\n\nI'm writing about the arrears${owedText} on my account. I want to pay them, at a rate I can keep up.\n\n${offer} Under your licence conditions you must take my ability to pay into account when agreeing a repayment arrangement. Please confirm the plan in writing, and put any further collection action on hold while you consider it.${
         read.status === "warrant"
           ? `\n\nI do not agree to a prepayment meter being installed, or a smart meter being switched to prepayment mode.${

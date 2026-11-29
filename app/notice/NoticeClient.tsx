@@ -760,9 +760,9 @@ function Handoffs({ inp, read }: { inp: NoticeInputs; read: NoticeRead }) {
   const list: Handoff[] = [];
   if (read.arrears || inp.grounds.some((id) => GROUNDS.find((g) => g.id === id)?.arrears))
     list.push({
-      href: withSubject("/debts", inp.what),
+      href: withSubject("/budget", inp.what),
       label: "Other debts too?",
-      note: "Rent comes first. See which of the rest to pay first, and what's a priority debt.",
+      note: "Rent comes first. This shares what's left fairly between the rest and writes the statement.",
     });
   list.push(
     {

@@ -723,9 +723,9 @@ function Handoffs({ inp, read }: { inp: CtInputs; read: CtRead }) {
     });
   if (read.status !== "check" && read.status !== "elsewhere")
     list.push({
-      href: withSubject("/debts", subject),
+      href: withSubject("/budget", subject),
       label: "Other debts as well?",
-      note: "Council tax comes before cards and loans, because of what can follow. Put the rest side by side.",
+      note: "Council tax comes before cards and loans, because of what can follow. This shares what's left fairly and writes the statement the council will ask for.",
     });
   if (inp.lowIncome === "yes")
     list.push({
