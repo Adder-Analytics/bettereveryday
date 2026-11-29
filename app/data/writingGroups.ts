@@ -86,6 +86,7 @@ const essayGroups: EssayGroup[] = [
       "when-silence-is-the-worst-answer",
       "whose-delay-was-it",
       "the-first-number-on-the-table",
+      "the-loudest-creditor",
       "what-is-the-small-ask-worth-to-them",
       "the-fee-schedule-is-a-clock",
       "not-how-much-it-went-up",

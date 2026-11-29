@@ -723,9 +723,9 @@ function Handoffs({ inp }: { inp: SpeedingInputs }) {
       note: "Bus lanes, yellow boxes and parking are a different system, with no points.",
     },
     {
-      href: withSubject("/debts", inp.what),
+      href: withSubject("/budget", inp.what),
       label: "Can't pay a court fine at once?",
-      note: "Ask the court for time to pay, then see where it fits with what else you owe.",
+      note: "Ask the court for time to pay. A fine is a priority debt; this shows where it fits with what else you owe.",
     },
   ];
   return (

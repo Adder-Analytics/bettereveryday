@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "carers", "lpa", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "carers", "lpa", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -379,6 +379,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "cover",
             note: "The same checkout usually offers cover on it next. Decide whether that loss is one to insure or one to carry.",
+          },
+        },
+      },
+      {
+        id: "budget",
+        label: "I can't pay everyone I owe, and I don't know who to pay first.",
+        detail: "Rent or council tax behind as well as cards and loans, the minimums add up to more than there is, and the loudest one is getting paid.",
+        rec: {
+          toolId: "budget",
+          because:
+            "Pay by consequence, not by who phones most: the debts that can cost you your home, supply, car or liberty come first. What's left goes to everyone else in proportion to what each is owed, which is the split creditors recognise. It writes the income and spending statement they ask for, the offer to each, and the letters.",
+          then: {
+            toolId: "debts",
+            note: "Once you can cover every minimum again, this says where the extra should go.",
           },
         },
       },
@@ -740,8 +754,8 @@ const nodes: Record<string, TriageNode> = {
           because:
             "Check one date before you check the total. Energy used more than 12 months before the bill usually can't be charged at all, unless you blocked the meter being read. Split the bill at that date, dispute the old part, and ask for the rest spread over as long as it took to build up.",
           then: {
-            toolId: "debts",
-            note: "If it sits beside other debts, put the plan in with them and decide which to pay first.",
+            toolId: "budget",
+            note: "If it sits beside other debts, put the plan in with them: priority bills first, then a fair share to the rest.",
           },
         },
       },
@@ -754,8 +768,8 @@ const nodes: Record<string, TriageNode> = {
           because:
             "Suppliers have to take what you can afford into account, so the first written offer usually sets the plan. Some homes (a child under 2, everyone over 75 with no support, a medical need for power, a serious illness) mustn't have a meter forced in at all. It flags which rules cover you, the winter money you may be missing, and writes the letter.",
           then: {
-            toolId: "debts",
-            note: "If energy sits beside other debts, put them side by side and pay the ones with the worst consequences first.",
+            toolId: "budget",
+            note: "If energy sits beside other debts, write the income and spending statement the letter needs, and pay the ones with the worst consequences first.",
           },
         },
       },
@@ -908,8 +922,8 @@ const nodes: Record<string, TriageNode> = {
           because:
             "One missed instalment, left seven days past the reminder, can make the rest of the year due at once, and then come court costs and bailiffs. It dates the step that keeps your instalments, shows what the next one adds, checks the bill for a discount you're missing, and writes the letter.",
           then: {
-            toolId: "debts",
-            note: "If there are other debts too, council tax comes first; put the rest side by side.",
+            toolId: "budget",
+            note: "If there are other debts too, council tax comes first; this shares what's left fairly between the rest and writes the statement.",
           },
         },
       },
@@ -922,8 +936,8 @@ const nodes: Record<string, TriageNode> = {
           because:
             "The return and the money run on separate clocks, and waiting to file until you can pay lets both run at once. It prices each step of both, shows filing on time with a payment plan against waiting, explains the first-year January bill, and writes the appeal or the plan request.",
           then: {
-            toolId: "debts",
-            note: "Tax owed to HMRC is a priority debt. If there are others, put them side by side.",
+            toolId: "budget",
+            note: "Tax owed to HMRC is a priority debt. If there are others, put them in order and share what's left fairly.",
           },
         },
       },
@@ -936,8 +950,8 @@ const nodes: Record<string, TriageNode> = {
           because:
             "Each stage of enforcement adds a fixed fee, so the cheapest day to deal with it is today. It dates the first day a bailiff can call, says what they can and can't do, checks the fees, and writes the offer to send before the knock. A debt collector with no court order can't send bailiffs at all.",
           then: {
-            toolId: "debts",
-            note: "If there are other debts too, council tax and fines come first; put the rest side by side.",
+            toolId: "budget",
+            note: "If there are other debts too, council tax and fines come first; this shares what's left fairly between the rest.",
           },
         },
       },
@@ -950,7 +964,7 @@ const nodes: Record<string, TriageNode> = {
           because:
             "The decision is a first draft: you can ask the DWP to look again, then appeal to an independent tribunal, where about two in three PIP appeals go the claimant's way. Each step has a one-month deadline. It dates yours, shows how far your PIP points are from the line and what that's worth a week, and writes the letter.",
           then: {
-            toolId: "debts",
+            toolId: "budget",
             note: "If money is short while you wait, put the bills side by side and see which come first.",
           },
         },

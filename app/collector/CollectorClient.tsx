@@ -610,9 +610,9 @@ function Handoffs({ inp }: { inp: CollectorInputs }) {
       note: "Check it before you call a number or pay into an account it gives.",
     },
     {
-      href: withSubject("/debts", inp.what),
+      href: withSubject("/budget", inp.what),
       label: "Other debts as well?",
-      note: "Put the ones you do owe side by side, and see which to pay first.",
+      note: "Put the ones you do owe in order, share what's left fairly, and write the statement.",
     },
   ];
   return (

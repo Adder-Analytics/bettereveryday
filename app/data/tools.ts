@@ -508,6 +508,18 @@ export const tools: Tool[] = [
     essays: ["the-first-number-on-the-table"],
   },
   {
+    id: "budget",
+    href: "/budget",
+    name: "Can't Pay Everyone: Who Comes First, and What Do You Offer the Rest?",
+    short: "Can't pay everyone",
+    when: "The minimums add up to more than there is. Rent or council tax has slipped as well as the cards, and the money goes to whoever texted most recently. Every letter says to send an income and spending statement, and you don't have one.",
+    ask: "Who has to be paid first, and what's a fair offer to everyone else?",
+    does: "Turns what comes in and what has to go out (weekly, fortnightly, four-weekly or yearly, all made monthly) into the income and spending statement creditors ask for. Pays the priority debts first, by what each can do (rent and mortgage, council tax, fines, child maintenance, energy, HMRC, a car you need, the TV licence), sharing the money fairly between them if it won't cover what they ask. Shares what's left between everyone else in proportion to what each is owed, with a token £1 when there's almost nothing and a request to hold when there's nothing. Says when the first arrears clear and what that frees up, when a plan is too long to survive, and when a Debt Relief Order may fit. Writes a letter to each creditor, with the statement attached, and dates the three-month review.",
+    payoff: "now",
+    models: ["scarcity", "ostrich-effect", "anchoring"],
+    essays: ["the-loudest-creditor"],
+  },
+  {
     id: "taxreturn",
     href: "/taxreturn",
     name: "A Tax Return Due: What Does Late Cost, and What Stops It?",
@@ -1041,8 +1053,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, a council tax reminder, a tax return due, a collector chasing an old debt, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "refund", "flight", "parking", "speeding", "catchup", "energy", "counciltax", "taxreturn", "collector", "bailiff", "challenge"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a tax return due, a collector chasing an old debt, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "refund", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "taxreturn", "collector", "bailiff", "challenge"],
     compact: true,
   },
   {

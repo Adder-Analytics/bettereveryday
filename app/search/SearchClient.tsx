@@ -326,6 +326,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Can't pay everyone: who comes first, and what do you offer the rest?",
+    href: "/budget",
+    snippet:
+      "Income and essential spending, turned into the statement creditors ask for. Priority debts first, by what each can do; what's left shared fairly between the rest; and the letters to send.",
+    meta: "Debt — income and spending statement, priority debts, pro rata offers, token payments",
+    titleText:
+      "can't pay everyone can't pay my debts too many debts who to pay first which debts to pay first priority debts non-priority debts income and expenditure income and spending statement standard financial statement sfs common financial statement budget sheet budget planner financial statement for creditors pro rata pro-rata offer fair share token payment £1 a month token offer hold collection freeze interest and charges reduced payments arrears rent arrears council tax arrears energy arrears magistrates fine child maintenance hmrc time to pay hire purchase car finance tv licence credit card loan overdraft catalogue buy now pay later payday loan water arrears benefit overpayment debt relief order dro breathing space debt management plan iva bankruptcy continuous payment authority standing order debt letter template".toLowerCase(),
+    bodyText:
+      "can't pay everyone: who comes first, and what do you offer the rest? (/budget): the income and spending statement and what a debt adviser does with it. income and essential spending, each made monthly (weekly ×52÷12, fortnightly ×26÷12, four-weekly ×13÷12, yearly ÷12), following the shape of the standard financial statement. priority debts first, by consequence: rent and mortgage arrears (eviction, repossession), council tax (the whole year due, bailiffs, deductions, prison in england as a last resort), magistrates' fines, child maintenance, gas and electricity (prepayment meter), income tax or vat owed to hmrc, hire purchase on a car you need, the tv licence. if the money won't cover what they ask, it's shared between them in proportion to the ask. what's left goes to everyone else pro rata by balance; under £1 a creditor, a token £1 a month; nothing left, a request to hold collection for three months. says when the first arrears clear and what that frees up, when the longest plan runs over five years, and when a debt relief order may fit in england and wales (surplus up to £75 a month, debts up to £50,000, no fee). checks for blank food, housing, energy and once-a-year costs. writes a letter to each creditor with the statement attached, asks lenders to freeze interest and charges (fca forbearance), suggests standing orders instead of continuous payment authorities, and dates the three-month review (.ics). worked example: a single parent with £166 a month after essentials, council tax and electricity arrears, and four other debts with £222 of minimums. nothing is sent anywhere. pairs with the scarcity, ostrich effect and anchoring models and the essay the loudest creditor.",
+  },
+  {
+    type: "Tool",
     title: "Behind on energy bills: what can they do, and what do you offer?",
     href: "/energy",
     snippet:

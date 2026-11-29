@@ -623,9 +623,9 @@ type Handoff = { href: string; label: string; note: string };
 function Handoffs({ inp }: { inp: CatchupInputs }) {
   const list: Handoff[] = [
     {
-      href: withSubject("/debts", inp.what),
+      href: withSubject("/budget", inp.what),
       label: "Other debts as well?",
-      note: "Put the plan beside the cards and the overdraft, and see which to pay first.",
+      note: "Energy comes before cards and the overdraft. This shares what's left fairly and writes the statement.",
     },
     {
       href: withSubject("/rule", "photograph the meters every quarter"),

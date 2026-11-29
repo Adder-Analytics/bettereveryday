@@ -493,6 +493,15 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "a parking ticket appeal in progress" : null),
   },
   {
+    key: "budget:v1",
+    tool: "Can't pay everyone",
+    href: "/budget",
+    label: "Your income, spending and debts from your last visit",
+    answerNow: true,
+    subject: subjectField("what"),
+    describe: (raw) => (parse(raw) ? "an income and spending statement and the offers to make" : null),
+  },
+  {
     key: "energy:v1",
     tool: "Behind on energy bills",
     href: "/energy",

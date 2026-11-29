@@ -746,9 +746,9 @@ function Handoffs({ inp }: { inp: ChallengeInputs }) {
   const list: Handoff[] = [];
   if (inp.issue === "overpayment" || inp.issue === "sanction" || inp.benefit === "uc")
     list.push({
-      href: withSubject("/debts", inp.what),
+      href: withSubject("/budget", inp.what),
       label: "Money short while you wait?",
-      note: "See which bills come first, and which can wait.",
+      note: "See which bills come first, and write the statement that asks the rest to wait.",
     });
   list.push({
     href: withSubject("/collector", inp.what),

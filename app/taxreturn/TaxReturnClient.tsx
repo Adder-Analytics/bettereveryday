@@ -795,9 +795,9 @@ function Handoffs({ read }: { read: TrRead }) {
   });
   if (read.status === "early" || read.status === "late" || read.status === "unpaid" || read.status === "plan")
     list.push({
-      href: withSubject("/debts", subject),
+      href: withSubject("/budget", subject),
       label: "Other debts as well?",
-      note: "Tax owed to HMRC is a priority debt, ahead of cards and loans. Put the rest side by side.",
+      note: "Tax owed to HMRC is a priority debt, ahead of cards and loans. This shares what's left fairly and writes the statement HMRC will want for Time to Pay.",
     });
   return (
     <div className="mt-5 pt-5 border-t border-[var(--border)]">

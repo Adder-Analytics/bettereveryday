@@ -1170,6 +1170,28 @@ export const situations: Situation[] = [
     essays: ["whose-delay-was-it"],
   },
   {
+    id: "cant-pay-everyone",
+    title: "More debts than money, and the loudest one is getting paid",
+    scene:
+      "Two council tax instalments missed in the autumn, £300 behind on electricity, and a card, a loan, an overdraft and a catalogue whose minimums come to £222 a month. About £166 is left after essentials. The card company texts most days, so it's been getting whatever there is.",
+    question: "Who do I pay first, and what do I offer the rest?",
+    models: [
+      {
+        id: "scarcity",
+        move: "Short of money, attention goes to whoever is loudest. The council has gone quiet, but it's the one that can make the whole year due and send bailiffs. Order by what each can do, not by how often they call.",
+      },
+      {
+        id: "anchoring",
+        move: "Each minimum is the lender's number, not a fact. Written down beside your income and spending, your own number becomes the one they consider.",
+      },
+    ],
+    tool: {
+      id: "budget",
+      move: "It writes the income and spending statement, pays council tax and electricity first (£136), shares the £30 left between the four others by what each is owed, flags that the card would take 14 years at that rate, and writes six letters.",
+    },
+    essays: ["the-loudest-creditor"],
+  },
+  {
     id: "energy-arrears-meter",
     title: "Behind on energy, and a letter says they'll fit a prepayment meter",
     scene:
@@ -2177,6 +2199,7 @@ export const situationGroups: SituationGroup[] = [
       "parking-ticket",
       "speeding-letter",
       "catchup-bill",
+      "cant-pay-everyone",
       "energy-arrears-meter",
       "old-debt-letter",
       "council-tax-behind",
