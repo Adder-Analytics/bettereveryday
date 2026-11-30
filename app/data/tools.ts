@@ -652,6 +652,18 @@ export const tools: Tool[] = [
     essays: ["the-will-you-already-have"],
   },
   {
+    id: "carehome",
+    href: "/carehome",
+    name: "Paying for a Care Home: Who Should Pay, and How Long Does the Money Last?",
+    short: "Paying for a care home",
+    when: "A parent is in hospital after a fall and the ward says they can't go home. Or they're at home and managing less each month. Everyone's first question is whether the house will have to be sold, and nobody has mentioned the NHS.",
+    ask: "Should the NHS be paying, does the house count, and how long does the money last?",
+    does: "Asks the health question first: needs that point to NHS Continuing Healthcare (England and Wales; not means-tested, the whole fee), Fast Track for end of life, NHS-funded nursing care in a nursing home (£267.68 a week in England, 2026/27), and Scotland's free personal and nursing care (£260.30 and £117.10 a week, paid even to self-funders who are assessed). Then whether the home counts at all: not while a partner, a relative aged 60+ or disabled, or a child under 18 lives there; not for a temporary stay; not for the first 12 weeks of a permanent move (England and Wales); and a deferred payment means it needn't be sold. Then the money: counted capital against each nation's limit (£23,250 England and Northern Ireland, £50,000 Wales, £36,750 Scotland), the weekly draw on savings after income, Attendance Allowance (self-funders keep it) and personal money, the date the money reaches the limit, and the date to tell the council, about three months before. Flags a top-up when the home charges more than the council's rate, deprivation of assets, a missing power of attorney, and the empty-home council tax exemption. Drafts the checklist request to the NHS, the assessment request to the council and the letter as the limit nears, with the dates in your calendar.",
+    payoff: "now",
+    models: ["attribute-substitution", "sludge", "cost-of-delay"],
+    essays: ["the-house-question"],
+  },
+  {
     id: "pensioncredit",
     href: "/pensioncredit",
     name: "Pension Credit: Could You Get It, and What Does It Unlock?",
@@ -1075,8 +1087,8 @@ export const toolGroups: ToolGroup[] = [
     id: "caring",
     title: "Health, disability and looking after someone",
     blurb:
-      "You care for a parent, a partner or a child for most of the week, and the help for carers comes with a rule that punishes the people it's meant for: earn a pound over the weekly limit and the whole allowance goes. Or someone you love is starting to forget, and nobody can sign for them unless they said so while they still could. Or a parent lives on the State Pension and won't claim the help that comes with it, or needs help with the bath and the stairs but says \"I manage\". Or your own condition comes and goes, and the PIP form asks whether you can do things you can do on some days and not others. These count your earnings the way the rule does, show whether a power of attorney can still be made and what waiting would cost, what Pension Credit would pay and open, what to write on the Attendance Allowance form, and how PIP scores days you'd otherwise describe from memory.",
-    toolIds: ["carers", "lpa", "pensioncredit", "attendance", "pip"],
+      "You care for a parent, a partner or a child for most of the week, and the help for carers comes with a rule that punishes the people it's meant for: earn a pound over the weekly limit and the whole allowance goes. Or someone you love is starting to forget, and nobody can sign for them unless they said so while they still could. Or a parent lives on the State Pension and won't claim the help that comes with it, or needs help with the bath and the stairs but says \"I manage\". Or a parent can't go home from hospital, and everyone asks whether the house will have to be sold before anyone asks whether the NHS should pay. Or your own condition comes and goes, and the PIP form asks whether you can do things you can do on some days and not others. These count your earnings the way the rule does, show whether a power of attorney can still be made and what waiting would cost, who should pay for a care home and how long the money lasts, what Pension Credit would pay and open, what to write on the Attendance Allowance form, and how PIP scores days you'd otherwise describe from memory.",
+    toolIds: ["carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
   },
   {
     id: "after-a-death",

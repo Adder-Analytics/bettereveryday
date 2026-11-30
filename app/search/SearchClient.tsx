@@ -518,6 +518,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Paying for a care home: who should pay, and how long does the money last?",
+    href: "/carehome",
+    snippet:
+      "Ask the NHS question before the money one, check whether the house counts at all, see how long the savings last and when to tell the council, and get the letters.",
+    meta: "Care home fees — NHS Continuing Healthcare, the house, deferred payments, £23,250",
+    titleText:
+      "care home fees paying for a care home nursing home residential home care fees self-funder self funding will we have to sell the house sell the house for care house sold for care home counted property disregard 12-week disregard 12 week property disregard deferred payment agreement dpa nhs continuing healthcare chc checklist decision support tool fast track nhs-funded nursing care fnc free personal care scotland financial assessment means test capital limit £23,250 £14,250 £50,000 wales £36,750 tariff income personal expenses allowance minimum income amount top-up fees third party top up council usual rate deprivation of assets gifting the house hospital discharge discharge to assess reablement intermediate care attendance allowance care home".toLowerCase(),
+    bodyText:
+      "paying for a care home: who should pay, and how long does the money last? (/carehome): the instrument for care home fees in england, wales, scotland and northern ireland, 2026/27. health first: needs that point to nhs continuing healthcare in england (continuing nhs healthcare in wales), assessed on needs not diagnosis, not means-tested, the whole fee; a checklist then a full assessment (the king's fund found about one in six of those fully assessed eligible in early 2026); fast track for rapid deterioration or end of life; nhs-funded nursing care £267.68 a week in england paid to the home; scotland's free personal care £260.30 and nursing care £117.10 a week, paid for self-funders once assessed; scotland replaced chc with hospital based complex clinical care in 2015. the home: not counted while a partner, a relative aged 60+ or incapacitated, or a child under 18 lives there; ignored for a temporary stay; ignored for the first 12 weeks of a permanent move in england and wales; a deferred payment agreement lets fees build up against it (england maximum interest 4.75% january to june 2026). the money: upper capital limit £23,250 and lower £14,250 in england and northern ireland, £50,000 in wales (no tariff), £36,750 and £22,750 in scotland; tariff income £1 a week per £250 between the limits; personal expenses allowance £31.80 england, £37.65 scotland, £36.62 northern ireland, minimum income amount £46.35 wales. self-funders keep attendance allowance; it stops after 28 days once the council pays. shows counted capital, the weekly draw on savings, the date the money reaches the limit and the date to tell the council about three months before. flags top-ups above the council's usual rate, deprivation of assets, a missing power of attorney, pension credit and the empty-home council tax exemption. drafts a checklist request to the nhs, an assessment request to the council and a letter as the limit nears, with a calendar file (.ics). includes a worked example: dad, 84, in hospital, £60,000 saved, a £240,000 house, a £1,250 fee. nothing is sent anywhere. pairs with the attribute substitution, sludge and cost of delay models and the essay the house question.",
+  },
+  {
+    type: "Tool",
     title: "Power of attorney: is it too late, and what does waiting cost?",
     href: "/lpa",
     snippet:

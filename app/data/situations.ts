@@ -1434,6 +1434,28 @@ export const situations: Situation[] = [
     essays: ["sign-it-on-a-good-day"],
   },
   {
+    id: "care-home-house",
+    title: "A parent can't go home from hospital, and the family is talking about selling the house",
+    scene:
+      "Dad, 84, fell at home and has been on the ward three weeks. He's very confused at night and needs two people to move him. The discharge team says he can't go home and has a list of care homes, about £1,250 a week. He owns his house and has £60,000 saved. Your sister has started looking up estate agents.",
+    question: "Does the house have to go, and who should be paying?",
+    models: [
+      {
+        id: "attribute-substitution",
+        move: "\"Will we have to sell the house?\" is the question everyone can picture, so it's the one that gets asked. The harder one comes first: is this a health need the NHS should pay for? Then: does the house count at all, and when?",
+      },
+      {
+        id: "sludge",
+        move: "The NHS checklist exists, but nobody on a busy ward will offer it. Ask for it in writing, with a copy and reasons, before anyone agrees a permanent place.",
+      },
+    ],
+    tool: {
+      id: "carehome",
+      move: "It asks the health question first, then whether the house counts (the 12 weeks, the people it protects, a deferred payment), then dates when the money reaches the limit and when to tell the council, and drafts the letters.",
+    },
+    essays: ["the-house-question"],
+  },
+  {
     id: "parent-wont-claim",
     title: "A parent lives on the State Pension and says Pension Credit isn't for them",
     scene:
@@ -2219,6 +2241,7 @@ export const situationGroups: SituationGroup[] = [
       "childcare-codes",
       "carers-allowance-limit",
       "parent-forgetting",
+      "care-home-house",
       "no-will-unmarried",
       "parent-wont-claim",
       "parent-says-i-manage",

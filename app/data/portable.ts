@@ -593,6 +593,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the Pension Credit check you were working out" : null),
   },
   {
+    key: "carehome:v1",
+    tool: "Paying for a care home: who should pay, and how long does the money last?",
+    href: "/carehome",
+    label: "The health needs, savings, income and home from your last visit",
+    describe: (raw) => (parse(raw) ? "who should pay for a care home and how long the money lasts" : null),
+  },
+  {
     key: "will:v1",
     tool: "No will yet: who would get what, and what would you change?",
     href: "/will",

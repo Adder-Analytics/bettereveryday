@@ -391,6 +391,15 @@ export const models: Model[] = [
     essays: ["what-i-manage-means"],
   },
   {
+    id: "attribute-substitution",
+    name: "Attribute Substitution",
+    domain: "Psychology",
+    tagline: "When a question is hard, we quietly answer an easier one next to it, and don't notice we've swapped.",
+    explanation:
+      "Daniel Kahneman and Shane Frederick (\"Representativeness revisited\", in Heuristics and Biases, 2002) proposed that many judgement errors share one mechanism. A target question is hard; a related heuristic question is easy and comes to mind at once; the mind answers the easy one and reports it as the answer to the hard one. Asked how happy you are with your life these days, people report their mood right now. In Fritz Strack and colleagues' study (1988), when students were asked how many dates they'd had last month just before rating their happiness, the two answers moved together far more than when the questions came in the other order. Asked how much they'd pay to save birds from oil spills, people answer how strongly they feel. The swap feels like an answer, which is why it isn't noticed. It matters most when the hard question has rules behind it that the easy one ignores. A family facing care home fees asks \"will we have to sell the house?\", because the house is vivid and the rules aren't, and skips three questions that come first: is this a health need the NHS should pay for, does the house count at all, and if it does, must it be sold? The correction is to write down the question you're actually trying to answer, then list the questions that would have to be answered first to settle it, and take them in order. The tool Paying for a Care Home asks them in that order.",
+    essays: ["the-house-question"],
+  },
+  {
     id: "mortality-salience",
     name: "Mortality Salience",
     domain: "Psychology",
@@ -586,7 +595,7 @@ export const models: Model[] = [
     tagline: "Friction is a choice someone made. When it stands between you and what you're owed, it's there to make you stop.",
     explanation:
       "Richard Thaler and Cass Sunstein's nudge is a small push that makes the good option easier. Sludge is the reverse: friction that makes it harder, the claim form, the hold music, the 'please write to our head office', the cancellation that needs a phone call in office hours. Sunstein ('Sludge Audits', Behavioural Public Policy, 2020) argues that its costs are larger than the people who impose it admit, because time, attention and patience are scarce and run out first for the people with least of them. It works because most people decide whether to pursue something by how much effort it looks like. The TARP studies for the US government found that most unhappy customers, often 60 to 80 per cent depending on the industry, never complained at all; the reasons people give are that it wouldn't be worth the time, wouldn't work, or they didn't know how, and Huppertz's model of complaining puts expected effort first. A refund policy that pays out only to the persistent is a policy of paying out to fewer people. Two moves undo it. First, make the effort small: a template, the right law named, the right address. Second, take the decision about persistence out of the moment when you're tired and fobbed off: decide the next step, and the date you'll take it, before the first message goes. That's an implementation intention aimed at the sludge, and it turns 'they said no' from an ending into a trigger. The tool Get Your Money Back does both for a purchase that went wrong.",
-    essays: ["ask-once-in-writing-with-a-date", "whose-delay-was-it", "the-first-no-is-a-draft"],
+    essays: ["ask-once-in-writing-with-a-date", "whose-delay-was-it", "the-first-no-is-a-draft", "the-house-question"],
   },
   {
     id: "parity",
