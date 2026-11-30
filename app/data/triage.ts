@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "carers", "lpa", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -868,6 +868,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "carers",
             note: "If you're caring 35 hours a week or more, check Carer's Allowance and its earnings limit.",
+          },
+        },
+      },
+      {
+        id: "carehome",
+        label: "A parent may need a care home, and we're worried the house will have to be sold.",
+        detail: "They're in hospital and can't go home, or managing less and less, or already in a home and paying.",
+        rec: {
+          toolId: "carehome",
+          because:
+            "Ask who should pay before how much. If the needs are health needs the NHS pays the whole fee, with no means test. The house isn't counted while a partner or an older relative lives there, is ignored for the first 12 weeks, and needn't be sold if there's a deferred payment. It reads all three, dates when the money reaches the limit and when to tell the council, and drafts the letters.",
+          then: {
+            toolId: "lpa",
+            note: "Nobody can sign a deferred payment or sell the house for them without a power of attorney. Check it can still be made.",
           },
         },
       },

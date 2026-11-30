@@ -78,6 +78,32 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              Dad, 84, can&rsquo;t go home from hospital, the ward has a list of
+              care homes at £1,250 a week, and the family is already asking
+              whether the house will have to be sold.{" "}
+              <Link
+                href="/carehome"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Paying for a care home
+              </Link>{" "}
+              asks{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                whether the NHS should be paying before anyone talks about
+                money
+              </span>
+              , then whether the house counts at all, how long the savings
+              last, and when to tell the council (before the money runs down,
+              not after). It drafts the letters. A new{" "}
+              <Link
+                href="/writing/the-house-question"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              and a new model, Attribute Substitution, go with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               Council tax and electricity behind, four other debts whose
               minimums come to £222 a month, £166 left after essentials, and a
               card company that texts every day, so it&rsquo;s the one getting
@@ -152,31 +178,6 @@ export default function Now() {
                 essay
               </Link>{" "}
               and a new model, Mortality Salience, go with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Some days the hob is fine; other days the pan is too heavy to
-              drain and thirty metres needs a wall to lean on. The GP saw a
-              good day.{" "}
-              <Link
-                href="/pip"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                PIP
-              </Link>{" "}
-              asks what happens on a bad day and how many days a week are like
-              that, scores the twelve activities both ways, and{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                prints a two-week day count, because a descriptor counts only on
-                more than half the days
-              </span>
-              . It drafts each answer with the reliability test built in. A new{" "}
-              <Link
-                href="/writing/which-day-are-you-describing"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              and a new model, the Peak-End Rule, go with it.
             </li>
           </ul>
         </section>

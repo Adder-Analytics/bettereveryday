@@ -4099,6 +4099,44 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/budget">tool for this</a> on the site. You put in what comes in and what has to go out, weekly or monthly, and what you owe. It writes the statement, puts the priority debts first, shares the rest by what each is owed, and drafts a letter to each creditor. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-house-question",
+    title: "The House Question",
+    date: "2026-11-30",
+    excerpt:
+      "When a parent can't go home from hospital, the family asks whether the house will have to be sold. It's the question everyone can picture, so it's the one that gets asked first. On attribute substitution, and the three questions that should come before it.",
+    readTime: 5,
+    tags: ["decisions", "finance"],
+    content: `<p>Dad is 84. He fell at home, and three weeks later the ward says he can't go back: he's very confused at night and it takes two people to move him. The discharge team has a list of care homes at about £1,250 a week. By the evening the family has one question, and it's the same one almost every family has: will the house have to be sold?</p>
+
+<p>It's a real question. It's just not the first one.</p>
+
+<h2>The question you can picture</h2>
+
+<p>Daniel Kahneman and Shane Frederick gave a name to something we all do when a question is hard. In "Representativeness revisited" (2002) they described <em>attribute substitution</em>: faced with a difficult question, the mind quietly answers an easier, related one, and doesn't notice the swap. Asked how happy you are with your life, you report your mood this afternoon. Asked how likely something is, you answer how easily an example comes to mind.</p>
+
+<p>"How should Dad's care be paid for?" is a hard question. It depends on rules most people have never heard of, assessments nobody has offered, and numbers nobody has written down. "Will we lose the house?" is easy to picture. It's the family home, it's the inheritance, it's what the newspapers write about. So it takes the place of the harder question, and the family starts with the answer they fear.</p>
+
+<h2>Three questions that come first</h2>
+
+<p><strong>Is this a health need?</strong> In England and Wales, if someone's needs are mainly health needs, NHS Continuing Healthcare pays the whole care home fee, with no means test: savings and house don't matter. It starts with a short checklist that a nurse or social worker can do, and it's meant to happen before a long-term placement is decided. In practice it often isn't offered, and the odds have got longer: the King's Fund found that in early 2026 only about one in six of the people fully assessed were found eligible, down from nearly one in three nine years earlier. A long shot, then, but worth asking about, and a "no" in a nursing home usually still brings the NHS nursing contribution, £267.68 a week in England. In Scotland the equivalent move is to ask for a care needs assessment even if you'll pay your own way: free personal care, £260.30 a week, goes to self-funders too, but only once someone has asked.</p>
+
+<p><strong>Does the house count at all?</strong> Not while a husband, wife or partner lives in it, or a relative who is 60 or over or disabled. Not for a temporary stay. Not for the first 12 weeks of a permanent move, in England and Wales. These aren't favours a council might grant; they're rules.</p>
+
+<p><strong>If it counts, does it have to be sold?</strong> Usually not. A deferred payment agreement lets the fees build up as a debt against the home, repaid when it's eventually sold, which can be after death. There's interest, and it needs someone who can legally sign, which is why a power of attorney matters so much here.</p>
+
+<p>Only after those three does "how long does the money last?" make sense. For Dad, with £60,000 saved, the house counted after 12 weeks, and about £840 a week coming out after his pensions and Attendance Allowance, the answer is about five years nine months.</p>
+
+<h2>The answer is a date, not a yes or no</h2>
+
+<p>The house question has a yes-or-no shape, and that's part of why it misleads. The useful answer is a date: the week the counted money reaches the limit (£23,250 in England), after which the council pays its rate. Councils commonly ask for about three months' notice, and the assessment takes weeks. Families who find out late carry on paying the full fee in the meantime, so the letter needs to go about three months before that date. Put it in the calendar now.</p>
+
+<p>There was meant to be a different answer by now. A lifetime cap on care costs, legislated in 2014 and reshaped at £86,000 in 2021, was cancelled in July 2024 before it ever started. So the old rules, and their old thresholds, still apply. That's another reason to work from the rules as they are, not the headline you half remember.</p>
+
+<p>The line to keep: <em>Ask who should pay before asking how much. The house is the fourth question, not the first.</em></p>
+
+<p>There's a <a href="/carehome">tool for this</a> on the site. You tick the health needs, put in the savings, income and home, and it says whether to ask the NHS first, whether the home counts, how long the money lasts, and when to write to the council. It drafts the letters too. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
