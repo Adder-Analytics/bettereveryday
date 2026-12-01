@@ -1786,6 +1786,28 @@ export const situations: Situation[] = [
     essays: ["before-the-total-closes"],
   },
   {
+    id: "uc-two-paydays",
+    title: "Your Universal Credit dropped by hundreds the month after an extra payday",
+    scene:
+      "You work in a care home, paid every four weeks, and you're on Universal Credit with your daughter. It's usually about £1,036. In August it was £459, with no warning, and the rent was due. The journal just said your earnings had gone up. They hadn't: you were paid the same as always.",
+    question: "Why did it drop, will it happen again, and have I lost that money?",
+    models: [
+      {
+        id: "aliasing",
+        move: "Two calendars that don't line up: thirteen four-weekly paydays across twelve monthly periods. Once a year a period catches two. Your pay didn't change; the window it was measured in did.",
+      },
+      {
+        id: "mental-accounting",
+        move: "The extra payday feels like a bonus, so it gets spent like one. Give it a label the day it lands: next month's Universal Credit, moved early.",
+      },
+    ],
+    tool: {
+      id: "uc",
+      move: "It lays the next twelve periods against your paydays, shows which payment drops and when, checks whether the year comes out the same as even pay (usually to the pound), and dates what to put aside.",
+    },
+    essays: ["the-month-with-two-paydays"],
+  },
+  {
     id: "off-sick",
     title: "You're off sick and the payslip looks thin",
     scene:
@@ -2234,6 +2256,7 @@ export const situationGroups: SituationGroup[] = [
       "redundancy-offer",
       "final-payslip",
       "tax-code",
+      "uc-two-paydays",
       "off-sick",
       "dismissed",
       "someone-has-died",

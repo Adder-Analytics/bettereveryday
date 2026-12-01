@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "uc", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -1064,6 +1064,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "leaving",
             note: "If you left a job this year, check that final payslip too, and keep the P45.",
+          },
+        },
+      },
+      {
+        id: "uc",
+        label: "I'm on Universal Credit and one month's payment dropped, or I'm not sure extra hours are worth it.",
+        detail: "Paid weekly, fortnightly or every four weeks, and a payment fell by hundreds, or to nothing, with no warning.",
+        rec: {
+          toolId: "uc",
+          because:
+            "UC counts the pay that lands in each monthly assessment period, so some periods catch an extra payday. Over the year it usually comes out the same as even pay: the drop is timing, not a cut. It lays the next twelve periods against your paydays, dates the thin payments and what to put aside, says when the pattern does cost you, and prices extra hours after the 55% taper.",
+          then: {
+            toolId: "budget",
+            note: "If the thin month means something won't get paid, put the priority debts first.",
           },
         },
       },

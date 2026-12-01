@@ -518,6 +518,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Universal Credit and your pay: which months drop, and is the extra shift worth it?",
+    href: "/uc",
+    snippet:
+      "Paid weekly, fortnightly or every four weeks on UC? See which months catch an extra payday and how far the payment drops, whether it costs you over the year, what to put aside, and what extra hours are worth.",
+    meta: "Universal Credit — assessment periods, two paydays, the 55% taper, work allowance",
+    titleText:
+      "universal credit uc payment dropped uc payment went down uc reduced two paydays in one assessment period paid twice in one month four weekly pay 4 weekly pay paid every four weeks weekly pay fortnightly pay 13 paydays five fridays assessment period uc statement earnings too high nil award uc claim closed reclaim universal credit work allowance taper 55% 55p extra hours extra shift is it worth working more hours better off working surplus earnings £2,500 monthly pay moved weekend bank holiday double salary regulation 61 johnson case real time information rti wrong earnings mandatory reconsideration journal message benefit cap two-child limit removed",
+    bodyText:
+      "universal credit and your pay: which months drop, and is the extra shift worth it? (/uc): the instrument for employees on universal credit whose pay doesn't fit a monthly assessment period. 2026/27 rates: standard allowance £424.90 single 25 or over, £666.97 couple; child element £303.94 (first child born before 6 april 2017 £351.88), two-child limit removed april 2026; lcwra £217.26 new, £429.80 before; carer element £209.34; childcare 85% up to £1,071.09 or £1,836.16; work allowance £427 with housing, £710 without; taper 55%; savings tariff over £6,000, nothing over £16,000; surplus earnings £2,500 to march 2027. lays the next twelve assessment periods against weekly, fortnightly, four-weekly or monthly paydays for you and a partner, estimates each award, shows which payments drop and when, sets the year against the same pay spread evenly (usually the same: timing not loss), flags pay under the work allowance, nil months that can close the claim, and monthly pay moved by a weekend or bank holiday, dates what to put aside, prices extra hours after tax, national insurance and the taper, and writes journal messages.",
+  },
+  {
+    type: "Tool",
     title: "Paying for a care home: who should pay, and how long does the money last?",
     href: "/carehome",
     snippet:

@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              Paid every four weeks on Universal Credit, £1,036 most months,
+              then £459 one August with no warning and the rent due.{" "}
+              <Link
+                href="/uc"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Universal Credit and your pay
+              </Link>{" "}
+              lines your paydays up against the assessment periods and shows{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                which payments drop, and that over the year it usually isn&rsquo;t
+                a cut at all
+              </span>
+              , just pay arriving early. It dates what to put aside, says when
+              the pattern does cost you, prices extra hours after the 55% taper,
+              and writes the journal messages. A new{" "}
+              <Link
+                href="/writing/the-month-with-two-paydays"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              and a new model, Aliasing, go with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               Dad, 84, can&rsquo;t go home from hospital, the ward has a list of
               care homes at £1,250 a week, and the family is already asking
               whether the house will have to be sold.{" "}
@@ -153,31 +178,6 @@ export default function Now() {
                 essay
               </Link>{" "}
               goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Nine years together, two children, a house in both names, and an
-              assumption that without a will it would all go to each other.{" "}
-              <Link
-                href="/will"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Making a will
-              </Link>{" "}
-              shows who the intestacy rules would give your estate to, in
-              pounds, beside what passes outside a will anyway, and{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                that an unmarried partner gets nothing, however long
-                you&rsquo;ve been together
-              </span>
-              . It flags the gaps, compares Will Aid with the other routes, and
-              drafts the notes to take with you. A new{" "}
-              <Link
-                href="/writing/the-will-you-already-have"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              and a new model, Mortality Salience, go with it.
             </li>
           </ul>
         </section>

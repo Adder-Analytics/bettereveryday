@@ -346,6 +346,15 @@ export const models: Model[] = [
     essays: ["same-money-different-tax"],
   },
   {
+    id: "aliasing",
+    name: "Aliasing",
+    domain: "Systems",
+    tagline: "Measure a steady flow through a window that doesn't match its rhythm, and you see spikes and gaps that aren't there.",
+    explanation:
+      "In signal processing, aliasing is what happens when you sample something at a rhythm that doesn't fit its own: the samples show a pattern the signal doesn't have. Film's frame rate makes a fast wagon wheel seem to turn slowly backwards; the Nyquist-Shannon sampling theorem says how fast you have to sample to avoid it. The same thing happens wherever a rule measures money through a calendar window. Pay every four weeks is perfectly steady, but a month is about 30.4 days, so the two cycles drift apart by about 2.4 days a month and line up again about once a year: thirteen paydays across twelve months, so one month holds two. Weekly pay puts five paydays into four months of the year; fortnightly pay, three into two. Nothing about the pay changed. The window did. The effect is harmless until a rule acts on each window separately. Universal Credit is assessed on monthly periods, so the doubled month's payment drops by 55p for each extra pound, sometimes to nothing, and the household sees a cut. Usually it isn't one: between the work allowance and zero the award is a straight line, so over a year the total is what the same pay spread evenly would give. The loss is timing, and the payment drops a week after the extra pay has gone. Real losses come only at the bends: a month with less pay than the work allowance wastes some of it; a month pushed to nothing can close the claim. The Court of Appeal (R (Johnson) v SSWP, 2020) called the version for monthly pay moved by a weekend 'irrational', and the rules changed. Two corrections work. Look at the year, not the month: add the windows up before deciding something has been lost. And move the money to where it belongs on the day it lands: the extra payday is next month's Universal Credit, arriving early. The tool Universal Credit and Your Pay lines the two calendars up and dates the thin months.",
+    essays: ["the-month-with-two-paydays"],
+  },
+  {
     id: "authority-bias",
     name: "Authority Bias",
     domain: "Psychology",

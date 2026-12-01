@@ -593,6 +593,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the Pension Credit check you were working out" : null),
   },
   {
+    key: "uc:v1",
+    tool: "Universal Credit and your pay: which months drop, and is the extra shift worth it?",
+    href: "/uc",
+    label: "Your claim, assessment period and paydays from your last visit",
+    describe: (raw) => (parse(raw) ? "the Universal Credit months you were planning around" : null),
+  },
+  {
     key: "carehome:v1",
     tool: "Paying for a care home: who should pay, and how long does the money last?",
     href: "/carehome",
