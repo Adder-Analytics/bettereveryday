@@ -784,6 +784,18 @@ export const tools: Tool[] = [
     essays: ["before-the-total-closes"],
   },
   {
+    id: "uc",
+    href: "/uc",
+    name: "Universal Credit and Your Pay: Which Months Drop, and Is the Extra Shift Worth It?",
+    short: "UC and your pay",
+    when: "You're on Universal Credit and paid weekly, fortnightly or every four weeks. Most months the payment is about the same, then one month it drops by hundreds, or to nothing, a week after the extra pay has already gone on bills. Or you've been offered more hours and can't tell what you'd actually keep.",
+    ask: "Which payments will drop, by how much, does it cost me anything over the year, and what is an extra shift worth?",
+    does: "Lays your next twelve assessment periods against your paydays (weekly, fortnightly, four-weekly, monthly on a date or the last working day, for you and a partner) and estimates each month's award: the maximum from your statement or built from 2026/27 rates (standard allowance, children with the two-child limit gone, LCWRA, carer, housing, childcare), less 55% of take-home pay over the work allowance (£427 with housing, £710 without), other income and the savings tariff. Shows which periods catch an extra payday, the payment that drops and its date, and sets the year as paid against the same pay spread evenly: usually the same to the pound, so the drop is timing, not loss. Says when it isn't (pay under the work allowance wasted, a nil month that can close the claim, surplus earnings over £2,500), flags monthly pay moved by a weekend or bank holiday that the DWP should count in its normal period, and dates what to put aside from which payday. Prices extra hours after tax, NI and the taper. Writes journal messages for a wrong earnings figure, a doubled salary and a coming nil month, with the dates in your calendar.",
+    payoff: "now",
+    models: ["aliasing", "effective-marginal-tax-rate", "mental-accounting"],
+    essays: ["the-month-with-two-paydays"],
+  },
+  {
     id: "sick",
     href: "/sick",
     name: "Off Sick: What Are You Owed, and What Do You Send?",
@@ -1080,8 +1092,8 @@ export const toolGroups: ToolGroup[] = [
     id: "work",
     title: "Work: the payslip, off sick, let go, or a job ending",
     blurb:
-      "The tax code on your payslip is wrong and nobody's checked, or you're off sick and the payslip looks thin, or you've been dismissed and don't know if you can do anything, or you're being made redundant and the money on the way out is worked out by hand. Tax codes are a running total that closes on 5 April, sick pay changed in April 2026, tribunal deadlines in October, unfair dismissal in January 2027; holiday, notice and redundancy pay have rules most payslips get wrong. These check each one against what the law gives you, date what's due, and write the letters.",
-    toolIds: ["taxcode", "sick", "dismissed", "redundancy", "leaving"],
+      "The tax code on your payslip is wrong and nobody's checked, or you're on Universal Credit and one month's payment drops by hundreds because two paydays landed in it, or you're off sick and the payslip looks thin, or you've been dismissed and don't know if you can do anything, or you're being made redundant and the money on the way out is worked out by hand. Tax codes are a running total that closes on 5 April, sick pay changed in April 2026, tribunal deadlines in October, unfair dismissal in January 2027; holiday, notice and redundancy pay have rules most payslips get wrong. These check each one against what the law gives you, date what's due, and write the letters.",
+    toolIds: ["taxcode", "uc", "sick", "dismissed", "redundancy", "leaving"],
   },
   {
     id: "caring",

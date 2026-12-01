@@ -4137,6 +4137,42 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/carehome">tool for this</a> on the site. You tick the health needs, put in the savings, income and home, and it says whether to ask the NHS first, whether the home counts, how long the money lasts, and when to write to the council. It drafts the letters too. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-month-with-two-paydays",
+    title: "The Month With Two Paydays",
+    date: "2026-12-01",
+    excerpt:
+      "Paid every four weeks on Universal Credit, one month a year the payment drops by hundreds. It feels like a cut. Usually it isn't: it's two calendars that don't line up. On aliasing, and why the fix is a pot, not a protest.",
+    readTime: 5,
+    tags: ["finance", "decisions"],
+    content: `<p>Jo works in a care home and is paid every four weeks: £1,050 take-home, the same every time. She's on Universal Credit with her daughter, and most months it pays about £1,036. Then, one August, it paid £459. No letter, no warning, and the rent was due. The journal said her earnings had gone up. They hadn't.</p>
+
+<p>What had happened is arithmetic. Universal Credit is worked out over a monthly assessment period, and it counts whatever pay lands inside it. A month is about 30.4 days; Jo's pay cycle is 28. Each month her payday slips about two and a half days earlier in the period, and after a year it's slipped right round. Thirteen paydays, twelve periods: once a year, one period catches two. In that period her earnings looked like £2,100, and Universal Credit took 55p off for each extra pound.</p>
+
+<h2>A pattern that isn't there</h2>
+
+<p>Engineers call this <em>aliasing</em>. Sample a signal at a rhythm that doesn't match its own and the samples show a pattern the signal doesn't have. It's why a wagon wheel in an old film seems to turn slowly backwards: the camera's frames and the spokes are out of step. Jo's pay is a perfectly steady signal. The monthly window it's measured through makes a spike once a year.</p>
+
+<p>Weekly pay does it more often: four periods a year have five paydays instead of four. Fortnightly, two periods have three. Even monthly pay can do it, when a payday falls on a weekend and the money comes on the Friday before, into the previous period. In 2020 the Court of Appeal, in a case brought by four mothers with the Child Poverty Action Group, called the DWP's refusal to fix that version irrational. The rules changed in November 2020, so a moved monthly salary can now be counted in the period it should have fallen in. Four-weekly and weekly pay were left as they were. They'll always do this.</p>
+
+<h2>It isn't a cut. It's early.</h2>
+
+<p>Here's the part almost nobody is told. Between the work allowance and the point where it stops, Universal Credit falls in a straight line: 55p for every pound. Add Jo's year up: eleven months at £1,036 and one at £459 comes to £11,857. Now spread the same thirteen paydays evenly over twelve months and work it out again: £11,857. The same, to the pound.</p>
+
+<p>Nothing was lost. Jo was paid early, and Universal Credit caught up. The problem is when: the drop arrives a week after the period ends, by which point the second payday has gone the way extra money goes. Richard Thaler's <em>mental accounting</em> explains the rest. Money we label as a windfall gets spent like one, and the second payday feels like a windfall. It isn't. It's next month's Universal Credit, arriving early.</p>
+
+<p>That changes the fix. You can't change your assessment period, and protesting a calculation that's working as designed goes nowhere. What works is a label: the day the second payday lands, move the difference, about £578 for Jo, into a separate pot, and spend it when the thin payment arrives.</p>
+
+<h2>When it does cost you</h2>
+
+<p>The straight line has bends, and money is lost at the bends. A period with less pay than the work allowance wastes the unused part, so someone on low fortnightly pay can lose a little every year. A period pushed all the way to nothing can close the claim, and then you have to reclaim (within six months you keep your dates). And very large surges, more than £2,500 above the point where the award stops, carry into the next month under the surplus earnings rule. Those are worth knowing in advance, because they're the cases where asking the DWP something before the month starts actually helps.</p>
+
+<p>The other thing worth doing is dull: check every statement's earnings against your payslips. The figure comes from your employer's payroll, and late or misplaced reports are common. A spike that isn't two paydays may be a mistake, and you have a month to ask for it to be looked at again.</p>
+
+<p>The line to keep: <em>The extra payday isn't extra money. It's next month's Universal Credit, early. Put it aside the day it lands.</em></p>
+
+<p>There's a <a href="/uc">tool for this</a> on the site. You put in your claim, the day your assessment period starts and how you're paid, and it lays the next twelve months side by side: which payments drop, by how much, whether the year comes out the same, what to put aside from which payday, and what an extra shift is really worth after the taper. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
