@@ -593,6 +593,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the Pension Credit check you were working out" : null),
   },
   {
+    key: "maintenance:v1",
+    tool: "Child maintenance: what's the fair figure, and do you need the CMS?",
+    href: "/maintenance",
+    label: "The income, children and nights from your last visit",
+    describe: (raw) => (parse(raw) ? "the child maintenance figure you were working out" : null),
+  },
+  {
     key: "uc:v1",
     tool: "Universal Credit and your pay: which months drop, and is the extra shift worth it?",
     href: "/uc",

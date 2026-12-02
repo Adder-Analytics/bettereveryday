@@ -4173,6 +4173,48 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/uc">tool for this</a> on the site. You put in your claim, the day your assessment period starts and how you're paid, and it lays the next twelve months side by side: which payments drop, by how much, whether the year comes out the same, what to put aside from which payday, and what an extra shift is really worth after the taper. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-figure-you-would-get-anyway",
+    title: "The Figure You'd Get Anyway",
+    date: "2026-12-02",
+    excerpt:
+      "Most separated parents never use the Child Maintenance Service, but every private arrangement is struck in its shadow. On bargaining in the shadow of the law, the sharp edges in the nights bands, and why the cheapest enforcement is a number both of you can check.",
+    readTime: 5,
+    tags: ["decisions", "finance"],
+    content: `<p>Sam and Alex separated in the summer. The two children live with Alex and stay with Sam every other weekend and a night in the week between. Sam has been paying £200 a month "for now", a number picked in a hard week in July. Alex thinks it should be more. Every conversation about it becomes a conversation about everything else.</p>
+
+<p>Neither of them has thought of the Child Maintenance Service as part of this. It feels like the thing you do when it's gone wrong: forms, fees, a stranger deciding. But it's been in the room the whole time.</p>
+
+<h2>Bargaining in the shadow</h2>
+
+<p>In 1979 Robert Mnookin and Lewis Kornhauser published a paper in the <em>Yale Law Journal</em> with a title that became a phrase: "Bargaining in the Shadow of the Law: The Case of Divorce". Their observation was that almost no divorcing couples have a judge decide anything. They settle. But they don't settle in a vacuum. Each side knows, roughly, what a court would do if they didn't agree, and that expected outcome sets the range of deals either would accept. The law's main effect isn't the cases it decides. It's the shadow it casts over the ones it never sees.</p>
+
+<p>Child maintenance in the UK is an unusually clean example, because the shadow is a published formula. Either parent can ring the CMS at any time, there's been no application fee since February 2024, and the CMS will work out a figure from the paying parent's gross income, the number of children, other children in the paying parent's home, and the nights the children stay over. So the figure the CMS would set is the figure a private arrangement has to beat for both parents. If Sam pays much less, Alex can walk to the CMS and get it. If Alex asks for much more, Sam can do the same.</p>
+
+<p>For Sam and Alex the formula gives about £80 a week, £348 a month: 16% of Sam's income after the pension and a cut for the stepdaughter who lives with Sam, less a seventh for the nights. The £200 was never stable. It was only unchallenged.</p>
+
+<h2>A number nobody chose</h2>
+
+<p>The second thing the formula does is quieter. Thomas Schelling, in <em>The Strategy of Conflict</em> (1960), noticed that people who need to agree without much trust converge on a <em>focal point</em>: an answer that stands out for a reason both can see, so neither has to concede to the other. A round number, a halfway mark, a rule.</p>
+
+<p>The CMS figure is a focal point with its working shown. "I think £350" is a demand. "This is what the formula gives, here's every step, tell me if any of the inputs are wrong" is an invitation to check arithmetic. The argument moves from who deserves what to whether the income figure is right, which is a much smaller argument, and one with an answer.</p>
+
+<h2>Where the edges are</h2>
+
+<p>The formula has one feature worth knowing before anyone negotiates: the nights bands are notches. Fewer than 52 nights a year, no reduction. From 52 to 103, a seventh off. Then two sevenths, three sevenths, and from 175 nights, half off and £7 a week for each child. One night either side of a line moves real money: for Sam, going from 78 nights to 104 would take another £58 a month off.</p>
+
+<p>Notches invite people to bargain at the edge, and here the edge is a child's week. It's the one place I'd say ignore the incentive outright. Settle the nights on what works for the children, the school run, the distances, what they want as they get older, and then let the money follow. A pattern set for the money tends to collapse, and the CMS counts the nights that actually happen, not the ones in the agreement.</p>
+
+<h2>The fee is the cost of distrust</h2>
+
+<p>If it goes to the CMS, there are two services. Direct Pay is free: the CMS sets the figure and the parents pay each other. Collect and Pay adds 20% for the paying parent and takes 4% from the receiving one, so on £348 a month, Sam would pay £417 and Alex would get £334. About £83 a month reaching neither home. A reform announced in 2025 would end Direct Pay and cut the fee to 2% for parents who pay on time, but it needs new law first.</p>
+
+<p>That gap is the price of not being able to rely on each other. The cheapest way to avoid paying it is a number both parents can see is fair, written down: the amount, the day, how it's paid, and when you'll look at it again. A private arrangement isn't legally binding. A written one, at the figure you'd get anyway, rarely needs to be.</p>
+
+<p>The line to keep: <em>Start from the number the rule would set, write it down, and keep the nights about the children.</em></p>
+
+<p>There's a <a href="/maintenance">tool for this</a> on the site. You put in the paying parent's income, the children and the nights, and it works out the figure step by step, draws the nights bands, prices the three ways to pay, dates what changes as each child turns 16, and writes the message and the agreement. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

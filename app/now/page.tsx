@@ -78,6 +78,33 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              Separated since the summer, £200 a month &ldquo;for now&rdquo;
+              picked in a hard week, and every conversation about it turning
+              into a row.{" "}
+              <Link
+                href="/maintenance"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Child maintenance
+              </Link>{" "}
+              works out{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the figure the CMS would set if either of you asked
+              </span>
+              , step by step, so it reads as the rule&rsquo;s number rather than
+              anyone&rsquo;s demand. It draws the overnight-stay bands (their
+              edges are sharp), prices paying between you against the
+              CMS&rsquo;s fees, dates what changes at 16, and writes the
+              agreement. A new{" "}
+              <Link
+                href="/writing/the-figure-you-would-get-anyway"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              and a new model, Bargaining in the Shadow of the Law, go with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               Paid every four weeks on Universal Credit, £1,036 most months,
               then £459 one August with no warning and the rent due.{" "}
               <Link
@@ -148,31 +175,6 @@ export default function Now() {
               &ldquo;attach a statement&rdquo; now hand off to it. A new{" "}
               <Link
                 href="/writing/the-loudest-creditor"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              £640 behind on gas and electricity, a baby of 14 months, and a
-              letter saying pay £160 a month or they&rsquo;ll fit a
-              prepayment meter, a month before the price cap rises about a
-              quarter.{" "}
-              <Link
-                href="/energy"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Behind on energy bills
-              </Link>{" "}
-              flags the homes where{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                a meter mustn&rsquo;t be forced in at all
-              </span>
-              , sizes the plan to offer from what you can afford, lists the
-              winter money you may be missing, and writes the letter. A new{" "}
-              <Link
-                href="/writing/the-first-number-on-the-table"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

@@ -1346,6 +1346,28 @@ export const situations: Situation[] = [
     essays: ["count-back-from-the-due-date"],
   },
   {
+    id: "child-maintenance-figure",
+    title: "You've separated, and the maintenance was a round number picked in a hard week",
+    scene:
+      "The children live with Alex and stay with Sam every other weekend and a night in the week between. Sam earns £36,000 and has paid £200 a month \"for now\" since the summer. Alex thinks it should be more. Every conversation about it turns into a conversation about everything else, and neither of you wants the CMS involved.",
+    question: "What's fair, and do we need the CMS to find out?",
+    models: [
+      {
+        id: "bargaining-in-the-shadow",
+        move: "Either of you can ask the CMS, so its figure is the one any private deal has to beat for both of you. Work it out first, with the working shown: it's nobody's demand, and the argument shrinks to whether the inputs are right.",
+      },
+      {
+        id: "notches",
+        move: "The nights bands have sharp edges: 52, 104, 156 and 175 nights a year. Know where they are, then settle the nights on what suits the children and let the money follow.",
+      },
+    ],
+    tool: {
+      id: "maintenance",
+      move: "This is the moment the tool is built for. It works out the CMS figure step by step (here about £348 a month), draws the nights bands, prices paying between you against Collect and Pay's fees, and writes the message and the arrangement to sign.",
+    },
+    essays: ["the-figure-you-would-get-anyway"],
+  },
+  {
     id: "childcare-codes",
     title: "The nursery starts in January, and one of you earns just over £100,000",
     scene:
@@ -2262,6 +2284,7 @@ export const situationGroups: SituationGroup[] = [
       "someone-has-died",
       "baby-on-the-way",
       "childcare-codes",
+      "child-maintenance-figure",
       "carers-allowance-limit",
       "parent-forgetting",
       "care-home-house",

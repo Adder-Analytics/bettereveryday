@@ -107,6 +107,7 @@ const essayGroups: EssayGroup[] = [
       "sign-it-on-a-good-day",
       "the-house-question",
       "the-month-with-two-paydays",
+      "the-figure-you-would-get-anyway",
       "what-i-manage-means",
       "which-day-are-you-describing",
       "the-will-you-already-have",
