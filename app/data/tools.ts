@@ -604,6 +604,18 @@ export const tools: Tool[] = [
     essays: ["the-benefit-that-ends-by-default"],
   },
   {
+    id: "maintenance",
+    href: "/maintenance",
+    name: "Child Maintenance: What's the Fair Figure, and Do You Need the CMS?",
+    short: "Child maintenance",
+    when: "You've separated, the children live mostly with one of you, and the money was settled with a round number in a hard week. One of you thinks it's too little, the other too much, and every conversation about it turns into a row. Or there's a CMS case and you don't understand the figure.",
+    ask: "What would the Child Maintenance Service set, how do the nights change it, and do we need the CMS at all?",
+    does: "Works out the figure the CMS formula would set, step by step, from the paying parent's gross income less pension: nil under £7 a week, the £7 flat rate at £100 or less or on a qualifying benefit, the reduced rate to £200, then 12%, 16% or 19% of the first £800 a week for one, two or three or more children and 9%, 12% or 15% above it to £3,000, after a cut of 11%, 14% or 16% for children living with the paying parent, shared between families if there are children elsewhere. Draws the overnight-stay bands to scale (a seventh off from 52 nights, two from 104, three from 156, half and £7 a child from 175), with the nights to the next edge. Prices the three ways to pay: between you (free), Direct Pay (free) and Collect and Pay (20% on top, 4% off). Dates each child's 16th and 20th and shows what the figure becomes when the eldest leaves. Says it's ignored for Universal Credit. Writes the message with the working, the arrangement to sign, and the CMS scripts for a change of income or missed payments.",
+    payoff: "now",
+    models: ["bargaining-in-the-shadow", "notches", "anchoring"],
+    essays: ["the-figure-you-would-get-anyway"],
+  },
+  {
     id: "challenge",
     href: "/challenge",
     name: "The DWP Said No: Challenge It?",
@@ -1111,10 +1123,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "new-baby",
-    title: "A baby's coming, or childcare to pay for",
+    title: "Children: a baby, childcare, and maintenance after separating",
     blurb:
-      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. These count back from the dates and price each one.",
-    toolIds: ["baby", "childcare"],
+      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. These count back from the dates, price each one, and work out the figure the rule would set.",
+    toolIds: ["baby", "childcare", "maintenance"],
   },
   {
     id: "money-calls",

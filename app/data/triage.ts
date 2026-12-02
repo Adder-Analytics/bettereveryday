@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "uc", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "uc", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -826,6 +826,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "bills",
             note: "With the help counted, rework who pays what for the nursery between you.",
+          },
+        },
+      },
+      {
+        id: "maintenance",
+        label: "We've separated, and we can't agree how much child maintenance is fair.",
+        detail: "A round number picked in a hard week, a CMS letter we don't understand, or the nights have changed.",
+        rec: {
+          toolId: "maintenance",
+          because:
+            "Every private arrangement is struck in the shadow of the CMS formula, because either of you can ask for it. It works out that figure step by step from the paying parent's income, the children and the nights, shows where the nights bands have sharp edges, prices paying between you against the CMS's fees, and writes the agreement.",
+          then: {
+            toolId: "budget",
+            note: "If paying it leaves other bills short, child maintenance is a priority debt. Put everything in order.",
           },
         },
       },
