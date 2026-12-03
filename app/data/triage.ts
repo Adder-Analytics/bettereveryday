@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "uc", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -1092,6 +1092,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "budget",
             note: "If the thin month means something won't get paid, put the priority debts first.",
+          },
+        },
+      },
+      {
+        id: "unlocks",
+        label: "I'm on Universal Credit (or might be), and I don't know what else it gets us.",
+        detail: "School meals, Healthy Start, the broadband tariff, free prescriptions: nobody's said what we can ask for.",
+        rec: {
+          toolId: "unlocks",
+          because:
+            "A Universal Credit award opens other things, and most of them need you to ask: being on UC doesn't tell the school, the council or the broadband company. It lists what your claim opens, prices each, sorts them by when you have to act (once, by a deadline, on a date, or every month), flags the lines your pay sits near, and writes the messages.",
+          then: {
+            toolId: "uc",
+            note: "If your pay lands unevenly, see which months' payments drop and which keys go with them.",
           },
         },
       },

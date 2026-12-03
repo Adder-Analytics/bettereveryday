@@ -808,6 +808,18 @@ export const tools: Tool[] = [
     essays: ["the-month-with-two-paydays"],
   },
   {
+    id: "unlocks",
+    href: "/unlocks",
+    name: "What Universal Credit Unlocks: What's Waiting, and What Do You Have to Ask For?",
+    short: "What UC unlocks",
+    when: "You're on Universal Credit, or might get a little of it, and you think the award is all there is. Nobody has mentioned the school meals, the Healthy Start card, the broadband tariff or the savings bonus, and you've never been sure whether you can tick the free-prescription box.",
+    ask: "What does my claim open, what is each worth, which do I have to ask for, and which change with the month?",
+    does: "Lists what a Universal Credit claim opens in your nation, sorted by the clock each runs on: ask once and it keeps going (free school meals, which every UC family in England gets from September 2026, with holiday clubs and pupil premium at £7,400 a year of take-home or less; social broadband at about £12 to £25 a month; water social tariffs and WaterSure; Help to Save's 50% bonus; Council Tax Reduction; 15 funded hours for a two-year-old at £15,400 or less; in Scotland the £28.20-a-week Scottish Child Payment), one-offs with a window (the £500 Sure Start Maternity Grant; Scotland's Best Start payments; Wales's School Essentials Grant; Scotland's clothing grant), decided on a date (the £150 Warm Home Discount on 23 August; Cold Weather Payments; Winter Heating Payment), and re-checked every month (free prescriptions, dental and glasses at £435 or £935 of take-home; Healthy Start at £408). Prices each where it can, marks the ones that depend on a high month or sit just over a line, lets you tick off what you have, dates the windows, and writes the messages to the broadband provider, the water company, the council and the school.",
+    payoff: "now",
+    models: ["gateway-value", "administrative-burden", "notches"],
+    essays: ["every-key-has-its-own-clock"],
+  },
+  {
     id: "sick",
     href: "/sick",
     name: "Off Sick: What Are You Owed, and What Do You Send?",
@@ -1102,10 +1114,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "work",
-    title: "Work: the payslip, off sick, let go, or a job ending",
+    title: "Work and Universal Credit: the payslip, the award and what it opens, off sick, let go",
     blurb:
-      "The tax code on your payslip is wrong and nobody's checked, or you're on Universal Credit and one month's payment drops by hundreds because two paydays landed in it, or you're off sick and the payslip looks thin, or you've been dismissed and don't know if you can do anything, or you're being made redundant and the money on the way out is worked out by hand. Tax codes are a running total that closes on 5 April, sick pay changed in April 2026, tribunal deadlines in October, unfair dismissal in January 2027; holiday, notice and redundancy pay have rules most payslips get wrong. These check each one against what the law gives you, date what's due, and write the letters.",
-    toolIds: ["taxcode", "uc", "sick", "dismissed", "redundancy", "leaving"],
+      "The tax code on your payslip is wrong and nobody's checked, or you're on Universal Credit and one month's payment drops by hundreds because two paydays landed in it, or the award opens school meals, cheaper broadband and free prescriptions nobody mentioned, or you're off sick and the payslip looks thin, or you've been dismissed and don't know if you can do anything, or you're being made redundant and the money on the way out is worked out by hand. Tax codes are a running total that closes on 5 April, sick pay changed in April 2026, tribunal deadlines in October, unfair dismissal in January 2027; holiday, notice and redundancy pay have rules most payslips get wrong. These check each one against what the law gives you, date what's due, and write the letters.",
+    toolIds: ["taxcode", "uc", "unlocks", "sick", "dismissed", "redundancy", "leaving"],
   },
   {
     id: "caring",

@@ -1830,6 +1830,32 @@ export const situations: Situation[] = [
     essays: ["the-month-with-two-paydays"],
   },
   {
+    id: "uc-unlocks",
+    title: "You're on Universal Credit, and you think the award is all there is",
+    scene:
+      "Robin works part-time, has a baby and an eight-year-old, and gets a few hundred pounds of Universal Credit a month. Nobody has mentioned school meals, a Healthy Start card or a cheaper broadband tariff, and Robin pays for the inhaler every month because the free-prescription box looked like a trap.",
+    question: "What else does the claim get us, and what do I have to do to get it?",
+    models: [
+      {
+        id: "gateway-value",
+        move: "Price the claim by what it opens, not by what it pays. A small award is enough for school meals, the Warm Home Discount, a social tariff and Help to Save.",
+      },
+      {
+        id: "administrative-burden",
+        move: "Most of these keys need an application, and the effort falls hardest on the people with least time. Do the once-only ones in one sitting, with the messages written for you.",
+      },
+      {
+        id: "notches",
+        move: "The monthly keys have sharp lines: £408 of take-home for Healthy Start, £435 or £935 for prescriptions. Know which side this month's statement is on before you tick a box.",
+      },
+    ],
+    tool: {
+      id: "unlocks",
+      move: "This is the moment the tool is built for. It lists what the claim opens in your nation, prices each (here about £1,760 a year), sorts them by when you have to act, flags the ones a high month changes, and writes the messages.",
+    },
+    essays: ["every-key-has-its-own-clock"],
+  },
+  {
     id: "off-sick",
     title: "You're off sick and the payslip looks thin",
     scene:
@@ -2279,6 +2305,7 @@ export const situationGroups: SituationGroup[] = [
       "final-payslip",
       "tax-code",
       "uc-two-paydays",
+      "uc-unlocks",
       "off-sick",
       "dismissed",
       "someone-has-died",

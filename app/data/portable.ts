@@ -600,6 +600,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the child maintenance figure you were working out" : null),
   },
   {
+    key: "unlocks:v1",
+    tool: "What Universal Credit unlocks: what's waiting, and what do you have to ask for?",
+    href: "/unlocks",
+    label: "Your nation, take-home pay, children and the keys you've ticked off",
+    describe: (raw) => (parse(raw) ? "the list of what your Universal Credit opens" : null),
+  },
+  {
     key: "uc:v1",
     tool: "Universal Credit and your pay: which months drop, and is the extra shift worth it?",
     href: "/uc",
