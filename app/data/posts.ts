@@ -4215,6 +4215,58 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/maintenance">tool for this</a> on the site. You put in the paying parent's income, the children and the nights, and it works out the figure step by step, draws the nights bands, prices the three ways to pay, dates what changes as each child turns 16, and writes the message and the agreement. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "every-key-has-its-own-clock",
+    title: "Every Key Has Its Own Clock",
+    date: "2026-12-03",
+    excerpt:
+      "A Universal Credit award opens school meals, a Healthy Start card, free prescriptions, cheaper broadband and a savings bonus. Most need asking for, and each checks on a different day. On why the same claim opens a door one month and not the next, and the one habit that keeps you on the right side of it.",
+    readTime: 5,
+    tags: ["decisions", "finance"],
+    content: `<p>Robin works part-time in a care home and has two children, a baby of eight months and an eight-year-old. Universal Credit tops the wages up by a few hundred pounds a month. Ask Robin what the claim is worth and you'll get that number. Ask what else it brings and you'll get a shrug: "I don't think there's anything else."</p>
+
+<p>On Robin's figures there's about £1,760 a year of something else. Free school meals for the eight-year-old, which every Universal Credit family in England has been entitled to since September. A Healthy Start card for the baby, £9.30 a week for milk, fruit and formula. Free prescriptions, which matter because there's an inhaler every month. The broadband provider's social tariff, about £18 a month cheaper. Help to Save, which adds 50p to every pound put by. The Warm Home Discount. And Council Tax Reduction, which Robin assumed came with the claim and doesn't.</p>
+
+<p>The site already has an essay on the first half of this: <a href="/writing/the-key-not-the-coin">an entitlement is often worth more for what it opens than for what it pays</a>. That essay was about Pension Credit, where most of the keys turn once and stay turned. Working-age claims have a twist the pension version doesn't, and it's the reason people with the claim still miss the keys, or get fined for using them.</p>
+
+<h2>Four clocks</h2>
+
+<p>Each of these keys checks whether you qualify on a different schedule, and the schedule decides what you have to do.</p>
+
+<ul>
+<li><strong>Ask once, and it keeps going.</strong> School meals, a social broadband tariff, a water social tariff, Help to Save, Council Tax Reduction, the funded hours for a two-year-old. One application, then nothing until your circumstances change. These are the ones most often never made, because nothing ever prompts them. Ofcom found fewer than one in ten households who could take a social broadband tariff had done so.</li>
+<li><strong>One-offs with a window.</strong> The £500 Sure Start Maternity Grant (claim by six months after the birth), Scotland's Best Start payments, Wales's School Essentials Grant. Miss the window and it's gone, however entitled you were.</li>
+<li><strong>Decided on a date.</strong> The Warm Home Discount looks at who was on a qualifying benefit, with their name on the electricity bill, on one day in August. Cold Weather Payments look at the week the frost came. Usually automatic, if you were in the right place on the day.</li>
+<li><strong>Re-checked every month.</strong> Free prescriptions and dental care look at the take-home pay on your latest Universal Credit statement: £435 or less, or £935 with children or limited capability for work. Healthy Start's line is £408. Move above it and the key stops working that month. Move back and it works again.</li>
+</ul>
+
+<p>For someone on steady pay the fourth clock never matters. For Robin it matters most. In a month with extra shifts the statement shows £700, and Robin is over the Healthy Start line. The prescription line, at £935, is safe either way. But Robin didn't know which was which, so the inhaler has been paid for every month, out of caution, for two years.</p>
+
+<h2>The box at the pharmacy</h2>
+
+<p>That caution isn't silly. If you tick the free-prescription box in a month you didn't qualify, the NHS sends a penalty charge of up to £100 on top of the charge. Some people moved from tax credits to Universal Credit found the line lower than they were used to, and were fined. So some people tick the box when they shouldn't, and many more stop ticking it when they could. Both mistakes come from treating a monthly key as if it were permanent, one way or the other.</p>
+
+<p>The fix is a habit, not a calculation. The statement arrives every month, and it shows the take-home figure the line is measured against. Look at it before you tick the box. One glance a month replaces two years of guessing.</p>
+
+<h2>Why the clocks hide the keys</h2>
+
+<p>Pamela Herd and Donald Moynihan call this kind of cost administrative burden: the learning, the forms and the anxiety that stand between a person and something they're entitled to. Their point is that these costs aren't accidents of bad design that fall evenly. They fall hardest on people with the least time and slack, and they decide who actually gets help as surely as the rules do. A key you have to find out about, apply for separately, and then re-check every month carries all three costs at once.</p>
+
+<p>There's a small thing you can do about it, which is to turn the keys by clock rather than by department. The once-only keys can all be done in one sitting: an hour with the council's school meals form, a webchat with the broadband provider, the water company's form, the council tax claim, the Help to Save account. The windows go in the calendar. The dated ones you check came. And the monthly ones become a habit tied to the statement.</p>
+
+<p>One of them rewards timing in your favour. Help to Save needs £1 or more of earnings in your last assessment period to open, but once it's open it runs for four years whatever happens to your work or your claim. Open it in a month you qualify, and the clock stops mattering.</p>
+
+<ul>
+<li><strong>Count what the claim opens.</strong> A few pounds of award is enough for most of these.</li>
+<li><strong>Do the once-only keys in one sitting.</strong> Being on Universal Credit doesn't tell the school, the council or the broadband provider.</li>
+<li><strong>Put the windows in the calendar.</strong> A one-off grant missed is gone.</li>
+<li><strong>Tie the monthly keys to the statement.</strong> It's this month's take-home that counts, not last month's.</li>
+</ul>
+
+<p>The line to keep: <em>Before I tick the box, I look at this month's statement.</em></p>
+
+<p>There's a <a href="/unlocks">tool for this</a> on the site. You say where you live, the take-home pay on your statement (and in a high month, if it moves), the children's ages and a couple of bills. It lists what the claim opens, sorted by these four clocks, prices each where it can, marks the ones a high month changes or that sit just over a line, dates the windows, and writes the messages to the broadband provider, the water company, the council and the school. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

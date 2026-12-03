@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A few hundred pounds of Universal Credit, a baby and an
+              eight-year-old, and nobody has mentioned the school meals, the
+              Healthy Start card or the cheaper broadband.{" "}
+              <Link
+                href="/unlocks"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                What Universal Credit unlocks
+              </Link>{" "}
+              lists what the claim opens and{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                sorts it by when you have to act
+              </span>
+              : ask once, a window that closes, a date that decides, or a check
+              every month against the statement. It prices each, flags the
+              lines a high month crosses, and writes the messages. A new{" "}
+              <Link
+                href="/writing/every-key-has-its-own-clock"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               Separated since the summer, £200 a month &ldquo;for now&rdquo;
               picked in a hard week, and every conversation about it turning
               into a row.{" "}
@@ -154,32 +179,6 @@ export default function Now() {
                 essay
               </Link>{" "}
               and a new model, Attribute Substitution, go with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Council tax and electricity behind, four other debts whose
-              minimums come to £222 a month, £166 left after essentials, and a
-              card company that texts every day, so it&rsquo;s the one getting
-              paid.{" "}
-              <Link
-                href="/budget"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Can&rsquo;t pay everyone
-              </Link>{" "}
-              writes the income and spending statement creditors ask for,{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                pays the debts that can cost you your home or liberty first and
-                shares the rest by what each is owed
-              </span>
-              , and drafts a letter to each. Several tools that said
-              &ldquo;attach a statement&rdquo; now hand off to it. A new{" "}
-              <Link
-                href="/writing/the-loudest-creditor"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
             </li>
           </ul>
         </section>
