@@ -352,7 +352,7 @@ export const models: Model[] = [
     tagline: "Most deals never reach the rule, but every deal is struck against what the rule would give. Know that number before you negotiate.",
     explanation:
       "Robert Mnookin and Lewis Kornhauser (\"Bargaining in the Shadow of the Law: The Case of Divorce\", Yale Law Journal, 1979) pointed out that very few divorcing couples have a court decide anything; they settle. But each side knows roughly what a court would do if they didn't, and that expected outcome sets the range of deals either will accept. The law's biggest effect is on the cases it never sees. Two things follow. First, a private deal far from the default isn't stable, only unchallenged: the side it shortchanges can walk away to the rule at any time, and eventually does. Second, when the default is computable, it makes a natural focal point (Thomas Schelling, The Strategy of Conflict, 1960): a number neither side chose, so neither has to concede to the other, and the argument shrinks from who deserves what to whether the inputs are right. UK child maintenance is a clean case: either parent can ask the Child Maintenance Service, which applies a published formula, so the CMS figure is the one any private arrangement has to beat for both. The move is to work out the default first, show the working, and agree near it in writing. The tool Child Maintenance does that.",
-    essays: ["the-figure-you-would-get-anyway"],
+    essays: ["the-figure-you-would-get-anyway", "twenty-years-to-catch-up"],
   },
   {
     id: "aliasing",

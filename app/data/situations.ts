@@ -1280,6 +1280,32 @@ export const situations: Situation[] = [
     essays: ["the-whole-year-falls-due"],
   },
   {
+    id: "mortgage-behind",
+    title: "You're behind on the mortgage",
+    scene:
+      "Kai's five-year fix ended in the spring and the payment went from £720 to £1,040. Then the hours were cut. Three payments later the arrears are £3,120, and the lender's letter wants £1,300 a month to clear them in a year and mentions court. Kai can find £900. The letters are going unopened now.",
+    question: "Is the house gone, and what on earth do I offer?",
+    models: [
+      {
+        id: "bargaining-in-the-shadow",
+        move: "The letter's £1,300 is an opening position, not the rule. In England and Wales a court starts from the whole remaining term as the time to catch up: £3,120 over 19 years is £13.68 a month. Every plan you agree with the lender is struck in that shadow, so know the figure before you ring.",
+      },
+      {
+        id: "ostrich-effect",
+        move: "Not opening the letters feels like holding things still. It isn't: each stage closes options the last one had. While you're up to date, a longer term or six months of interest-only is a request; after a missed payment, a negotiation; at court, the judge's call. Open the newest letter today.",
+      },
+      {
+        id: "cost-of-delay",
+        move: "The extra interest on a longer term is real (about £47,000 here if never shortened), but it's the price of staying through a bad year, and you can shorten the term again when the hours come back. Waiting costs the arrears fees, the court costs and the options.",
+      },
+    ],
+    tool: {
+      id: "mortgage",
+      move: "This is the moment the tool is built for. It says what the lender can and can't do at the letter stage, sets the 12-month demand beside the term-spread figure, prices each way of making the payment fit (here an eight-year extension with the arrears added, about £888), and writes the offer.",
+    },
+    essays: ["twenty-years-to-catch-up"],
+  },
+  {
     id: "tax-return-due",
     title: "Your tax return is due and you can't pay the bill",
     scene:
@@ -2295,6 +2321,7 @@ export const situationGroups: SituationGroup[] = [
       "energy-arrears-meter",
       "old-debt-letter",
       "council-tax-behind",
+      "mortgage-behind",
       "tax-return-due",
       "bailiff-letter",
       "benefit-decision",

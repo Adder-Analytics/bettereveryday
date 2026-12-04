@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -952,6 +952,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "budget",
             note: "If there are other debts too, council tax comes first; this shares what's left fairly between the rest and writes the statement.",
+          },
+        },
+      },
+      {
+        id: "mortgage",
+        label: "I'm behind on the mortgage, or about to be.",
+        detail: "The payment jumped when the fix ended, or the income dropped. A letter wants the arrears cleared in a year, or mentions court.",
+        rec: {
+          toolId: "mortgage",
+          because:
+            "The lender has to consider ways to make the payment fit and justify what it offers, and in England and Wales a court starts from the whole remaining term as the time you can take to catch up, not the year the letter asks for. It says what the lender can do at your stage, prices each option against what you can pay, and writes the offer.",
+          then: {
+            toolId: "budget",
+            note: "Write the income and spending statement the lender will ask for: the mortgage comes before cards and loans.",
           },
         },
       },
