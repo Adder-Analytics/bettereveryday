@@ -568,6 +568,18 @@ export const tools: Tool[] = [
     essays: ["the-whole-year-falls-due"],
   },
   {
+    id: "mortgage",
+    href: "/mortgage",
+    name: "Behind on the Mortgage: What Can the Lender Do, and What Do You Offer?",
+    short: "Behind on the mortgage",
+    when: "The fixed rate ended and the payment jumped, or the hours were cut, and you've missed a mortgage payment or soon will. The lender's letter asks for the arrears cleared within a year on top of the full payment, mentions court, and reads as if the home is already on the line.",
+    ask: "What can the lender actually do at this stage, what would make the payment fit, and what do I offer?",
+    does: "Reads your stage (up to date but struggling, behind, a letter warning of court, court papers, an order) in England and Wales, Scotland or Northern Ireland, and says what the lender must and mustn't do there: the FCA's rules that it consider options suited to you and justify the one it offers, the Mortgage Charter (interest-only for six months or a longer term without a new affordability check while you're up to date; no repossession without consent within 12 months of the first missed payment), the pre-action protocol or Scotland's pre-action requirements, and the hearing, where free legal advice is available whatever your income. Sets the letter's 12-month demand beside the arrears spread over the whole remaining term, which is where a court in England and Wales starts (Cheltenham & Gloucester v Norgan). Prices each way to make the payment fit against what you can pay: an arrangement, the term spread, adding the arrears to the balance, the smallest term extension that fits (and the extra interest it costs), six months of interest-only, Support for Mortgage Interest (interest on up to £200,000 at 3.66% paid to the lender after three months on Universal Credit, or straight away on Pension Credit), or a reduced payment with an end date. Picks the one to ask for, dates the Charter year, the SMI start and the hearing, and writes the offer letter and the notes for court. Buy-to-let gets a pointer.",
+    payoff: "now",
+    models: ["bargaining-in-the-shadow", "ostrich-effect", "cost-of-delay"],
+    essays: ["twenty-years-to-catch-up"],
+  },
+  {
     id: "bereavement",
     href: "/bereavement",
     name: "Someone Has Died: What's Due, and When?",
@@ -1101,8 +1113,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a tax return due, a collector chasing an old debt, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "refund", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "taxreturn", "collector", "bailiff", "challenge"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "refund", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "bailiff", "challenge"],
     compact: true,
   },
   {

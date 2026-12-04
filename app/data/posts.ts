@@ -4267,6 +4267,62 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/unlocks">tool for this</a> on the site. You say where you live, the take-home pay on your statement (and in a high month, if it moves), the children's ages and a couple of bills. It lists what the claim opens, sorted by these four clocks, prices each where it can, marks the ones a high month changes or that sit just over a line, dates the windows, and writes the messages to the broadband provider, the water company, the council and the school. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "twenty-years-to-catch-up",
+    title: "Twenty Years to Catch Up",
+    date: "2026-12-04",
+    excerpt:
+      "A mortgage arrears letter asks for the arrears cleared within a year, on top of the full payment. A court in England and Wales starts from the whole remaining term. On why the letter's number isn't the rule, why the real problem is usually the monthly payment, and why the best time to ask is before you're behind.",
+    readTime: 5,
+    tags: ["decisions", "finance"],
+    content: `<p>Kai's five-year fix ended in the spring. At 1.9% the mortgage had been £720 a month; on the lender's new rate of 5.4% it was £1,040. Then the hours at work were cut. Three payments slipped, and the arrears reached £3,120. The lender's letter was polite and clear: pay the £1,040, plus £260 a month to clear the arrears within a year, or it may have to consider court action.</p>
+
+<p>Kai can find £900 a month. The letter asks for £1,300. The gap is £400, and the conclusion feels obvious: it can't be done, so the house is going. The letters start going unopened.</p>
+
+<p>Almost everything in that conclusion is wrong, and it's worth seeing why, because about 76,000 UK homeowners are behind by 2.5% of the balance or more (usually several months of payments) and many more are where Kai was in the spring.</p>
+
+<h2>The letter's year and the law's twenty</h2>
+
+<p>The £260 a month comes from the lender's choice of twelve months to clear the arrears. It's a sensible opening position for a lender. It isn't a rule.</p>
+
+<p>In England and Wales, a lender that wants the home has to ask a court, and the court can adjourn or suspend the order if the borrower is likely to pay the arrears "within a reasonable period". In 1995 the Court of Appeal decided what reasonable means in a case called <em>Cheltenham &amp; Gloucester v Norgan</em>: the starting point is the whole remaining term of the mortgage. Kai has 19 years left. £3,120 over 19 years is £13.68 a month.</p>
+
+<p>That doesn't mean a judge will always order the slowest plan. The court asks whether the plan is realistic, whether the lender's security is safe, and whether you can keep it up. But it means the number in the letter and the number a court starts from can be twenty times apart, and every deal you strike with the lender is struck in the shadow of the second one. Lenders know this. Most borrowers don't.</p>
+
+<h2>The real problem is the £1,040</h2>
+
+<p>Once you see the arrears spread over the term, something else becomes clear. Kai's problem was never the £260. It was that the £1,040 itself doesn't fit into £900. A plan that handles the arrears but not the payment fails in the second month.</p>
+
+<p>That's where the lender's other obligations come in. The FCA's rules, tightened in 2024, require lenders to consider a range of options suited to the borrower (a longer term, interest-only for a while, adding the arrears to the balance, a reduced payment for a period) and to be able to justify the option they offer. For Kai, adding the arrears to the balance and lengthening the term by eight years brings the payment to about £888. Six months of interest-only, about £680, would bridge the gap while the hours recover.</p>
+
+<p>Neither is free. The longer term costs about £47,000 more interest over the life of the loan, if Kai never shortens it again. That sounds enormous until you set it beside the alternative, which is a forced sale, the lender's costs on top, and renting at a time when rents are high. The extra interest is the price of staying through a bad year, and it can be cut later by overpaying or shortening the term when things improve.</p>
+
+<h2>Each stage closes a door</h2>
+
+<p>The ostrich effect is the name for avoiding information you expect to be bad: not checking the balance, not opening the letter. It feels like holding things still. With mortgage arrears, it isn't, because the options narrow at each stage.</p>
+
+<ul>
+<li><strong>Up to date but struggling.</strong> Under the Mortgage Charter, which most big lenders have signed, you can switch to interest-only for six months or lengthen the term without a new affordability check. It's a request, not a negotiation.</li>
+<li><strong>Behind.</strong> The lender must still consider the options, but now it's weighing them against a record of missed payments, and arrears fees are being added.</li>
+<li><strong>A letter warning of court.</strong> The pre-action protocol (in Scotland, legally binding pre-action requirements) expects the lender to try to agree a plan and to consider postponing if you've claimed Support for Mortgage Interest, are selling, or have a complaint with the ombudsman.</li>
+<li><strong>Court.</strong> A judge decides. Free legal advice is available at court whatever your income, and a plan backed by a budget usually gets an order suspended on terms, so you stay while you keep to it.</li>
+</ul>
+
+<p>Kai's unopened letters weren't buying time. They were spending it.</p>
+
+<h2>What to do with the shadow</h2>
+
+<ul>
+<li><strong>Pay the monthly payment first.</strong> Before cards, loans or catalogues. Lenders and courts look first at whether the arrears are still growing.</li>
+<li><strong>Work out the term-spread figure.</strong> Arrears divided by the months left. Know it before you ring.</li>
+<li><strong>Fix the payment, not just the arrears.</strong> Ask for the specific option that makes it fit, in writing, with a budget, and ask the lender to say why if it won't.</li>
+<li><strong>Ask early.</strong> The best time is before the first missed payment.</li>
+</ul>
+
+<p>The line to keep: <em>The monthly payment goes first. Then the arrears, at a rate I can keep for as long as it takes.</em></p>
+
+<p>There's a <a href="/mortgage">tool for this</a> on the site. You give the stage, the payment, the arrears, the balance, the rate, the years left and what you can pay. It says what the lender can and can't do at that stage in your part of the UK, sets the letter's demand beside the term-spread figure, prices each way to make the payment fit, picks the one to ask for, and writes the letter. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              The fixed rate ended, the payment jumped by £320, the hours were
+              cut, and the lender&rsquo;s letter wants the arrears cleared in a
+              year on top of the full payment.{" "}
+              <Link
+                href="/mortgage"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Behind on the mortgage
+              </Link>{" "}
+              says what the lender can and can&rsquo;t do at your stage, sets
+              the letter&rsquo;s demand beside{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the arrears spread over the whole remaining term
+              </span>
+              , where a court in England and Wales starts, prices each way to
+              make the payment fit, and writes the offer. A new{" "}
+              <Link
+                href="/writing/twenty-years-to-catch-up"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A few hundred pounds of Universal Credit, a baby and an
               eight-year-old, and nobody has mentioned the school meals, the
               Healthy Start card or the cheaper broadband.{" "}
@@ -154,33 +179,7 @@ export default function Now() {
               </Link>{" "}
               and a new model, Aliasing, go with it.
             </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Dad, 84, can&rsquo;t go home from hospital, the ward has a list of
-              care homes at £1,250 a week, and the family is already asking
-              whether the house will have to be sold.{" "}
-              <Link
-                href="/carehome"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Paying for a care home
-              </Link>{" "}
-              asks{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                whether the NHS should be paying before anyone talks about
-                money
-              </span>
-              , then whether the house counts at all, how long the savings
-              last, and when to tell the council (before the money runs down,
-              not after). It drafts the letters. A new{" "}
-              <Link
-                href="/writing/the-house-question"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              and a new model, Attribute Substitution, go with it.
-            </li>
-          </ul>
+</ul>
         </section>
 
         {/* What it's built on — the principles that decide what gets built and,

@@ -665,6 +665,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "a council tax letter being dealt with" : null),
   },
   {
+    key: "mortgage:v1",
+    tool: "Behind on the mortgage: what can the lender do, and what do you offer?",
+    href: "/mortgage",
+    label: "Your stage, the mortgage figures and what you can pay",
+    describe: (raw) => (parse(raw) ? "the mortgage arrears plan you were working out" : null),
+  },
+  {
     key: "bailiff:v1",
     tool: "A bailiff's letter",
     href: "/bailiff",
