@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              The landlord is selling, the notice has a date six weeks away,
+              and the council&rsquo;s front desk says to come back when
+              there&rsquo;s a court date.{" "}
+              <Link
+                href="/homeless"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Losing your home
+              </Link>{" "}
+              lists what the council owes you at your stage, shows that{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                a conversation at the desk isn&rsquo;t a decision
+              </span>
+              , dates the 56 days and the 21-day review deadline, and writes
+              the application, the review request or the reply to an offer. A
+              new{" "}
+              <Link
+                href="/writing/the-desk-is-not-the-decision"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               The fixed rate ended, the payment jumped by £320, the hours were
               cut, and the lender&rsquo;s letter wants the arrears cleared in a
               year on top of the full payment.{" "}
@@ -153,31 +178,6 @@ export default function Now() {
                 essay
               </Link>{" "}
               and a new model, Bargaining in the Shadow of the Law, go with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Paid every four weeks on Universal Credit, £1,036 most months,
-              then £459 one August with no warning and the rent due.{" "}
-              <Link
-                href="/uc"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Universal Credit and your pay
-              </Link>{" "}
-              lines your paydays up against the assessment periods and shows{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                which payments drop, and that over the year it usually isn&rsquo;t
-                a cut at all
-              </span>
-              , just pay arriving early. It dates what to put aside, says when
-              the pattern does cost you, prices extra hours after the 55% taper,
-              and writes the journal messages. A new{" "}
-              <Link
-                href="/writing/the-month-with-two-paydays"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              and a new model, Aliasing, go with it.
             </li>
 </ul>
         </section>

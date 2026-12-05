@@ -94,6 +94,7 @@ const essayGroups: EssayGroup[] = [
       "the-price-of-your-signature",
       "check-the-denominator",
       "the-date-on-the-notice",
+      "the-desk-is-not-the-decision",
       "they-dont-know-until-its-written",
       "the-first-no-is-a-draft",
       "the-whole-year-falls-due",

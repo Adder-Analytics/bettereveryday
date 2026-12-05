@@ -744,6 +744,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "a notice to leave being checked" : null),
   },
   {
+    key: "homeless:v1",
+    tool: "Losing your home: what does the council have to do?",
+    href: "/homeless",
+    label: "Where you are with the council, and your household",
+    describe: (raw) => (parse(raw) ? "a homelessness application you were working on" : null),
+  },
+  {
     key: "rent:v1",
     tool: "The rent's going up",
     href: "/rent",

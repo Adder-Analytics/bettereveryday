@@ -4323,6 +4323,62 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/mortgage">tool for this</a> on the site. You give the stage, the payment, the arrears, the balance, the rate, the years left and what you can pay. It says what the lender can and can't do at that stage in your part of the UK, sets the letter's demand beside the term-spread figure, prices each way to make the payment fit, picks the one to ask for, and writes the letter. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-desk-is-not-the-decision",
+    title: "The Desk Is Not the Decision",
+    date: "2026-12-05",
+    excerpt:
+      "Someone about to lose their home goes to the council and is told to come back when the bailiffs come. Most people take that as the answer. On why a conversation at the front desk isn't a decision, why the law runs on paper, and why ten minutes of email moves the burden back where it belongs.",
+    readTime: 5,
+    tags: ["decisions"],
+    content: `<p>Dee rents a flat in England with two children, aged six and nine. In the autumn the landlord decided to sell and served a section 8 notice. The date in it is six weeks away. Rents nearby have gone up by about £300 a month since Dee moved in, and there's no deposit saved for a new place.</p>
+
+<p>So Dee goes to the council. The officer at the front desk is kind, and busy, and says what officers at front desks across the country say most weeks: there's nothing we can do yet; come back when you've got a court date. Dee goes home and waits.</p>
+
+<p>That conversation lasted four minutes, and nothing in it was a decision.</p>
+
+<h2>What the law actually runs on</h2>
+
+<p>The homelessness law in England (Part 7 of the Housing Act 1996, rebuilt by the Homelessness Reduction Act 2017) doesn't start with a judgment about whether you deserve help. It starts with a threshold. Once a council has <em>reason to believe</em> that you may be homeless, or may become homeless within 56 days, it has to accept an application and make inquiries. Reason to believe, not proof. There's no form you have to fill in first, no evidence you have to bring first, no appointment you need.</p>
+
+<p>Dee's date is within 56 days, so Dee is "threatened with homelessness". Since May 2026 a valid section 8 notice with a date within 56 days counts on its own, and the council's duty can't end just because the 56 days pass while the family is still at risk. From the moment Dee walked in, the council owed an assessment, a written personal housing plan, and reasonable steps to help the family keep the flat or find another: talking to the landlord, perhaps, or a deposit and rent in advance somewhere else. And because there are children, if the family did lose the flat the council would have to give them somewhere to stay straight away, while it looked into the rest.</p>
+
+<p>None of that depends on a court date. The government's own guidance says councils shouldn't expect a private tenant with a valid notice to wait for the bailiffs.</p>
+
+<h2>Why the desk feels like the answer</h2>
+
+<p>Three things make the conversation feel final.</p>
+
+<p>The first is <a href="/models#authority-bias">authority bias</a>: we respond to the look of authority more than to its substance. The officer stands behind a counter with the council's name above it, and speaks with the confidence of someone who says this every day. It feels like the council has spoken. But the Act puts decisions in a particular form for a reason: after inquiries, in writing, with reasons, and with a right to ask a more senior officer to review them within 21 days. A conversation at the counter has none of that. It's an opinion with a lanyard.</p>
+
+<p>The second is <a href="/models#administrative-burden">administrative burden</a>, Pamela Herd and Donald Moynihan's name for the costs a system puts between people and what they're entitled to: learning what you're owed, doing the paperwork, and the psychological cost of being told no. Being sent away costs nothing to the system and a great deal to the person: another trip, another queue, the feeling of having already asked. Most people don't come back. That isn't a side effect. When demand outstrips supply, as it does with 135,000 households in temporary accommodation, it's how rationing happens without anyone deciding to ration.</p>
+
+<p>The third is that waiting feels safe. It isn't. The 56 days before the date are the prevention window, the only stretch when there's time to negotiate with a landlord, find a deposit or line up somewhere near school. Dee's family waiting for the bailiffs spends that window and leaves only emergency options, which are usually a room in a hostel, often in another borough.</p>
+
+<h2>Turning a conversation into a case</h2>
+
+<p>The fix is almost embarrassingly small. Write it down.</p>
+
+<p>An email to the council's homelessness team that says: I'm applying for help as someone threatened with homelessness under Part 7 of the Housing Act 1996; here's the notice; here's my household; please accept my application, assess my case and give me a personal housing plan; and if you decide you don't owe me a duty, please give me that decision in writing so I can ask for a review.</p>
+
+<p>That email does three things the conversation didn't. It puts a date on the application. It names the duties, so a reply has to engage with them. And it means any no has to come back as a decision, which starts a clock the applicant controls: 21 days to ask for a review by someone who wasn't involved. The burden moves back to the side of the counter where the law put it.</p>
+
+<p>The same move works at every stage. Offered somewhere unsuitable? Refusing a final offer can end the council's duty altogether, but you can accept it and ask for a review of its suitability anyway, so the safe order is to take the roof and challenge it in writing. Told you made yourself homeless? That's a decision with a strict legal test (a deliberate act, causing the loss of a home it was reasonable to keep), and it has the same 21-day review. In each case the question isn't "what did they say?" but "what did they decide, in writing, and when?"</p>
+
+<h2>What to keep</h2>
+
+<ul>
+<li><strong>Apply in writing.</strong> Phone or visit if you like, then confirm it by email the same day.</li>
+<li><strong>Ask for decisions on paper.</strong> If the answer is no, ask for it in writing with the reasons.</li>
+<li><strong>Watch the 21 days.</strong> A short review request in time keeps the right; the reasons can follow.</li>
+<li><strong>Take the roof, then challenge it.</strong> Accept an offer and ask for a review, rather than refusing.</li>
+<li><strong>Keep a log.</strong> Dates, names, what was said. If it ever comes to a review, that's your evidence.</li>
+</ul>
+
+<p>The line to keep: <em>I ask in writing, I get the answer in writing, and I don't take a conversation as a decision.</em></p>
+
+<p>There's a <a href="/homeless">tool for this</a> on the site. You say where you are with the council, what's happening and who's in your household. It lists what the council owes you at that point, marked owed now, likely or later, dates the 56 days and the review deadline, and writes the application, the review request or the reply to an offer. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
