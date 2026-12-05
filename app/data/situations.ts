@@ -1746,6 +1746,32 @@ export const situations: Situation[] = [
     essays: ["the-date-on-the-notice"],
   },
   {
+    id: "council-turned-away",
+    title: "The council told you to come back when the bailiffs come",
+    scene:
+      "Dee rents a flat with two children. The landlord is selling, and the section 8 notice has a date six weeks away. Rents nearby are £300 a month more. At the council's front desk Dee is told, kindly, to come back when there's a court date. Dee goes home and waits.",
+    question: "Do I really have to wait for bailiffs before anyone helps?",
+    models: [
+      {
+        id: "authority-bias",
+        move: "The person at the desk sounds like the council speaking. But a conversation isn't a decision: once there's reason to believe you may be homeless within 56 days, the council must take an application, and any no has to come in writing, with reasons and a right to review. Treat what you were told as an opinion until it's on paper.",
+      },
+      {
+        id: "administrative-burden",
+        move: "Being sent away is a cost put between you and what the law says you're owed: one more trip, one more call, the feeling of having been told. Most people don't come back. An email with your application in it costs ten minutes and moves the burden back to the council.",
+      },
+      {
+        id: "cost-of-delay",
+        move: "The 56 days before the date are the prevention window: time to negotiate with the landlord, find a deposit, line up somewhere else. Waiting for the bailiffs spends the window and leaves only emergency options, usually temporary accommodation far from school.",
+      },
+    ],
+    tool: {
+      id: "homeless",
+      move: "This is the moment the tool is built for. It says what the council owes Dee today (the prevention duty, an assessment and a written plan, and as a family with children, somewhere to stay if they lose the flat), dates the 56 days, and writes the application that turns the conversation into a case.",
+    },
+    essays: ["the-desk-is-not-the-decision"],
+  },
+  {
     id: "redundancy-offer",
     title: "You're being made redundant",
     scene:
@@ -2328,6 +2354,7 @@ export const situationGroups: SituationGroup[] = [
       "repair-not-fixed",
       "rent-going-up",
       "notice-to-leave",
+      "council-turned-away",
       "redundancy-offer",
       "final-payslip",
       "tax-code",

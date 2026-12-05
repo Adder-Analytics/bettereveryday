@@ -748,6 +748,18 @@ export const tools: Tool[] = [
     essays: ["the-date-on-the-notice"],
   },
   {
+    id: "homeless",
+    href: "/homeless",
+    name: "Losing Your Home: What Does the Council Have to Do?",
+    short: "Asking the council for help",
+    when: "You're about to lose your home, or already have: a notice, an eviction date, family saying you have to go, a relationship ending, somewhere that isn't safe. You went to the council and were told to come back when there's a bailiff date, that you're not a priority, or handed a list of letting agents. Or you've had a letter saying no, or an offer of somewhere that won't work.",
+    ask: "What does the council actually have to do for me now, and what do I send?",
+    does: "Reads where you are with the council in England (about to lose your home, homeless now, turned away, applied and waiting, offered somewhere, a decision letter) and lists what it owes you at that point under Part 7 of the Housing Act 1996, each marked owed now, likely, or later: an application and inquiries once it has reason to believe you may be homeless or threatened within 56 days, with no form or proof required first; a written assessment and personal housing plan; help to keep your home or find another (the prevention duty, which since May 2026 a valid section 8 notice triggers on its own); somewhere to stay straight away if it has reason to believe you may be in priority need (children, pregnancy, 16 or 17, a care leaver under 21, domestic abuse, an emergency, or vulnerability through health, age or leaving an institution); 56 days of help to find somewhere; and the main housing duty. Dates the 56-day line, the relief duty and the 21-day review deadline. Writes the application (including after being turned away, saying a conversation isn't a decision), the review request with a request for your file and for accommodation pending review, or the reply to an offer that accepts it and asks for a review of suitability, because refusing can end the duty. Wales, Scotland and Northern Ireland get a pointer.",
+    payoff: "now",
+    models: ["authority-bias", "administrative-burden", "cost-of-delay"],
+    essays: ["the-desk-is-not-the-decision"],
+  },
+  {
     id: "repairs",
     href: "/repairs",
     name: "The Landlord Won't Fix It: What Now?",
@@ -1119,10 +1131,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "renting",
-    title: "Renting: repairs, the rent, a notice to leave, the deposit",
+    title: "Renting and your home: repairs, the rent, a notice to leave, the deposit, the council",
     blurb:
-      "The landlord won't fix the damp, is putting the rent up, wants the home back, or is keeping the deposit. The rules for renters in England changed on 1 May 2026, and social tenants now have Awaab's Law. These check where you stand, date what matters, and write the letter.",
-    toolIds: ["repairs", "rent", "notice", "deposit"],
+      "The landlord won't fix the damp, is putting the rent up, wants the home back, or is keeping the deposit, or you're about to lose your home and need the council. The rules for renters in England changed on 1 May 2026, and social tenants now have Awaab's Law. These check where you stand, date what matters, and write the letter.",
+    toolIds: ["repairs", "rent", "notice", "homeless", "deposit"],
   },
   {
     id: "work",

@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -1050,6 +1050,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "debts",
             note: "If rent arrears are part of it, see what to pay first: rent is a priority debt.",
+          },
+        },
+      },
+      {
+        id: "homeless",
+        label: "I'm losing my home, or have lost it, and the council isn't helping.",
+        detail: "A notice, an eviction date, family saying go, nowhere safe tonight. Or the council sent me away, said no in a letter, or offered somewhere that won't work.",
+        rec: {
+          toolId: "homeless",
+          because:
+            "Once the council has reason to believe you may be homeless, or may be within 56 days, it has to take an application, and every decision after that comes in writing and can be reviewed. What you're told at the desk isn't one. It lists what the council owes you at your stage, dates the 56 days and the 21-day review deadline, and writes the application, the review request or the reply to an offer.",
+          then: {
+            toolId: "notice",
+            note: "If it's a notice from a private landlord, check whether it's valid and when the landlord could really go to court.",
           },
         },
       },
