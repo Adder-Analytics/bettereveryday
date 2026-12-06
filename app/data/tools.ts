@@ -628,6 +628,18 @@ export const tools: Tool[] = [
     essays: ["the-figure-you-would-get-anyway"],
   },
   {
+    id: "ehcp",
+    href: "/ehcp",
+    name: "Support at School: Getting an EHC Plan, and When the Council Says No",
+    short: "An EHC plan for your child",
+    when: "Your child is struggling at school, or can't face going, or manages only mornings on a part-time timetable. You ask about an education, health and care plan and hear that it needs a diagnosis first, that they're making progress, that the school has to spend £6,000 before anyone will look, or that they don't meet the council's criteria. Or you've asked and the council has gone quiet, said no, sent a draft full of \"access to\", stopped delivering what the plan says, or wants to end it.",
+    ask: "What does the law actually ask, what's the council's deadline, and what do I send?",
+    does: "Reads where you are with an EHC plan in England (no plan yet, waiting, refused an assessment, refused a plan, a draft, a final plan, support not delivered, an annual review, a school move, the plan being ended) and sets the council's statutory clock against today: 6 weeks to decide whether to assess, 16 to decide on a plan, 15 days to comment on a draft, 20 weeks to the final plan; 4 and 12 weeks after a review; the new school named by 15 February (31 March for post-16); two months to appeal, after a mediation certificate due in 3 working days. Answers what you've been told (a diagnosis, progress, the £6,000, the school's agreement, masking, age, a panel's threshold) with the legal test: the child may have special educational needs and may need a plan (s.36(8)). Writes the request for an assessment, the chase letter, the email to the mediation adviser, the letter asking the council to think again, the response to a draft (specific, quantified section F; the school you want), the letter when section F isn't delivered (s.42, an absolute duty), the review and phase-transfer letters, and, if your child is out of school, the letter asking the council to arrange full-time education now (s.19). Says the 2026 White Paper isn't law. Wales, Scotland and Northern Ireland get a pointer.",
+    payoff: "now",
+    models: ["administrative-burden", "authority-bias", "base-rates"],
+    essays: ["two-mays"],
+  },
+  {
     id: "challenge",
     href: "/challenge",
     name: "The DWP Said No: Challenge It?",
@@ -1159,10 +1171,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "new-baby",
-    title: "Children: a baby, childcare, and maintenance after separating",
+    title: "Children: a baby, childcare, support at school, and maintenance after separating",
     blurb:
-      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. These count back from the dates, price each one, and work out the figure the rule would set.",
-    toolIds: ["baby", "childcare", "maintenance"],
+      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
+    toolIds: ["baby", "childcare", "ehcp", "maintenance"],
   },
   {
     id: "money-calls",
