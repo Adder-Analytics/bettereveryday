@@ -4379,6 +4379,60 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/homeless">tool for this</a> on the site. You say where you are with the council, what's happening and who's in your household. It lists what the council owes you at that point, marked owed now, likely or later, dates the 56 days and the review deadline, and writes the application, the review request or the reply to an offer. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "two-mays",
+    title: "Two Mays",
+    date: "2026-12-06",
+    excerpt:
+      "A school says an EHC plan needs a diagnosis first, a council says the child doesn't meet its threshold, and most families wait. On the two words in the Act that decide whether a child is assessed, why a soft gate gets guarded like a hard one, and why a no from the council is the base rate's opening position, not its verdict.",
+    readTime: 6,
+    tags: ["decisions"],
+    content: `<p>Sam is nine. At school Sam is quiet, keeps up with reading, and gives the teachers no trouble. At home there are meltdowns most evenings, and since October Sam has managed only mornings, on what the school calls a reduced timetable. The NHS waiting list for an autism assessment is two years.</p>
+
+<p>Sam's parent asks the SENCo about an education, health and care plan, the legal document that sets out a child's needs and the support a council must provide. The SENCo is kind and overstretched, and gives three reasons it isn't time yet. A plan needs a diagnosis. Sam is making progress. And the school hasn't yet spent the £6,000 it's expected to spend from its own budget before the council will look.</p>
+
+<p>Sam's parent asks the council anyway. Six weeks later a letter arrives: Sam doesn't meet the threshold for an assessment.</p>
+
+<p>Most families stop here. Every one of those reasons is wrong.</p>
+
+<h2>The test is two words long</h2>
+
+<p>Section 36(8) of the Children and Families Act 2014 says the council must carry out an EHC needs assessment if the child <em>has or may have</em> special educational needs, and <em>it may be necessary</em> for special educational provision to be made in accordance with a plan.</p>
+
+<p>Two mays. Not "has a diagnosis", not "is failing", not "has used up the school's budget". May have needs; may need a plan. It is a deliberately low bar, because an assessment is how you find out. Requiring proof of the answer before you're allowed to ask the question gets it backwards.</p>
+
+<p>There's no diagnosis in the test, because needs aren't labels; a child can need speech and language therapy whether or not anyone has written "autism" on a form. There's no £6,000 in the Act or the Regulations; that figure is how schools are funded, not a hurdle families have to clear. "Making progress" isn't the test either: a child keeping up only because they hold it together all day, and fall apart at the door, is showing you a need, not the absence of one. And the council can't write its own threshold above the Act's. Parliament set it.</p>
+
+<p>Sam plainly may have special educational needs. A child who can only manage mornings plainly may need a plan.</p>
+
+<h2>Guarding a soft gate like a hard one</h2>
+
+<p>So why does the gate feel so high? Partly because the later tests really are harder. Whether a plan should be <em>issued</em> turns on whether the child's needs can reasonably be met from what the school normally provides. What goes in the plan turns on evidence. Those are real arguments. But they belong to week 16, not week zero, and a system under strain pulls them forward. A council with a high-needs budget in deficit has every reason to filter early, where the filter is cheapest.</p>
+
+<p>The filter mostly runs on <a href="/models#authority-bias">authority bias</a> and <a href="/models#administrative-burden">administrative burden</a>. The SENCo's reasons come from someone who knows the system and sounds like the rules. The council's letter has a crest. Neither is the Act. And each "not yet" adds a cost: another term of waiting, another meeting, another form, the sense of having already asked. Pamela Herd and Donald Moynihan's point about burdens is that they don't change who is entitled, only who ends up getting it, and they select for stamina, which parents of a child who isn't coping at school are shortest of.</p>
+
+<h2>The base rate of a no</h2>
+
+<p>Here is the number that should change how a refusal feels. In 2023/24 the SEND Tribunal decided 11,157 appeals. 11,007 of them went the family's way, at least in part: 98.7%. Reporting in November 2026 put councils' wins at hearings below 2%. Appeals are rising fast, to about 25,000 a year, and many more are conceded by councils before they ever reach a hearing.</p>
+
+<p>Taking the <a href="/models#base-rates">base rate</a> seriously means asking, before you weigh the particulars of your own case, what usually happens to cases like it. What usually happens to a council's refusal that's appealed is that it doesn't survive. That doesn't mean every appeal is easy, or that the wait isn't hard; hearings are months away, and the waiting is its own cost. It means the letter isn't a verdict. It's an opening position in a process with a timetable, and the timetable is the law's, not the council's: six weeks to decide on assessing, sixteen to decide on a plan, twenty to the final plan, two months to appeal.</p>
+
+<h2>Vague is a transfer of risk</h2>
+
+<p>The same logic runs all the way through. When a draft plan arrives, the words that matter are in section F, the support. Whatever is there, the council must secure, whatever the budget; that duty is absolute. So drafts are often written to promise nothing: "access to" speech and language therapy, "opportunities for" small-group work, "regular" support from an adult. Each of those moves the risk from the council to the child. If the plan doesn't say how much, how often and who, there's nothing to enforce when it doesn't happen.</p>
+
+<p>The fix is the same move as at the gate: put it in writing, in the Act's terms. Ask for each piece of support to be specified and quantified, which is what the Code of Practice says it should be. Name the school you want; the council has to name it unless it's unsuitable or the cost or the effect on others rules it out. Do it within the 15 days.</p>
+
+<h2>What Sam's parent did</h2>
+
+<p>Three short pieces of writing, in an evening. An email to the mediation adviser named in the council's letter, saying they intend to appeal and asking for the certificate, which is due in three working days. The appeal form, which is free, sent well inside two months. And a letter to the council that sets each of its reasons beside the test in section 36(8), asks it to think again, and says the appeal will be withdrawn if it does. Plus one more: because Sam is on a part-time timetable, a letter asking the council to arrange full-time education now, under section 19 of the Education Act 1996, which doesn't wait for any plan.</p>
+
+<p>The national argument about the future of EHC plans is real. The 2026 White Paper proposes reserving them for children with the most complex needs. But proposals aren't law, and until Parliament passes something, the Act and its two mays apply in full.</p>
+
+<p>The line to keep: <em>the test is may, not must; a no starts a clock; and if it doesn't say how much, how often and who, it isn't a promise.</em></p>
+
+<p>There's a <a href="/ehcp">tool for this</a> on the site. You say where you are (no plan yet, waiting, refused, a draft, a final plan, support not happening, a review, a school move, or the plan being ended) and what you've been told. It sets the council's deadlines against today, answers each reason with the law, and writes the letter for that stage. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

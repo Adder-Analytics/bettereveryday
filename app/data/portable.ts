@@ -593,6 +593,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the Pension Credit check you were working out" : null),
   },
   {
+    key: "ehcp:v1",
+    tool: "Support at school: getting an EHC plan, and when the council says no",
+    href: "/ehcp",
+    label: "Where you are with the EHC plan, the dates, and what you were told",
+    describe: (raw) => (parse(raw) ? "an EHC plan request or appeal you were working on" : null),
+  },
+  {
     key: "maintenance:v1",
     tool: "Child maintenance: what's the fair figure, and do you need the CMS?",
     href: "/maintenance",

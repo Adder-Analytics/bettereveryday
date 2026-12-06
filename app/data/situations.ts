@@ -1394,6 +1394,32 @@ export const situations: Situation[] = [
     essays: ["the-figure-you-would-get-anyway"],
   },
   {
+    id: "ehcp-refused",
+    title: "The school says your child needs a diagnosis before anyone will look",
+    scene:
+      "Sam is 9, quiet at school and keeping up with reading, and falls apart most evenings at home. Since October Sam has managed only mornings. The autism waiting list is two years. The SENCo says an EHC plan needs a diagnosis, that Sam is making progress, and that the school hasn't spent its £6,000 yet. You asked the council anyway, and a letter says Sam doesn't meet the threshold.",
+    question: "Do we have to wait two years for a diagnosis before Sam gets help?",
+    models: [
+      {
+        id: "authority-bias",
+        move: "The SENCo and the council letter sound like the rules. But the rule is in the Act: an assessment if the child may have special educational needs and may need a plan. A diagnosis, a spend and a local threshold aren't in it. Check each reason against the test before you accept it.",
+      },
+      {
+        id: "base-rates",
+        move: "Before weighing your own case, know the base rate: in 2023/24 the SEND Tribunal decided 11,157 appeals and 11,007 went the family's way. A refusal to assess isn't a verdict; statistically it's the opening position.",
+      },
+      {
+        id: "administrative-burden",
+        move: "Every \"not yet\" adds a cost: another term, another form, another meeting. The costs fall on the families with the least time left, and many stop. A two-line email to the mediation adviser and a free appeal form put the next move back with the council.",
+      },
+    ],
+    tool: {
+      id: "ehcp",
+      move: "This is the moment the tool is built for. It sets the two-month appeal clock against today, answers each of the three reasons with the law, writes the email for the mediation certificate and the letter asking the council to think again, and, because Sam is on a part-time timetable, the letter asking for full-time education now.",
+    },
+    essays: ["two-mays"],
+  },
+  {
     id: "childcare-codes",
     title: "The nursery starts in January, and one of you earns just over £100,000",
     scene:
@@ -2365,6 +2391,7 @@ export const situationGroups: SituationGroup[] = [
       "someone-has-died",
       "baby-on-the-way",
       "childcare-codes",
+      "ehcp-refused",
       "child-maintenance-figure",
       "carers-allowance-limit",
       "parent-forgetting",

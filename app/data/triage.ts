@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -826,6 +826,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "bills",
             note: "With the help counted, rework who pays what for the nursery between you.",
+          },
+        },
+      },
+      {
+        id: "ehcp",
+        label: "My child is struggling at school, and every answer about an EHC plan is no.",
+        detail: "Told it needs a diagnosis, or they're making progress, or the school must spend £6,000 first. Or the council refused, went quiet, or sent a vague draft.",
+        rec: {
+          toolId: "ehcp",
+          because:
+            "You can ask the council yourself, and the test is only that your child may have special educational needs and may need a plan. It sets the council's legal deadlines against today, answers what you've been told with what the Act says, and writes the request, the chase, the response to a draft or the first steps of an appeal, which families win almost every time.",
+          then: {
+            toolId: "carers",
+            note: "If caring for your child limits your work, check Carer's Allowance and how much you can earn alongside it.",
           },
         },
       },

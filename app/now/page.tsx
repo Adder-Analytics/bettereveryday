@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A child on a part-time timetable, a two-year wait for an autism
+              assessment, and a school that says an EHC plan needs a diagnosis
+              first.{" "}
+              <Link
+                href="/ehcp"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Support at school
+              </Link>{" "}
+              shows that{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the legal test is only that your child may need a plan
+              </span>
+              , sets the council&rsquo;s deadlines and the appeal clock against
+              today, and writes the request, the response to a draft, or the
+              first steps of an appeal. A new{" "}
+              <Link
+                href="/writing/two-mays"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               The landlord is selling, the notice has a date six weeks away,
               and the council&rsquo;s front desk says to come back when
               there&rsquo;s a court date.{" "}
@@ -151,33 +176,6 @@ export default function Now() {
                 essay
               </Link>{" "}
               goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Separated since the summer, £200 a month &ldquo;for now&rdquo;
-              picked in a hard week, and every conversation about it turning
-              into a row.{" "}
-              <Link
-                href="/maintenance"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Child maintenance
-              </Link>{" "}
-              works out{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the figure the CMS would set if either of you asked
-              </span>
-              , step by step, so it reads as the rule&rsquo;s number rather than
-              anyone&rsquo;s demand. It draws the overnight-stay bands (their
-              edges are sharp), prices paying between you against the
-              CMS&rsquo;s fees, dates what changes at 16, and writes the
-              agreement. A new{" "}
-              <Link
-                href="/writing/the-figure-you-would-get-anyway"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              and a new model, Bargaining in the Shadow of the Law, go with it.
             </li>
 </ul>
         </section>
