@@ -640,6 +640,18 @@ export const tools: Tool[] = [
     essays: ["two-mays"],
   },
   {
+    id: "dla",
+    href: "/dla",
+    name: "DLA for a Child: Could They Get It, and What Do You Write?",
+    short: "DLA for a child",
+    when: "Your child needs far more looking after than their friends: still in nappies at six, awake three times a night, no sense of danger at the kerb, meltdowns that last an hour. You've heard of Disability Living Allowance but assumed it needs a diagnosis, or is for children with \"real\" disabilities, or that you'd never fill in a 40-page form. Or the form is on the table, and every answer you start sounds like \"that's just how they are\".",
+    ask: "Could my child get it, and how do I write the form so the difference shows?",
+    does: "Asks the child's age first, because the test is a comparison: substantially more care or supervision than a child of the same age without a disability. Then asks which areas need extra help (personal care, eating, medical care, communication, safety, behaviour, anxiety, moving about), how much it adds up to by day, what happens at night, walking and safety outdoors, and reads which care rate (£30.30, £76.70 or £114.60 a week, 2026/27) and mobility rate (£30.30 from 5, £80.00 from 3) the needs point to. Counts what an award opens: the UC disabled child addition (£164.79 or £514.71 a month), the UC carer element or Carer's Allowance, the benefit cap exemption, a Blue Badge, Motability, 15 funded hours at 2, the £975 Disability Access Fund. Drafts each answer for the form opening with what most children that age do, then what this child needs on top, plus nights, outdoors, and a page for the teacher or SENCo. Writes the call for the form, the letters to the school and the consultant, and the UC journal message; dates the claim from today's call, and the 3rd, 5th and 16th birthdays. Says no diagnosis is needed. Scotland (Child Disability Payment) and Northern Ireland get pointers.",
+    payoff: "now",
+    models: ["response-shift", "outside-view", "gateway-value"],
+    essays: ["normal-for-us"],
+  },
+  {
     id: "challenge",
     href: "/challenge",
     name: "The DWP Said No: Challenge It?",
@@ -1171,10 +1183,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "new-baby",
-    title: "Children: a baby, childcare, support at school, and maintenance after separating",
+    title: "Children: a baby, childcare, support at school, disability, and maintenance after separating",
     blurb:
-      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
-    toolIds: ["baby", "childcare", "ehcp", "maintenance"],
+      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. Or your child needs far more looking after than other children their age, and nobody has said that's what Disability Living Allowance is for. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
+    toolIds: ["baby", "childcare", "ehcp", "dla", "maintenance"],
   },
   {
     id: "money-calls",

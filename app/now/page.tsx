@@ -78,6 +78,32 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A seven-year-old who&rsquo;s still in nappies, awake three times
+              a night and bolts at every kerb, and a parent who says
+              they&rsquo;re fine: that&rsquo;s just how they are.{" "}
+              <Link
+                href="/dla"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                DLA for a child
+              </Link>{" "}
+              asks the age first, because{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the test is a comparison with an ordinary child of the same age
+              </span>
+              . It reads which care and mobility rates the needs point to,
+              counts what the award opens, drafts each answer starting from
+              what most children that age do, and dates the claim from
+              today&rsquo;s call. A new{" "}
+              <Link
+                href="/writing/normal-for-us"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A child on a part-time timetable, a two-year wait for an autism
               assessment, and a school that says an EHC plan needs a diagnosis
               first.{" "}
@@ -146,31 +172,6 @@ export default function Now() {
               make the payment fit, and writes the offer. A new{" "}
               <Link
                 href="/writing/twenty-years-to-catch-up"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A few hundred pounds of Universal Credit, a baby and an
-              eight-year-old, and nobody has mentioned the school meals, the
-              Healthy Start card or the cheaper broadband.{" "}
-              <Link
-                href="/unlocks"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                What Universal Credit unlocks
-              </Link>{" "}
-              lists what the claim opens and{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                sorts it by when you have to act
-              </span>
-              : ask once, a window that closes, a date that decides, or a check
-              every month against the statement. It prices each, flags the
-              lines a high month crosses, and writes the messages. A new{" "}
-              <Link
-                href="/writing/every-key-has-its-own-clock"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

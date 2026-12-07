@@ -658,6 +658,11 @@ type Handoff = { href: string; label: string; note: string };
 function Handoffs() {
   const list: Handoff[] = [
     {
+      href: "/dla",
+      label: "Far more looking after than other children their age?",
+      note: "Disability Living Allowance needs no diagnosis either, and opens Carer's Allowance. Draft answers written against a child the same age.",
+    },
+    {
       href: "/carers",
       label: "Caring for your child and working?",
       note: "Whether you can get Carer's Allowance, and how much you can earn alongside it.",

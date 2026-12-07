@@ -4433,6 +4433,62 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/ehcp">tool for this</a> on the site. You say where you are (no plan yet, waiting, refused, a draft, a final plan, support not happening, a review, a school move, or the plan being ended) and what you've been told. It sets the council's deadlines against today, answers each reason with the law, and writes the letter for that stage. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "normal-for-us",
+    title: "Normal for Us",
+    date: "2026-12-07",
+    excerpt:
+      "Asked how their seven-year-old is, a parent who changes the bed twice a night says fine: that's just how Rowan is. The Disability Living Allowance test is a comparison with an ordinary child of the same age, and the form never says so. On yardsticks that move, the wrong reference class, and why the best witness is the class teacher.",
+    readTime: 6,
+    tags: ["decisions", "psychology"],
+    content: `<p>Rowan is seven. Rowan still has toilet accidents most days and is dressed every morning, because socks are unbearable and buttons impossible. Rowan eats five foods. Most days there's a meltdown that lasts about an hour, and at the kerb Rowan has to be held by the wrist, because Rowan bolts. Rowan wakes two or three times every night. One parent gave up work last year to manage it all. Rowan is on a two-year waiting list for an autism assessment.</p>
+
+<p>Ask Rowan's parent how Rowan is, and the answer is "fine". Not as a brave face. They mean it. That's just Rowan.</p>
+
+<p>Someone at the school gate mentions Disability Living Allowance. Rowan's parent assumes it needs a diagnosis, and that it's for children who are really disabled: children who use wheelchairs, children at the special school, the children they meet at the autism group who have it much harder. Not for Rowan, who's fine.</p>
+
+<h2>The test is a comparison</h2>
+
+<p>DLA for children is paid to a parent for a child under 16. Its care part asks whether the child needs care, attention or supervision <em>substantially in excess</em> of what a child of the same age without a disability needs. Its mobility part asks the same kind of question about walking and staying safe outdoors. No diagnosis is needed. It isn't means-tested. Around 910,000 children got it in March 2026.</p>
+
+<p>Read the test again: it's a comparison. Every seven-year-old needs some looking after, so the question is never "does Rowan need help?" It's "how much more help does Rowan need than a seven-year-old who doesn't have Rowan's difficulties?" The decision maker is trying to measure a gap.</p>
+
+<p>The form doesn't put it like that. It asks, page after page, whether your child needs help with this and how often. So parents answer the question they've been asked, about their own child, measured against their own yardstick. And the yardstick is the problem.</p>
+
+<h2>Two yardsticks that move</h2>
+
+<p>The first is time. Psychologists call it <a href="/models#response-shift">response shift</a>: when your circumstances change slowly, your internal scale recalibrates, and you rate the new normal against itself. After seven years of broken nights, a night with two wake-ups is a good night. "Fine" means fine compared with last month, which is the honest answer to a different question. It's the same thing that makes an 84-year-old who hasn't had a bath in two years say "I manage", and the site has an <a href="/writing/what-i-manage-means">essay on that</a>. Parents of disabled children have it worse in one way: they never had a before. There was never a version of Rowan's childhood where nights were unbroken, so there's nothing for the present to look strange against.</p>
+
+<p>The second is the crowd. Taking the <a href="/models#outside-view">outside view</a> means asking what usually happens in cases like this one, and the whole art is picking the right "like this one". Parents of a child with additional needs often spend their time with other such families: the support group, the waiting room, the online forum, the special school's playground. Against that crowd, Rowan looks ordinary or even lucky. But that crowd is exactly the wrong reference class. The test names its own: an ordinary child of the same age. Not other autistic children, not Rowan last year. The children in Rowan's class.</p>
+
+<p>Put the two together and you get the sentence that loses more children's claims than any rule: "that's just how Rowan is". It's true, and it's about the wrong comparison.</p>
+
+<h2>Say the ordinary out loud</h2>
+
+<p>The fix is almost mechanical. Before each answer, write down what most children of that age do, then write the difference.</p>
+
+<p>"Most seven-year-olds use the toilet on their own and dress themselves, with a bit of help with laces. Rowan has accidents most days and needs cleaning and changing each time, and I dress Rowan completely every morning: it takes twenty minutes and often ends in a meltdown."</p>
+
+<p>"Most seven-year-olds sleep through the night without needing an adult. Rowan wakes two or three times every night and needs me each time, for twenty minutes to an hour."</p>
+
+<p>Saying the ordinary first does two jobs. It shows the decision maker the gap they're looking for, so they don't have to guess at it. And it shows the parent. Written side by side, "most seven-year-olds sleep through" and "awake three times every night" stop looking like just Rowan.</p>
+
+<p>If you have older children, picture them at the same age. If you don't, picture a friend's child, or a cousin. Better still, ask someone who sees thirty children of exactly Rowan's age every day: the class teacher or the SENCo. The form has a page for someone who knows the child, and a teacher is the best witness there is, because the teacher's yardstick hasn't moved. They are the reference class.</p>
+
+<h2>The allowance is also a key</h2>
+
+<p>There's a second reason families underrate DLA: they price it alone. The middle care rate is £76.70 a week, which is real money. But the middle or highest care rate is also what opens Carer's Allowance for the parent, or the carer element in Universal Credit. Any rate of DLA adds the disabled child addition to Universal Credit, £514.71 a month with the highest care rate, and takes the household out of the benefit cap. The higher mobility rate brings a Blue Badge and the Motability scheme. This is <a href="/models#gateway-value">gateway value</a>: the award is worth what it opens, not what it pays. For Rowan's family, on Universal Credit with a parent caring full time, the highest care rate and lower mobility rate come to about £144.90 a week, and with what they open, something over £16,000 a year.</p>
+
+<p>And none of it is backdated before the claim. DLA is paid from the day you call for the form, if the form is back within six weeks, and never earlier. So the cost of waiting for a diagnosis, or for things to get bad enough to feel like they count, is paid in weeks you can't get back.</p>
+
+<h2>What Rowan's parent did</h2>
+
+<p>They rang for the form the same day, so the claim started then. They kept a diary for a week, writing down every time they stepped in, day and night, and how long it took. They asked Rowan's teacher for a few lines about the help Rowan needs compared with the rest of the class. And they wrote every answer the same way: the ordinary first, then Rowan.</p>
+
+<p>The line to keep: <em>the question isn't how your child is; it's how different their days are from an ordinary child's of the same age, and the answer has to be written down, because you stopped seeing it years ago.</em></p>
+
+<p>There's a <a href="/dla">tool for this</a> on the site. It asks your child's age first, then what actually happens by day, at night and out of doors. It reads which rates that points to, counts what the award opens, and drafts each answer starting from what most children that age do. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

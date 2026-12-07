@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -838,8 +838,22 @@ const nodes: Record<string, TriageNode> = {
           because:
             "You can ask the council yourself, and the test is only that your child may have special educational needs and may need a plan. It sets the council's legal deadlines against today, answers what you've been told with what the Act says, and writes the request, the chase, the response to a draft or the first steps of an appeal, which families win almost every time.",
           then: {
+            toolId: "dla",
+            note: "If your child needs far more looking after than others their age, check Disability Living Allowance: it needs no diagnosis either, and it opens Carer's Allowance.",
+          },
+        },
+      },
+      {
+        id: "dla",
+        label: "My child needs far more looking after than other children their age, but we've never claimed anything.",
+        detail: "Nappies past the usual age, awake every night, no sense of danger, hour-long meltdowns. No diagnosis yet, or the DLA form is on the table and every answer sounds like \"that's just how they are\".",
+        rec: {
+          toolId: "dla",
+          because:
+            "Disability Living Allowance needs no diagnosis and isn't means-tested; the test is how much more care your child needs than an ordinary child of the same age. It reads which rates the needs point to, counts what an award opens (Carer's Allowance or the UC carer element, the disabled child addition, a Blue Badge), drafts each answer as that comparison, and dates the claim from today's call.",
+          then: {
             toolId: "carers",
-            note: "If caring for your child limits your work, check Carer's Allowance and how much you can earn alongside it.",
+            note: "With the middle or highest care rate, check Carer's Allowance and how much you can earn alongside it.",
           },
         },
       },
