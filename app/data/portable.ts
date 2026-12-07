@@ -600,6 +600,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "an EHC plan request or appeal you were working on" : null),
   },
   {
+    key: "dla:v1",
+    tool: "DLA for a child: could they get it, and what do you write?",
+    href: "/dla",
+    label: "Your child's age, the extra help by day and night, and getting about",
+    describe: (raw) => (parse(raw) ? "the DLA claim for your child you were working on" : null),
+  },
+  {
     key: "maintenance:v1",
     tool: "Child maintenance: what's the fair figure, and do you need the CMS?",
     href: "/maintenance",

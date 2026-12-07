@@ -542,6 +542,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "DLA for a child: could they get it, and what do you write?",
+    href: "/dla",
+    snippet:
+      "Disability Living Allowance for a child under 16: which care and mobility rates the needs point to, what the award unlocks, and draft answers written against a child the same age.",
+    meta: "Disability benefits — DLA for children, Child Disability Payment",
+    titleText:
+      "dla disability living allowance dla for children child dla dla1a dla1 child form disabled child disability benefit for children care component mobility component lowest rate middle rate highest rate lower rate higher rate child disability payment cdp social security scotland autism adhd waiting list no diagnosis meltdowns night time sleep no sense of danger toilet training incontinence nappies tube feeding epilepsy seizures cerebral palsy down syndrome learning disability sensory processing special rules sr1 terminal carer's allowance carer element disabled child element disabled child addition benefit cap blue badge motability vehicle tax disability access fund funded hours 2 year olds renewal form mandatory reconsideration contact charity 0800 121 4600".toLowerCase(),
+    bodyText:
+      "dla for a child: could they get it, and what do you write? (/dla): disability living allowance for children under 16 in england and wales (child disability payment in scotland; dla through the department for communities in northern ireland). 2026/27 rates: care £30.30 lowest, £76.70 middle, £114.60 highest; mobility £30.30 lower (from 5), £80.00 higher (from 3). not means-tested, not taxed, no diagnosis needed. the test is a comparison: substantially more care, attention or supervision than a child of the same age without a disability. the middle care rate for frequent help through the day or help at night; the highest for both; the lowest for about an hour a day. care from 3 months old; needs lasting 3 months and expected to last 6 more; special rules (sr1) for a child who may have 12 months or less to live. call 0800 121 4600 for the form and the claim dates from the call if the form is back within 6 weeks; never backdated before that. counts what the award opens: universal credit disabled child addition (£164.79 or £514.71 a month), the uc carer element (£209.34 a month) or carer's allowance (£86.45 a week, earnings limit £204), benefit cap exemption, blue badge and motability with the higher mobility rate, 15 funded childcare hours at 2 and the £975 disability access fund in england. drafts each answer starting from what most children that age do, then the difference: personal care, eating, medical care, communication, safety, behaviour, anxiety, moving about, nights, outdoors, and a page for the teacher or senco. writes the call for the form, letters to the school and the consultant, and the uc journal message, with dates for the 3rd, 5th and 16th birthdays (.ics). includes a worked example: rowan, 7, on an autism waiting list. nothing is sent anywhere. pairs with the response shift, outside view and gateway value models and the essay normal for us.",
+  },
+  {
+    type: "Tool",
     title: "Child maintenance: what's the fair figure, and do you need the CMS?",
     href: "/maintenance",
     snippet:

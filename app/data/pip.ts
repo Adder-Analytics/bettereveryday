@@ -584,7 +584,7 @@ export function pipBody(read: PipRead): string {
       parts.push(
         read.where === "scotland"
           ? "Under 16 in Scotland, it's Child Disability Payment from Social Security Scotland, which carries on to 18. At 16 or after, it moves to Adult Disability Payment."
-          : "Under 16, it's Disability Living Allowance (DLA) for children, claimed by a parent. Around 16, the DWP writes to invite a PIP claim; that's when this tool applies.",
+          : "Under 16, it's Disability Living Allowance (DLA) for children, claimed by a parent; the DLA for a child tool on this site reads the rates and drafts the form. Around 16, the DWP writes to invite a PIP claim; that's when this tool applies.",
       );
       return parts.join(" ");
     case "terminal":

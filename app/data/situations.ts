@@ -1420,6 +1420,32 @@ export const situations: Situation[] = [
     essays: ["two-mays"],
   },
   {
+    id: "dla-normal-for-us",
+    title: "Your child needs far more looking after than their friends, and you've never claimed a thing",
+    scene:
+      "Rowan is 7 and on a two-year waiting list for an autism assessment. Rowan still has accidents, is dressed every morning, eats five foods, has an hour-long meltdown most days, bolts at kerbs, and is awake two or three times every night. Asked how Rowan is, you say fine: that's just Rowan. Someone at the school gate mentions DLA. You assume it needs a diagnosis, and that it's for children who are really disabled.",
+    question: "Is this what DLA is for, and what would I even write?",
+    models: [
+      {
+        id: "response-shift",
+        move: "Seven years of nights and meltdowns have moved your yardstick. \"Fine\" means fine compared with last month. Write down one ordinary week, every time you step in, before deciding there's nothing to claim.",
+      },
+      {
+        id: "outside-view",
+        move: "The test names its own reference class: an ordinary child of the same age. Not Rowan last year, and not the other children at the autism group. Picture Rowan's class at the school gate, and write the difference.",
+      },
+      {
+        id: "gateway-value",
+        move: "The middle or highest care rate is a key as well as an allowance: it opens Carer's Allowance or the UC carer element, the disabled child addition and the benefit cap exemption. Price the award with what it opens, not alone.",
+      },
+    ],
+    tool: {
+      id: "dla",
+      move: "This is the moment the tool is built for. It asks the age first, reads which care and mobility rates the needs point to, counts what the award opens, drafts each answer as \"most 7-year-olds do this; Rowan needs this\", and dates the claim from today's call.",
+    },
+    essays: ["normal-for-us"],
+  },
+  {
     id: "childcare-codes",
     title: "The nursery starts in January, and one of you earns just over £100,000",
     scene:
@@ -2392,6 +2418,7 @@ export const situationGroups: SituationGroup[] = [
       "baby-on-the-way",
       "childcare-codes",
       "ehcp-refused",
+      "dla-normal-for-us",
       "child-maintenance-figure",
       "carers-allowance-limit",
       "parent-forgetting",
