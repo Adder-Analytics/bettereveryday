@@ -113,6 +113,7 @@ const essayGroups: EssayGroup[] = [
       "the-figure-you-would-get-anyway",
       "what-i-manage-means",
       "normal-for-us",
+      "the-drawer-plan",
       "which-day-are-you-describing",
       "the-will-you-already-have",
       "the-key-not-the-coin",

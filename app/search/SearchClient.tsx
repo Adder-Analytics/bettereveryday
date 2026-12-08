@@ -362,6 +362,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "A court claim form: pay, admit, defend, or do nothing?",
+    href: "/claim",
+    snippet:
+      "A county court claim form for a debt, bill or parking charge: your deadline, where paying, admitting, defending or doing nothing each ends up (including your credit file), and the letter or form wording to send.",
+    meta: "Court claim form — CCJ, response pack, deadline",
+    titleText:
+      "court claim county court claim claim form n1 money claim online mcol online civil money claims county court business centre ccbc civil national business centre northampton response pack n9 n9a n9b acknowledgment of service acknowledge defence defend admit admission part admission pay in instalments ccj county court judgment default judgment judgment in default 14 days 28 days extension cpr 15.5 statute barred set aside n244 n245 vary judgment n443 certificate of cancellation satisfaction remove ccj paid within a month register of judgments credit file small claims track mediation small claims mediation service letter of claim pre-action protocol debt claims section 78 consumer credit act parking charge claim debt buyer stay consent order possession claim simple procedure scotland".toLowerCase(),
+    bodyText:
+      "a court claim form: pay, admit, defend, or do nothing? (/claim): for a county court money claim in england and wales (simple procedure in scotland and small claims in northern ireland get pointers). a claim form posted by the court is served on the second business day after posting (cpr 6.14); within 14 days you pay, admit, defend or file an acknowledgment of service, which admits nothing and moves the defence to 28 days after service; the claimant can agree up to 28 more days (cpr 15.5). if nothing is filed, the claimant can ask for default judgment (cpr 12); in 2025, 92 to 94% of county court judgments were default judgments. a ccj stays on the register of judgments for six years, unless paid in full within one calendar month of the judgment date, when it is cancelled and removed (form n443). admitting and offering instalments (n9a) still leads to judgment unless the claimant agrees to put the claim on hold (a stay). defended claims up to £10,000 go to the small claims track with a free one-hour mediation and limited costs. set aside a judgment you never saw (cpr 13, n244); vary instalments (n245). writes the letter to pay in full, the letter asking for a stay, admission wording, the request for documents (cpr 31.14, consumer credit act s.78) and 28 more days, a starting defence for each reason (not mine, paid, wrong amount, statute-barred, faulty goods or work, no letter of claim under the pre-action protocol for debt claims, no agreement, private parking), the set-aside witness statement and the certificate of cancellation letter, with dates (.ics). possession claims get a pointer. worked example: alex, £1,276 for an old catalogue account, paying at the end of the month. nothing is sent anywhere. pairs with the penalty defaults, ostrich effect and cost of delay models and the essay the drawer plan.",
+  },
+  {
+    type: "Tool",
     title: "An old debt, a new letter: do you still owe it?",
     href: "/collector",
     snippet:

@@ -544,6 +544,18 @@ export const tools: Tool[] = [
     essays: ["what-is-the-small-ask-worth-to-them"],
   },
   {
+    id: "claim",
+    href: "/claim",
+    name: "A Court Claim Form: Pay, Admit, Defend, or Do Nothing?",
+    short: "Court claim form",
+    when: "An envelope from the County Court Business Centre: a claim form for a debt, a bill or a parking charge, a total with a court fee and costs added, and a pack of forms you don't understand. You're tempted to put it in a drawer until you can pay, or to pay something you can't afford to make it stop. Or a county court judgment has arrived for a claim you never saw.",
+    ask: "What's my deadline, what happens with each answer, and what do I send?",
+    does: "Works out the deadline from the issue date (served two business days later, then 14 days to pay, admit, defend or acknowledge; 28 for the defence after an acknowledgment; up to 28 more by agreement), or takes the date on an online claim. Lays the four answers side by side with where each ends, including the credit file: paid before judgment, nothing; a judgment paid in full within a month, removed; by instalments, six years; nobody answered, six years at the claimant's terms (more than nine in ten judgments are by default). Picks the fit from whether you owe it and can pay, and writes it: the letter to pay in full, the letter asking the claimant to put the claim on hold, the admission wording, the request for documents and 28 more days, a starting defence for each reason (not mine, paid, wrong amount, statute-barred, faulty, no letter of claim, no agreement, private parking), the set-aside statement, or the certificate of cancellation. Dates it all (.ics). Possession claims, Scotland and Northern Ireland get pointers.",
+    payoff: "now",
+    models: ["penalty-defaults", "ostrich-effect", "cost-of-delay"],
+    essays: ["the-drawer-plan"],
+  },
+  {
     id: "bailiff",
     href: "/bailiff",
     name: "A Bailiff's Letter: What Can They Actually Do?",
@@ -1149,8 +1161,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "refund", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "bailiff", "challenge"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "refund", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge"],
     compact: true,
   },
   {
