@@ -4489,6 +4489,62 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/dla">tool for this</a> on the site. It asks your child's age first, then what actually happens by day, at night and out of doors. It reads which rates that points to, counts what the award opens, and drafts each answer starting from what most children that age do. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-drawer-plan",
+    title: "The Drawer Plan",
+    date: "2026-12-08",
+    excerpt:
+      "A court claim form arrives for a debt you owe, and the honest plan is to put it somewhere safe and pay when you can. More than nine in ten county court judgments are entered because nobody answered. On whose clock you're on, a line almost nobody is told, and why the cheapest move is a form that admits nothing.",
+    readTime: 6,
+    tags: ["decisions", "finance"],
+    content: `<p>Alex owes the money. An old catalogue account, £1,050, sold on to a company Alex had never heard of, which has now sent a claim form through the county court: £1,050, plus interest, an £80 court fee and £80 of "legal representative's costs". £1,276 in all. Alex can't pay it this week. But Alex's sister has offered to lend the money at the end of the month.</p>
+
+<p>So Alex has a plan, and it's an honest one. Put the form somewhere safe, wait for the end of the month, and pay the lot. No point filling in forms about a debt you're about to clear.</p>
+
+<p>Call it the drawer plan. It's the most common answer to a court claim in England and Wales, and it's the one that goes wrong most often.</p>
+
+<h2>Whose clock?</h2>
+
+<p>The drawer plan runs on Alex's clock: the money arrives at the end of the month, so the problem ends at the end of the month. But the claim runs on the court's clock, and the two don't know about each other.</p>
+
+<p>The court's clock is short and exact. A claim form sent by post counts as served on the second business day after it was posted. From then, there are 14 days to do one of four things: pay, admit (and offer to pay over time), defend, or file an acknowledgment of service. If none of those has happened by day 14, the claimant can ask for judgment without a hearing, on its own terms, and the court enters it. No one looks at whether Alex was about to pay. Nobody asked Alex.</p>
+
+<p>That judgment is a county court judgment, a CCJ. It goes on the Register of Judgments and stays there, and on Alex's credit file, for six years. Pay it later and it's marked "satisfied", but it stays for the six years.</p>
+
+<p>This isn't rare. About 1.16 million judgments were registered in England and Wales in 2025, the most since 2019 (Registry Trust). In every quarter of 2025, between 92% and 94% of the county court's judgments were default judgments (Ministry of Justice): the defendant didn't respond. In the first quarter of 2026, 45% of consumer judgments were for less than £500, and the single most common amount was £283. These aren't, mostly, people who fought and lost. They're people who didn't answer, many of whom meant to pay.</p>
+
+<h2>A silence with a price on it</h2>
+
+<p>Why is the system built so that saying nothing is the worst thing you can do? Because it's meant to be. Economists call it a <a href="/models#penalty-defaults">penalty default</a>: a rule deliberately set to be worse than any answer, so that the person who knows something says it. The court can't know whether you owe the money, dispute it or never got the papers. You can. So it makes silence the costliest option, and lets you buy your way out of it with a form. The site's <a href="/writing/when-silence-is-the-worst-answer">essay on speeding letters</a> is about the same design: when a letter asks a question, price the silence first.</p>
+
+<p>And there's a reason the drawer is so tempting. Psychologists call it the <a href="/models#ostrich-effect">ostrich effect</a>: we look away from information we expect to be bad, which is exactly when it's most worth looking at. A court envelope is the purest case. It's frightening, official and full of forms, and not opening it feels like keeping things calm. The drawer plan is the ostrich effect with a reason attached.</p>
+
+<h2>The line nobody mentions</h2>
+
+<p>Here's what Alex didn't know, and what most people in Alex's position are never told. A county court judgment that's paid in full within one calendar month of the date it was made is cancelled and removed from the register, as if it was never there. You send the court proof of payment and a short form (N443), and the entry goes.</p>
+
+<p>That changes the arithmetic. It means a judgment isn't always six years: it's six years <em>unless</em> you can pay it all within a month. It also means timing matters more than people think. If Alex stays silent, the claimant can ask for judgment the day after the deadline; if the sister's money arrives a few weeks after that, Alex is inside the month and the judgment can be wiped. If the claimant is quick and the money is slow, Alex is outside it, and the six years stand. The drawer plan bets Alex's credit file on which of two clocks runs faster, without Alex knowing there's a bet.</p>
+
+<h2>Answers that cost nothing</h2>
+
+<p>The fix isn't to find the money faster. It's to stop being silent, which turns out to be cheap.</p>
+
+<p>The cheapest answer of all is the acknowledgment of service. It tells the court you've got the claim and intend to defend all or part of it. It admits nothing and costs nothing, and it moves the deadline from 14 days after service to 28. If you're not sure you owe it, or you need the claimant's documents (the agreement, the statement, the date of the last payment, which matters if the debt is more than six years old), that's 14 days bought for one form. The claimant can agree up to 28 days more.</p>
+
+<p>If you owe it, as Alex does, the answer is a letter and a form. The letter goes to the claimant: I accept the debt, I can pay it in full by the end of the month, please put the claim on hold until then and don't ask for judgment. An agreed pause before judgment means no CCJ at all. The form goes to the court by the deadline anyway, in case the claimant says no: the admission form, offering to pay in full by a date. Answering doesn't commit you to anything you weren't going to do. It just takes the decision off the claimant's clock and puts it on yours.</p>
+
+<p>This is <a href="/models#cost-of-delay">cost of delay</a> in its starkest form. Most of life's paperwork can wait. A court claim is the rare letter where waiting has a price, a date, and a six-year tail.</p>
+
+<h2>What Alex did</h2>
+
+<p>Alex wrote to the claimant the same day, asking it to put the claim on hold until the end of the month, and filed the admission form offering to pay in full by then. The claimant agreed. The sister's money arrived, Alex paid, the claimant withdrew the claim, and nothing went on Alex's file.</p>
+
+<p>The plan was the same plan. The only difference was saying it out loud, by the date, to the people whose clock it was.</p>
+
+<p>The line to keep: <em>a plan you haven't told the court about isn't a plan to the court; whatever you decide, answer by the date, and if a judgment comes anyway, pay it within the month if you possibly can.</em></p>
+
+<p>There's a <a href="/claim">tool for this</a> on the site. It works out your deadline from the date on the form, sets the four answers side by side with where each one leaves your credit file, and writes the letter, the admission wording or a starting defence for the one that fits. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

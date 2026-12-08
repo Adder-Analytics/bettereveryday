@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A county court claim form for a debt you mean to pay at the end
+              of the month, and a plan to put it in a drawer until then.{" "}
+              <Link
+                href="/claim"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Court claim form
+              </Link>{" "}
+              works out the deadline from the issue date, sets pay, admit,
+              defend and do nothing side by side with where each leaves your
+              credit file, including{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the one-month rule that wipes a paid judgment
+              </span>
+              , and writes the letter, the admission wording or a starting
+              defence. A new{" "}
+              <Link
+                href="/writing/the-drawer-plan"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A seven-year-old who&rsquo;s still in nappies, awake three times
               a night and bolts at every kerb, and a parent who says
               they&rsquo;re fine: that&rsquo;s just how they are.{" "}
@@ -147,31 +172,6 @@ export default function Now() {
               new{" "}
               <Link
                 href="/writing/the-desk-is-not-the-decision"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              The fixed rate ended, the payment jumped by £320, the hours were
-              cut, and the lender&rsquo;s letter wants the arrears cleared in a
-              year on top of the full payment.{" "}
-              <Link
-                href="/mortgage"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Behind on the mortgage
-              </Link>{" "}
-              says what the lender can and can&rsquo;t do at your stage, sets
-              the letter&rsquo;s demand beside{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the arrears spread over the whole remaining term
-              </span>
-              , where a court in England and Wales starts, prices each way to
-              make the payment fit, and writes the offer. A new{" "}
-              <Link
-                href="/writing/twenty-years-to-catch-up"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

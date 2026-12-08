@@ -1236,6 +1236,32 @@ export const situations: Situation[] = [
     essays: ["what-is-the-small-ask-worth-to-them"],
   },
   {
+    id: "court-claim-form",
+    title: "A court claim form has come for a debt you mean to pay",
+    scene:
+      "A company that bought your old catalogue account has sent a claim form through the county court: £1,276 with the court fee and costs. You owe it. You can't pay this week, but your sister will lend you the money at the end of the month, so the plan is to put the form somewhere safe and pay it then.",
+    question: "Do I need to fill anything in if I'm going to pay anyway?",
+    models: [
+      {
+        id: "penalty-defaults",
+        move: "Silence here isn't neutral; it's priced to be the worst answer. From the day after the deadline the claimant can ask for judgment on its own terms, and a CCJ stays six years. Find out what not answering costs before deciding anything else.",
+      },
+      {
+        id: "ostrich-effect",
+        move: "The drawer feels calm because the envelope is frightening. Open it today and find one date: the issue date. Served two business days later, then 14 days. That's the whole of the urgent part.",
+      },
+      {
+        id: "cost-of-delay",
+        move: "Most paperwork can wait; this can't. An answer costs a letter and a form, and waiting can cost six years on your credit file. Do the cheap thing now: ask the claimant to put the claim on hold, and file the admission by the date anyway.",
+      },
+    ],
+    tool: {
+      id: "claim",
+      move: "This is the moment the tool is built for. It works out the deadline from the issue date, lays pay, admit, defend and do nothing side by side with where each leaves your credit file, flags the one-month rule that wipes a paid judgment, and writes the letter and the admission wording.",
+    },
+    essays: ["the-drawer-plan"],
+  },
+  {
     id: "bailiff-letter",
     title: "A bailiff's letter has come",
     scene:
@@ -2398,6 +2424,7 @@ export const situationGroups: SituationGroup[] = [
       "cant-pay-everyone",
       "energy-arrears-meter",
       "old-debt-letter",
+      "court-claim-form",
       "council-tax-behind",
       "mortgage-behind",
       "tax-return-due",

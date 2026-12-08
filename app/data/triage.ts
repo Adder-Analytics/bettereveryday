@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
       },
     ],
     choices: [
@@ -782,8 +782,22 @@ const nodes: Record<string, TriageNode> = {
           because:
             "Before you pay anything, even £1, check one date: when you last paid or admitted it in writing. Six years on (five in Scotland) an ordinary debt can't be taken to court, but a payment before then starts the clock again. And never ignore court papers: the limit is a defence you have to raise.",
           then: {
-            toolId: "scam",
-            note: "If you're not sure the letter or the company is real, check before you ring any number on it.",
+            toolId: "claim",
+            note: "If a court claim form has already arrived, the deadline comes first: answer it by the date, even if the debt is too old.",
+          },
+        },
+      },
+      {
+        id: "claim",
+        label: "A court claim form has arrived, or a county court judgment.",
+        detail: "From the County Court Business Centre or the online money claims service: a debt, a bill, a parking charge, with a response pack.",
+        rec: {
+          toolId: "claim",
+          because:
+            "More than nine in ten county court judgments are by default: nobody answered. It works out your deadline from the date on the form, sets the four answers side by side with where each leaves your credit file (a judgment paid within a month is removed), and writes the letter, admission wording or starting defence for the one that fits.",
+          then: {
+            toolId: "budget",
+            note: "If you owe it and can't pay at once, work out a fair monthly offer and the income and spending statement the admission form asks for.",
           },
         },
       },
