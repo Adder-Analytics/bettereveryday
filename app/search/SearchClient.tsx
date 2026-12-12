@@ -626,6 +626,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "The Universal Credit health form: which test, and what do you write?",
+    href: "/wca",
+    snippet:
+      "The UC health form (WCA50, was UC50) is two tests: 15 points pays nothing extra; any one health element descriptor pays £217.26 or £429.80 a month. Score both from bad days and how often, and draft each answer.",
+    meta: "UC health form — WCA50, LCW, LCWRA, health element",
+    titleText:
+      "universal credit health form wca50 uc50 esa50 capability for work questionnaire work capability assessment wca lcw lcwra limited capability for work limited capability for work and work-related activity limited capability for work-related activity health element uc health element lcwra element how to fill in uc50 what to write on wca50 15 points wca points wca descriptors schedule 6 schedule 7 fit note sick note universal credit fit for work found fit for work support group severe conditions criteria pre-2026 claimant substantial risk regulation 35 schedule 8 schedule 9 mobilising 50 metres repeatedly getting about coping with change social engagement initiating personal action continence chewing swallowing conveying food".toLowerCase(),
+    bodyText:
+      "the universal credit health form: which test, and what do you write? (/wca): for universal credit claimants anywhere in the uk with a fit note. the capability for work questionnaire (wca50, which replaced the uc50 and esa50 on 24 november 2025) hides two tests. limited capability for work (lcw, schedule 6 of the universal credit regulations 2013): seventeen activities, physical and mental, each a ladder of descriptors worth 6, 9 or 15 points; 15 in total is lcw, which since april 2017 brings no extra money on a new claim, only no job searching and a work allowance (£427 or £710 a month). limited capability for work-related activity (lcwra, schedule 7): any one descriptor is enough, no points; it brings the health element, £217.26 a month for new claims from 6 april 2026 or £429.80 for pre-2026 claimants, the terminally ill and new claims meeting the severe conditions criteria (a descriptor that applies constantly from a lifelong condition). most lcwra descriptors are the top rung of an activity; two (getting food and drink to your mouth, chewing and swallowing) score no lcw points, continence needs weekly not monthly, and mobilising includes not being able to repeat 50 metres within a reasonable time. asks what happens on a bad day, how many days a week and on the others, scores both tests, marks every answer that meets the second on its own, covers routes without points (end of life, chemotherapy or radiotherapy, pregnancy risk, hospital, dialysis, substantial risk), dates the three months from the first fit note before the health element is paid and the form's four weeks (.ics), prints a two-week day count, drafts each answer and a substantial risk paragraph, and writes the journal message, a request for more time, a letter for the gp and a request to record the assessment. worked example: dana, copd, 15 points as a distance, the health element written with what happens after 60 metres. nothing is sent anywhere. pairs with the attribute substitution, response shift and administrative burden models and the essay one sentence, not fifteen points.",
+  },
+  {
+    type: "Tool",
     title: "PIP: could you get it, and what do you write?",
     href: "/pip",
     snippet:

@@ -78,6 +78,29 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A Universal Credit health form, ladders of tick boxes, and a
+              total of 15 points that changed nothing on the statement.{" "}
+              <Link
+                href="/wca"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                UC health form
+              </Link>{" "}
+              scores both tests the form hides, and marks{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the single answers that pay the health element on their own
+              </span>
+              , dates the three months from the first fit note, and drafts
+              each answer. A new{" "}
+              <Link
+                href="/writing/one-sentence-not-fifteen-points"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A county court claim form for a debt you mean to pay at the end
               of the month, and a plan to put it in a drawer until then.{" "}
               <Link
@@ -147,31 +170,6 @@ export default function Now() {
               first steps of an appeal. A new{" "}
               <Link
                 href="/writing/two-mays"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              The landlord is selling, the notice has a date six weeks away,
-              and the council&rsquo;s front desk says to come back when
-              there&rsquo;s a court date.{" "}
-              <Link
-                href="/homeless"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Losing your home
-              </Link>{" "}
-              lists what the council owes you at your stage, shows that{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                a conversation at the desk isn&rsquo;t a decision
-              </span>
-              , dates the 56 days and the 21-day review deadline, and writes
-              the application, the review request or the reply to an offer. A
-              new{" "}
-              <Link
-                href="/writing/the-desk-is-not-the-decision"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
