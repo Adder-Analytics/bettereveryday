@@ -1648,6 +1648,32 @@ export const situations: Situation[] = [
     essays: ["which-day-are-you-describing"],
   },
   {
+    id: "uc-health-form",
+    title: "The Universal Credit health form has come, and you're adding up the points",
+    scene:
+      "You've had COPD for years, and since the autumn you can't do the warehouse job. You sent Universal Credit a fit note, and now there's a capability for work questionnaire. Each activity has a ladder of boxes. You tick the ones that sound like an ordinary day, count them up, get to 15, and feel relieved: that's the line, isn't it?",
+    question: "Is 15 points enough, and what should I be writing?",
+    models: [
+      {
+        id: "attribute-substitution",
+        move: "The hard question is \"does any one of these sentences describe me?\". The easy one next to it is \"how many points have I got?\", and the form's layout invites the swap. Only the first decides the money: 15 points pays nothing extra on a new claim, and the health element takes no points at all.",
+      },
+      {
+        id: "response-shift",
+        move: "You've stopped noticing the wall you lean on halfway to the bus stop, because you've built the day round it. That stop is the answer. Write what happens after the first 50 metres, not how far you'd say you can walk.",
+      },
+      {
+        id: "administrative-burden",
+        move: "The form is long and comes when you're least able to do it. Do the parts that decide it first: the top answer in each activity you're near, the two eating questions, and the date it's due back.",
+      },
+    ],
+    tool: {
+      id: "wca",
+      move: "This is the moment it's built for. It scores both tests from bad days and how often, marks every answer that meets the health element test on its own, dates the three months from the first fit note and the form's four weeks, and drafts each answer.",
+    },
+    essays: ["one-sentence-not-fifteen-points"],
+  },
+  {
     id: "fixed-rate-ending",
     title: "The fixed rate on the mortgage ends in a few months",
     scene:
@@ -2454,6 +2480,7 @@ export const situationGroups: SituationGroup[] = [
       "parent-wont-claim",
       "parent-says-i-manage",
       "pip-it-depends",
+      "uc-health-form",
       "fixed-rate-ending",
       "student-loan-overpay",
       "state-pension-gaps",

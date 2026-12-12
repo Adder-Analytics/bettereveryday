@@ -115,6 +115,7 @@ const essayGroups: EssayGroup[] = [
       "normal-for-us",
       "the-drawer-plan",
       "which-day-are-you-describing",
+      "one-sentence-not-fifteen-points",
       "the-will-you-already-have",
       "the-key-not-the-coin",
       "every-key-has-its-own-clock",

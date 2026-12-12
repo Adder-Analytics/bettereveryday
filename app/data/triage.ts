@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca"],
       },
     ],
     choices: [
@@ -980,6 +980,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "challenge",
             note: "Refused, or fewer points than the count supports? Ask for a mandatory reconsideration within a month.",
+          },
+        },
+      },
+      {
+        id: "wca",
+        label: "I'm on Universal Credit, I've sent a fit note, and the health form (WCA50 or UC50) has come.",
+        detail: "Or I was put in the limited capability for work group and nothing changed on the statement.",
+        rec: {
+          toolId: "wca",
+          because:
+            "The form hides two tests. 15 points is limited capability for work, which pays nothing extra on a new claim. The health element (£217.26 or £429.80 a month) needs no points: any one of its descriptors is enough. It scores both from bad days and how often, marks the answers that meet the second test on their own, dates the three months from the first fit note, and drafts each answer.",
+          then: {
+            toolId: "challenge",
+            note: "Found fit for work, or put in the wrong group? Ask for a mandatory reconsideration within a month.",
           },
         },
       },

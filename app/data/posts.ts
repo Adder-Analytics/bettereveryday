@@ -4545,6 +4545,60 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/claim">tool for this</a> on the site. It works out your deadline from the date on the form, sets the four answers side by side with where each one leaves your credit file, and writes the letter, the admission wording or a starting defence for the one that fits. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "one-sentence-not-fifteen-points",
+    title: "One Sentence, Not Fifteen Points",
+    date: "2026-12-12",
+    excerpt:
+      "The Universal Credit health form looks like one ladder of points, and people climb it. But it hides two tests, and only one pays: 15 points brings no extra money on a new claim, while the health element needs no points at all, just one sentence that's true. On answering the easy question instead of the hard one, and the word \"again\".",
+    readTime: 6,
+    tags: ["decisions", "psychology"],
+    content: `<p>Dana is 52 and has COPD. Since the autumn the warehouse job has been out of reach, so Dana claimed Universal Credit, sent in a fit note, and a few weeks later a form arrived: the capability for work questionnaire. Pages of activities. Under each, a ladder of tick boxes.</p>
+
+<p>Dana did it the way almost everyone does. For each activity, pick the box that sounds like a normal day, then add up. Moving around: the bus stop is about 100 metres away and Dana gets there, with one stop on the way, so "I have to stop before 100 metres": 9 points. Sitting at a desk: about an hour before the back gives out: 6 points. Nothing else really applied. Fifteen. Dana had read that 15 was the line, and felt relieved.</p>
+
+<p>Dana was found to have limited capability for work, and the Universal Credit statement didn't change by a penny.</p>
+
+<h2>Two tests on one form</h2>
+
+<p>The form looks like one test. It's two.</p>
+
+<p>The first is limited capability for work, or LCW. Seventeen activities, each a ladder worth 6, 9 or 15 points, added together; 15 is the line. Until April 2017, passing it brought an extra amount each month. For claims made since then, it doesn't. It turns off job searching and gives a work allowance, which matters if you earn a little. But it adds nothing to the payment.</p>
+
+<p>The second is limited capability for work-related activity, LCWRA. It's the one that pays: the health element, £217.26 a month for most new claims since April 2026, £429.80 for people who were already getting it before then. And it has no points at all. It's a list of single sentences. Meet any one of them, most of the time, and that's it, whatever your total.</p>
+
+<p>Most of those sentences are the top rung of one of the ladders: can't walk 50 metres without stopping, can't cope with any change at all, can't reliably start and finish two everyday tasks in a row. Two of them aren't on a ladder. They're questions about eating and drinking, and chewing and swallowing, that score no points for the first test, so they look like an afterthought. And at least one hides in a single word.</p>
+
+<p>In the DWP's figures for decisions up to mid-2025, nearly one in five Universal Credit work capability decisions ended in the LCW group: people who passed the points test and got nothing extra for it. Many were rightly placed. But a form built like a ladder makes it easy to stop one rung short of the sentence that pays.</p>
+
+<h2>The easy question next to the hard one</h2>
+
+<p>Why do people add up points? Because the hard question has an easy neighbour. Daniel Kahneman and Shane Frederick called it <a href="/models#attribute-substitution">attribute substitution</a>: when a question is hard, we quietly answer an easier one next to it, and don't notice we've swapped.</p>
+
+<p>The hard question here is "does any one of these sentences describe me, most of the time, reliably?". It means reading every top rung and the two eating questions, and checking each against a fortnight of real days. The easy question is "how many points have I got?". It has a number, a line and a feeling of being done. The form's layout, a column of ladders with points beside each rung, invites the swap. So people answer the question that doesn't decide the money, and report it as the one that does.</p>
+
+<p>There's a second pull, downwards. The top rung of each ladder sounds dramatic: <em>can't cope with any change</em>; <em>can't get food to my mouth without someone there to prompt me</em>. People who've lived with a condition for years tend to pick a milder box, partly from honesty and partly because they've stopped seeing their own workarounds. That's <a href="/models#response-shift">response shift</a>: the yardstick has moved. Someone who hasn't eaten a proper meal unprompted in months, because the depression takes the will to start, doesn't think of it as "can't convey food to my mouth without regular prompting". They think of it as "I'm not much of an eater". One of those is a sentence that pays on its own.</p>
+
+<h2>The word "again"</h2>
+
+<p>Back to Dana. The top mobilising sentence isn't only "can't walk 50 metres without stopping". It has a second limb: can't <em>repeatedly</em> walk 50 metres within a reasonable time, because of significant discomfort or exhaustion.</p>
+
+<p>Dana gets to the bus stop, yes. But the stop on the way is after about 60 metres: a wall to lean on, and ten minutes before the next stretch. Asked "how far can you walk?", Dana answered with a distance, which is the question people hear. The question the sentence asks is "and then what?". Answered with what happens after the first 60 metres, Dana meets the health element test on that line alone: £2,607 a year, not counting what it opens.</p>
+
+<p>Same Dana, same lungs, same form, same honesty. The only difference is which question got answered.</p>
+
+<h2>A clock that starts with the fit note</h2>
+
+<p>One more thing nobody mentions. The health element isn't paid until three months after the first fit note reaches Universal Credit. If the decision takes longer, it's backdated to then. If the fit note sits in a drawer for a month because the next appointment seemed soon enough, that's a month later for everything. This is <a href="/models#administrative-burden">administrative burden</a> in its plainest form: the help exists, but it goes first to people with the stamina to start the clock early and fill in the long form well.</p>
+
+<h2>What Dana did</h2>
+
+<p>Dana asked for a mandatory reconsideration within the month, saying which sentence applied and why: about 60 metres, then ten minutes before going on, on most days, with a fortnight's count to show it and a letter from the respiratory nurse. The decision changed.</p>
+
+<p>The line to keep: <em>don't climb the ladder; read the sentences. Fifteen points is one test and pays nothing extra on a new claim. One sentence that's true most of the time is the other, and it's the one that pays.</em></p>
+
+<p>There's a <a href="/wca">tool for this</a> on the site. It asks what happens on a bad day for each activity and how often, scores both tests, marks every answer that meets the second on its own, dates the three months from the first fit note, and drafts each answer. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

@@ -579,6 +579,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the PIP claim you were scoring" : null),
   },
   {
+    key: "wca:v1",
+    tool: "The Universal Credit health form: which test, and what do you write?",
+    href: "/wca",
+    label: "Where things are, the dates, and the bad days and how often for each activity",
+    describe: (raw) => (parse(raw) ? "the Universal Credit health form you were working through" : null),
+  },
+  {
     key: "attendance:v1",
     tool: "Attendance Allowance: could they get it, and what do you write?",
     href: "/attendance",

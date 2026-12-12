@@ -760,6 +760,18 @@ export const tools: Tool[] = [
     essays: ["which-day-are-you-describing"],
   },
   {
+    id: "wca",
+    href: "/wca",
+    name: "The Universal Credit Health Form: Which Test, and What Do You Write?",
+    short: "UC health form",
+    when: "You're on Universal Credit, you've sent a fit note, and the capability for work questionnaire has arrived: pages of activities, each with a ladder of tick boxes. You'd tick the ones that sound like you on an average day, add up the points, and hope 15 is enough. Or you were put in the \"limited capability for work\" group and can't see why nothing changed on the statement.",
+    ask: "Which test pays, which of my answers meets it, and what do I write?",
+    does: "For each activity on the WCA50 (which replaced the UC50): seventeen with points (moving around, standing and sitting, reaching, lifting, hands, making yourself understood, understanding, finding your way, continence, consciousness, learning, danger, starting and finishing tasks, coping with change, going out, other people, behaviour) and the two eating questions with none, it asks what happens on a bad day, how many days a week, and what happens on the others. It scores both tests the form hides: 15 points for limited capability for work, which on a new claim pays nothing extra, and any single descriptor for limited capability for work-related activity, the health element (2026/27: £217.26 a month for most new claims, £429.80 for pre-2026 claimants, the terminally ill and the severe conditions criteria). Marks every answer that meets the second test on its own, including the 'can't repeat 50 metres within a reasonable time' limb, and what changes if the bad days are most days. Covers the routes that need no points (end of life, cancer treatment, pregnancy risk, hospital, dialysis, substantial risk), dates the three months from the first fit note and the form's four weeks (.ics), prints a two-week day count, drafts each answer and a substantial-risk paragraph, and writes the journal messages, a letter for the GP and a request to record the assessment.",
+    payoff: "now",
+    models: ["attribute-substitution", "response-shift", "administrative-burden"],
+    essays: ["one-sentence-not-fifteen-points"],
+  },
+  {
     id: "rent",
     href: "/rent",
     name: "The Rent's Going Up: Pay It or Challenge It?",
@@ -1183,8 +1195,8 @@ export const toolGroups: ToolGroup[] = [
     id: "caring",
     title: "Health, disability and looking after someone",
     blurb:
-      "You care for a parent, a partner or a child for most of the week, and the help for carers comes with a rule that punishes the people it's meant for: earn a pound over the weekly limit and the whole allowance goes. Or someone you love is starting to forget, and nobody can sign for them unless they said so while they still could. Or a parent lives on the State Pension and won't claim the help that comes with it, or needs help with the bath and the stairs but says \"I manage\". Or a parent can't go home from hospital, and everyone asks whether the house will have to be sold before anyone asks whether the NHS should pay. Or your own condition comes and goes, and the PIP form asks whether you can do things you can do on some days and not others. These count your earnings the way the rule does, show whether a power of attorney can still be made and what waiting would cost, who should pay for a care home and how long the money lasts, what Pension Credit would pay and open, what to write on the Attendance Allowance form, and how PIP scores days you'd otherwise describe from memory.",
-    toolIds: ["carers", "lpa", "carehome", "pensioncredit", "attendance", "pip"],
+      "You care for a parent, a partner or a child for most of the week, and the help for carers comes with a rule that punishes the people it's meant for: earn a pound over the weekly limit and the whole allowance goes. Or someone you love is starting to forget, and nobody can sign for them unless they said so while they still could. Or a parent lives on the State Pension and won't claim the help that comes with it, or needs help with the bath and the stairs but says \"I manage\". Or a parent can't go home from hospital, and everyone asks whether the house will have to be sold before anyone asks whether the NHS should pay. Or your own condition comes and goes, and the PIP form asks whether you can do things you can do on some days and not others, or Universal Credit has sent a health form whose points don't decide the money. These count your earnings the way the rule does, show whether a power of attorney can still be made and what waiting would cost, who should pay for a care home and how long the money lasts, what Pension Credit would pay and open, what to write on the Attendance Allowance form, how PIP scores days you'd otherwise describe from memory, and which answer on the Universal Credit health form meets the test that pays.",
+    toolIds: ["carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca"],
   },
   {
     id: "after-a-death",
