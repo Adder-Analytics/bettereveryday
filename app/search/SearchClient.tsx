@@ -542,6 +542,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Excluded from school: which meeting, which clock, and what do you write?",
+    href: "/exclusion",
+    snippet:
+      "Suspended, permanently excluded, or sent home without a letter. The law counts suspension days per term: over 5 you can make the governors meet, over 15 they must. Count the days, date the deadlines in school days, and get the letter.",
+    meta: "School exclusion — suspensions, permanent exclusion, governors, review panels",
+    titleText:
+      "school exclusion excluded from school suspension suspended fixed term exclusion fixed-period exclusion permanent exclusion permanently excluded expelled expulsion sent home from school informal exclusion illegal exclusion unofficial exclusion off-rolling off rolling part-time timetable reduced timetable managed move home education elective home education governors governing board reinstatement representations independent review panel irp exclusion appeal sen expert day 6 sixth day alternative provision pru pupil referral unit 15 school days 45 days behaviour policy disability discrimination send tribunal virtual school head".toLowerCase(),
+    bodyText:
+      "excluded from school: which meeting, which clock, and what do you write? (/exclusion): for parents in england of a child at a maintained school, academy or pupil referral unit. under the dfe's statutory guidance (suspension and permanent exclusion, 2024) suspension days are counted per term, together: 5 or fewer and the governing board must consider written representations but can't reinstate; more than 5 and, if the parent asks, the board must meet within 50 school days; more than 15, a missed public exam or national test, or a permanent exclusion, and it must meet within 15 school days whether or not anyone asks. no more than 45 days of suspension in a school year. counts school days skipping weekends, bank holidays and holidays you enter. dates days 1 to 5 at home (keep the child out of public places in school hours), full-time education from day 6 (the school for a suspension, the council for a permanent exclusion), the first day back, the 15 school days to request an independent review panel (which can uphold, recommend reconsideration or quash and direct reconsideration with a £4,000 readjustment, but can't reinstate), an sen expert on request whether or not the school recognises sen, and six months for a disability discrimination claim to the first-tier tribunal (send). sending a child home without a letter is an unlawful informal exclusion even with the parent's agreement; a part-time timetable needs agreement, an end date and a plan back; a managed move is voluntary and home education is the parent's choice (off-rolling). writes the email asking whether it was an exclusion, the evidence request, numbered representations to the governors, the day-6 education letter, the review request, a part-time timetable letter, a stay-on-roll letter and an early ehc plan review request. wales, scotland and northern ireland get a pointer. worked example: jay, 13, waiting for an adhd assessment, four short suspensions adding to 16 days, so the governors must meet. nothing is sent anywhere. pairs with the running totals, reversibility and authority bias models and the essay every short one counts.",
+  },
+  {
+    type: "Tool",
     title: "Support at school: getting an EHC plan, and when the council says no",
     href: "/ehcp",
     snippet:

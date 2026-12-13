@@ -1446,6 +1446,32 @@ export const situations: Situation[] = [
     essays: ["two-mays"],
   },
   {
+    id: "exclusion-short-ones",
+    title: "The school keeps suspending your child, a few days at a time",
+    scene:
+      "Jay is 13 and waiting for an ADHD assessment. Since September: three days' suspension, then four, then four. Each letter said you could write to the governors, and each time it seemed pointless: a few days, already served. Now a fourth letter says five days, for walking out of a lesson. Nobody asked Jay what happened.",
+    question: "Is there anything we can actually do about a five-day suspension?",
+    models: [
+      {
+        id: "running-totals",
+        move: "Each letter reads like its own small event, and the school's count builds behind them. The law keeps the running total: 16 days this term is over 15, so the governors must meet within 15 school days, whether or not you ask. Add them up before deciding there's nothing to say.",
+      },
+      {
+        id: "reversibility",
+        move: "The governors' meeting is the last room that can reinstate. A review panel, later, can only send a decision back. Spend your effort where the door still opens both ways.",
+      },
+      {
+        id: "authority-bias",
+        move: "\"Take him home to calm down\" sounds like the rules. It isn't: an exclusion without a letter is unlawful even if you agree. Ask for every decision on paper.",
+      },
+    ],
+    tool: {
+      id: "exclusion",
+      move: "This is the moment it's built for. It counts the term, shows the threshold Jay has crossed, dates the governors' meeting in school days with the holidays skipped, and writes the evidence request and numbered representations, including that Jay may have SEN and wasn't heard.",
+    },
+    essays: ["every-short-one-counts"],
+  },
+  {
     id: "dla-normal-for-us",
     title: "Your child needs far more looking after than their friends, and you've never claimed a thing",
     scene:
@@ -2471,6 +2497,7 @@ export const situationGroups: SituationGroup[] = [
       "baby-on-the-way",
       "childcare-codes",
       "ehcp-refused",
+      "exclusion-short-ones",
       "dla-normal-for-us",
       "child-maintenance-figure",
       "carers-allowance-limit",

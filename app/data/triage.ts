@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca"],
       },
     ],
     choices: [
@@ -854,6 +854,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "dla",
             note: "If your child needs far more looking after than others their age, check Disability Living Allowance: it needs no diagnosis either, and it opens Carer's Allowance.",
+          },
+        },
+      },
+      {
+        id: "exclusion",
+        label: "The school keeps sending my child home: a suspension, a permanent exclusion, or a call to come and collect them.",
+        detail: "Or a part-time timetable that was meant to be temporary, or a suggestion that a move or home education would keep it off the record.",
+        rec: {
+          toolId: "exclusion",
+          because:
+            "The law counts suspension days per term, not one incident at a time: over 5 you can make the governors meet, over 15 they must, within 15 school days, and that meeting is the one place a decision can be undone. Being sent home without a letter is an exclusion with none of the protections. It counts your term, dates everything in school days, and writes the letter to the governors.",
+          then: {
+            toolId: "ehcp",
+            note: "If the exclusions come from needs the school isn't meeting, ask the council for an EHC needs assessment yourself.",
           },
         },
       },

@@ -652,6 +652,18 @@ export const tools: Tool[] = [
     essays: ["two-mays"],
   },
   {
+    id: "exclusion",
+    href: "/exclusion",
+    name: "Excluded From School: Which Meeting, Which Clock, and What Do You Write?",
+    short: "Excluded from school",
+    when: "The school rings and asks you to collect your child \"to calm down\". Or a letter says three days' suspension, then another says four, and each time it seems pointless to object: a few days, already served. Or it's a permanent exclusion, or a part-time timetable that was meant to be temporary, or a quiet suggestion that a move or home education would keep it off the record.",
+    ask: "Which meeting does the law give us, by when, and what do I write?",
+    does: "Counts this term's suspension days the way the DfE's statutory guidance (England, 2024) does, together, not one at a time: 5 or fewer and the governors must consider what you write but can't reinstate; more than 5 and you can make them meet, within 50 school days; more than 15, a missed public exam or a permanent exclusion and they must meet within 15 school days, whether or not you ask; no more than 45 days in a school year. Counts in school days, skipping weekends, bank holidays and the holidays you enter. Dates days 1 to 5 at home, full-time education from day 6 (the school's duty for a suspension, the council's for a permanent exclusion), the first day back, the 15 school days to ask for an independent review panel (which can't reinstate, so the governors' meeting is the one that matters), and six months for a disability discrimination claim (.ics). Says that sending home without a letter is an unlawful exclusion even if you agreed, that a part-time timetable needs your agreement and an end date, and that a move or home education is your choice. Writes the email asking whether it was an exclusion, the request for the evidence, numbered representations to the governors (the facts, proportionality, SEN and disability, contributing factors, not being heard, consistency, procedure), the day-6 letter, the review request with an SEN expert, a part-time timetable letter, a stay-on-roll letter and, with an EHC plan, a request for an early review. Wales, Scotland and Northern Ireland get a pointer.",
+    payoff: "now",
+    models: ["running-totals", "reversibility", "authority-bias"],
+    essays: ["every-short-one-counts"],
+  },
+  {
     id: "dla",
     href: "/dla",
     name: "DLA for a Child: Could They Get It, and What Do You Write?",
@@ -1207,10 +1219,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "new-baby",
-    title: "Children: a baby, childcare, support at school, disability, and maintenance after separating",
+    title: "Children: a baby, childcare, support at school, exclusions, disability, and maintenance after separating",
     blurb:
-      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. Or your child needs far more looking after than other children their age, and nobody has said that's what Disability Living Allowance is for. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
-    toolIds: ["baby", "childcare", "ehcp", "dla", "maintenance"],
+      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. Or the school keeps sending your child home, a few days at a time, and none of it seems worth objecting to; the law counts the days together. Or your child needs far more looking after than other children their age, and nobody has said that's what Disability Living Allowance is for. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
+    toolIds: ["baby", "childcare", "ehcp", "exclusion", "dla", "maintenance"],
   },
   {
     id: "money-calls",

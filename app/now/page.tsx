@@ -78,6 +78,29 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A school that suspends a child three days, then four, then four,
+              and a parent who never writes back because each one seems too
+              small.{" "}
+              <Link
+                href="/exclusion"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Excluded from school
+              </Link>{" "}
+              counts the term the way the law does, shows{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                when the governors have to meet, whether or not you ask
+              </span>
+              , dates it in school days, and writes the letter. A new{" "}
+              <Link
+                href="/writing/every-short-one-counts"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A Universal Credit health form, ladders of tick boxes, and a
               total of 15 points that changed nothing on the statement.{" "}
               <Link
@@ -145,31 +168,6 @@ export default function Now() {
               today&rsquo;s call. A new{" "}
               <Link
                 href="/writing/normal-for-us"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A child on a part-time timetable, a two-year wait for an autism
-              assessment, and a school that says an EHC plan needs a diagnosis
-              first.{" "}
-              <Link
-                href="/ehcp"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Support at school
-              </Link>{" "}
-              shows that{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the legal test is only that your child may need a plan
-              </span>
-              , sets the council&rsquo;s deadlines and the appeal clock against
-              today, and writes the request, the response to a draft, or the
-              first steps of an appeal. A new{" "}
-              <Link
-                href="/writing/two-mays"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
