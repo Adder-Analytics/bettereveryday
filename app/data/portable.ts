@@ -607,6 +607,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "an EHC plan request or appeal you were working on" : null),
   },
   {
+    key: "exclusion:v1",
+    tool: "Excluded from school: which meeting, which clock, and what do you write?",
+    href: "/exclusion",
+    label: "What the school did, the days this term, and the dates",
+    describe: (raw) => (parse(raw) ? "the school exclusion you were working through" : null),
+  },
+  {
     key: "claim:v1",
     tool: "A court claim form: pay, admit, defend, or do nothing?",
     href: "/claim",

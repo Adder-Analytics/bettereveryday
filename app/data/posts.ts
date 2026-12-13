@@ -4599,6 +4599,54 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/wca">tool for this</a> on the site. It asks what happens on a bad day for each activity and how often, scores both tests, marks every answer that meets the second on its own, dates the three months from the first fit note, and drafts each answer. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "every-short-one-counts",
+    title: "Every Short One Counts",
+    date: "2026-12-13",
+    excerpt:
+      "A school suspends a child for three days, then four, then four. Each letter feels too small to argue with. But the law doesn't read them one at a time: it keeps a running total for the term, and the total decides who has to meet. On counting what the system counts, and spending your effort in the last room that can say yes.",
+    readTime: 6,
+    tags: ["decisions", "thinking"],
+    content: `<p>Jay is 13 and on a waiting list for an ADHD assessment. In September the school suspended Jay for three days. In October, four. In November, four again. Each time a letter came home. Each letter said, somewhere near the bottom, that Jay's parent could make representations to the governing board.</p>
+
+<p>Each time, it seemed pointless. Three days, already served by the time anyone could read a reply. What would writing achieve? So Jay's parent did what most parents do: kept Jay in, sent the work back, and hoped the next term would be better.</p>
+
+<p>Then, in December, a fourth letter: five days, for walking out of a lesson and swearing at a teacher. Nobody had asked Jay what happened first.</p>
+
+<h2>The bathtub</h2>
+
+<p>Linda Booth Sweeney and John Sterman (System Dynamics Review, 2000) gave students at an elite business school a simple picture: a bathtub, with graphs of water flowing in and out over time. Sketch the level, they asked. Many couldn't. We watch the flow in front of us and lose track of the stock behind it: the amount that builds up and remembers everything that went in.</p>
+
+<p>Suspensions are like that. Each one arrives as a flow: a letter, a few days, a reason. The family reads it on its own. But the system that governs them keeps a <a href="/models#running-totals">running total</a>, and the total is what the rules look at.</p>
+
+<p>In England, the DfE's statutory guidance counts school days of suspension <em>per term</em>. Five or fewer, and the governors must consider anything the parent writes, but can't reinstate and don't have to meet. More than five, and if the parent asks, the governors must meet within 50 school days. More than fifteen, and they must meet within 15 school days, whether or not anyone asks. No more than 45 in a school year, ever.</p>
+
+<p>Jay's four suspensions add up to sixteen. None of them, on its own, came with a meeting. Together they make one the school is obliged to hold. Jay's parent didn't know, because each letter described only itself.</p>
+
+<h2>The days nobody counted</h2>
+
+<p>There's a second total, and it's harder to see. Jay had also been sent home "to calm down" on two afternoons, with a phone call and no letter. That's what's called an informal, or unofficial, exclusion, and the guidance is plain that it's unlawful, even if the parent agreed at the time. An exclusion has to be formal: a written notice, a reason, a length, a right to be heard.</p>
+
+<p>The informal version feels kinder, and it's often meant kindly. But it has a cost the family doesn't see. Days with no letter go into no total. They bring no meeting, no work set, no education from day six, no record a governor would ever read. A child can lose weeks this way and the count the rules look at stays at zero. People defer to the voice on the phone because it sounds like the rules (that's <a href="/models#authority-bias">authority bias</a>), and the one thing that would protect them, a piece of paper, never arrives.</p>
+
+<h2>The last room that can say yes</h2>
+
+<p>The meeting matters for another reason. For a permanent exclusion, families tend to think of the governors as a formality and save their energy for "the appeal": the independent review panel. But the panel can't put a child back in school. It can uphold the exclusion, recommend the governors think again, or quash their decision and send it back to them. Only the governors can reinstate.</p>
+
+<p>That's a question of <a href="/models#reversibility">reversibility</a>. Some decisions can be walked back cheaply; some close behind you. The governors' meeting is the last point at which this one still opens both ways. After it, every route is slower, narrower and more expensive. So it deserves the preparation people save for later: the evidence asked for in writing, the child's own account, the needs the school knew about or should have, numbered points the board can work through.</p>
+
+<p>The same logic runs back down to the short suspensions. A three-day suspension that the governors note on the record as disproportionate is a different thing, the next time a head considers a fourth, from one nobody questioned.</p>
+
+<h2>What Jay's parent did</h2>
+
+<p>They added it up. Sixteen days this term, so the governors had to meet within fifteen school days of the notice: with the Christmas holidays skipped, mid-January. They asked the school for every statement and incident log. They wrote to the governors through the clerk: Jay was waiting for an ADHD assessment, the school knew, and nobody asked Jay's side before deciding. They emailed the head about the two afternoons, asking whether those had been exclusions; if so, they should be recorded, and if not, Jay was expected in school. And they went to the meeting.</p>
+
+<p>The governors didn't overturn every suspension. But they asked the school for an SEN support plan and a reintegration meeting, and recorded that Jay hadn't been heard. The next term was different, because the school knew someone was counting.</p>
+
+<p>The line to keep: <em>the law counts the term, not the incident. Add up every day, including the ones with no letter, and spend your effort in the room that can still say yes.</em></p>
+
+<p>There's a <a href="/exclusion">tool for this</a> on the site. It counts this term's days against the thresholds, dates the governors' meeting, day-six education and the review deadline in school days, and writes the letter for where you are. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
