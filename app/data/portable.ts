@@ -614,6 +614,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the school exclusion you were working through" : null),
   },
   {
+    key: "transport:v1",
+    tool: "School transport: will the council pay, and what do you write?",
+    href: "/transport",
+    label: "Your child's age and route, section I, and the council's decision",
+    describe: (raw) => (parse(raw) ? "the school transport application or appeal you were working on" : null),
+  },
+  {
     key: "claim:v1",
     tool: "A court claim form: pay, admit, defend, or do nothing?",
     href: "/claim",

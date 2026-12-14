@@ -664,6 +664,18 @@ export const tools: Tool[] = [
     essays: ["every-short-one-counts"],
   },
   {
+    id: "transport",
+    href: "/transport",
+    name: "School Transport: Will the Council Pay, and What Do You Write?",
+    short: "School transport",
+    when: "The council has refused free school transport: \"within walking distance\", or \"not the nearest suitable school\". Or it's offered a mileage allowance so you drive, or a 90-minute minibus round. Or your child's EHC plan is being drafted, and nobody has mentioned that one sentence in section I will decide the transport.",
+    ask: "Does the law say the council has to take my child to school, and how do I make it?",
+    does: "Checks the four legal routes to free home to school transport in England (Education Act 1996, schedule 35B), each to the nearest suitable school: special educational needs, a disability or a mobility problem that means they can't reasonably be expected to walk it, at any distance; beyond the statutory walking distance (2 miles under 8, 3 miles from 8), measured along the shortest safe walking route, footpaths included; no safe walking route within it, judged with an adult; and low-income extended rights (8 to 10: over 2 miles; 11 to 16: 2 to 6 miles to one of the three nearest schools, or up to 15 to the nearest school chosen for religion or belief). For a child with an EHC plan, reads section I: named alone, the school counts as the nearest suitable school however far; named \"as a parental preference, parents to provide transport\", the transport appeal can't help and the SEND Tribunal can, within two months of the final plan. Dates the two-stage appeal in working days (20 to ask for a stage one review, 20 for the reply, 20 to escalate, 40 for the panel) with a calendar file (.ics). Says transport must be free and suitable (45 minutes primary, 75 secondary as best practice) and that driving for mileage is only with your agreement. Writes the application letter, the section I letter for a draft plan, the stage one review with numbered grounds, the stage two appeal, the reply to an unsuitable offer, and the request for the council's route measurement. Reception, post-16, Wales, Scotland and Northern Ireland get a pointer.",
+    payoff: "now",
+    models: ["leverage-points", "defaults", "attribute-substitution"],
+    essays: ["the-bus-is-booked-in-section-i"],
+  },
+  {
     id: "dla",
     href: "/dla",
     name: "DLA for a Child: Could They Get It, and What Do You Write?",
@@ -1219,10 +1231,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "new-baby",
-    title: "Children: a baby, childcare, support at school, exclusions, disability, and maintenance after separating",
+    title: "Children: a baby, childcare, support at school, exclusions, school transport, disability, and maintenance after separating",
     blurb:
-      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. Or the school keeps sending your child home, a few days at a time, and none of it seems worth objecting to; the law counts the days together. Or your child needs far more looking after than other children their age, and nobody has said that's what Disability Living Allowance is for. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
-    toolIds: ["baby", "childcare", "ehcp", "exclusion", "dla", "maintenance"],
+      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. Or the school keeps sending your child home, a few days at a time, and none of it seems worth objecting to; the law counts the days together. Or the council won't pay for the journey to the school your child needs; for a child with an EHC plan, that was usually settled in one sentence of the plan. Or your child needs far more looking after than other children their age, and nobody has said that's what Disability Living Allowance is for. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
+    toolIds: ["baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance"],
   },
   {
     id: "money-calls",

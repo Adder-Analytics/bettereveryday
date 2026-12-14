@@ -4647,6 +4647,54 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/exclusion">tool for this</a> on the site. It counts this term's days against the thresholds, dates the governors' meeting, day-six education and the review deadline in school days, and writes the letter for where you are. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-bus-is-booked-in-section-i",
+    title: "The Bus Is Booked in Section I",
+    date: "2026-12-14",
+    excerpt:
+      "A council refuses school transport for an autistic ten-year-old: the school is within walking distance, and it isn't the nearest anyway. Both reasons sound like facts. Both are answers to the wrong question, and one of them was settled months earlier, in a sentence of the EHC plan nobody read for it. On easy questions, upstream decisions, and the defaults written into a draft.",
+    readTime: 6,
+    tags: ["decisions", "thinking"],
+    content: `<p>Kai is ten and autistic. Kai's EHC plan names Riverside, a mainstream school with a resource base for autistic children, 2.6 miles from home by the walking route. There's a primary school 0.8 miles away. Kai's parent applied to the council for transport, and the council said no, for two reasons: Riverside is within the three-mile walking distance for a child of Kai's age, and it isn't Kai's nearest suitable school.</p>
+
+<p>Both reasons sound like measurements. A distance on a map; a list of schools sorted by how close they are. It's hard to argue with a measurement, so most families don't.</p>
+
+<h2>The easy question</h2>
+
+<p>Daniel Kahneman and Shane Frederick described a habit of mind they called <a href="/models#attribute-substitution">attribute substitution</a>: faced with a hard question, we quietly answer an easier one next to it, and don't notice the swap. "How far is it?" is the easy question. It has a number for an answer, and the council has already worked it out.</p>
+
+<p>But for a child with special educational needs, a disability or a mobility problem, the law doesn't ask how far. It asks whether the child can reasonably be expected to walk to school, with an adult if needed, because of those needs. If not, the council must provide transport at any distance: 2.6 miles, or 0.6. Kai bolts at sudden noise and has no sense of traffic; on a bad morning, the first main road ends in a meltdown. Whether that's 2.6 miles of it or 3.1 changes nothing.</p>
+
+<p>The distance test is real, and it does matter for other children: 2 miles under eight, 3 from eight, along the shortest route a child could walk with reasonable safety. (That route can use footpaths and cut-throughs a car can't, which is why it often comes out shorter than the drive.) But it's one of four ways in, and a refusal that measures the distance has answered the easy one.</p>
+
+<h2>Upstream</h2>
+
+<p>The second reason is more interesting, because it wasn't decided by the transport team at all.</p>
+
+<p>Transport is owed to the "nearest suitable school". For a child with an EHC plan, which school is suitable isn't a matter of opinion at the transport desk: it's whatever section I of the plan says. When section I names one school, without conditions, the Local Government Ombudsman has treated that school as the nearest suitable school, however far away it is. The council chose it. It can't, at the transport stage, decide a nearer one would have done.</p>
+
+<p>Kai's section I names Riverside and nothing else. So the second reason fails too, and the stage one review almost writes itself.</p>
+
+<p>Now change one sentence. Suppose section I said: "Riverside (parental preference; parents responsible for transport)." Same child, same walk, same needs. And now the transport appeal can't help, because the panel applies section I; it doesn't rewrite it. The only place to change that sentence is the SEND Tribunal, in an appeal against the plan itself, with a two-month clock that started when the plan was finalised. The Upper Tribunal has upheld wording like this.</p>
+
+<p>Donella Meadows called the places where a small change has a large effect <a href="/models#leverage-points">leverage points</a>, and noticed how often they sit upstream of where people push. School transport is a clean example. All the effort goes into the transport form and the appeal, where the room to move is narrow. The decision that mattered was made months earlier, in a document the family was asked to comment on, by someone who probably wasn't thinking about buses at all.</p>
+
+<h2>The sentence in the draft</h2>
+
+<p>Why do families sign off on that sentence? Partly because it doesn't look like a decision. It looks like a description: yes, we did prefer Riverside. It's buried in a section about placement, in a plan dozens of pages long, in a process where the family's energy has gone into getting the support in section F right.</p>
+
+<p>That's how <a href="/models#defaults">defaults</a> work. Whatever happens when nobody acts is what most people end up with. A draft plan comes with a fifteen-day window to respond, and whatever's in the draft is the default. A family that reads section I for one thing only, "is there anything here about transport, or a second school?", and objects in that window, is in a very different place from one that finds the sentence in a refusal letter a year later.</p>
+
+<h2>What Kai's parent did</h2>
+
+<p>They asked for a stage one review within twenty working days, with two numbered points. One: section I names Riverside alone, so it's Kai's nearest suitable school, and the council chose it. Two: because of Kai's needs, Kai can't reasonably be expected to walk to school, even with an adult, whatever the distance; a letter from the specialist teacher described the walk, not the diagnosis. And they asked for the council's route measurement, because that's often where a refusal goes wrong.</p>
+
+<p>And they told a friend whose daughter's plan was being drafted for secondary transfer to read section I for one sentence, before the fifteen days ran out.</p>
+
+<p>The line to keep: <em>transport is decided when the school is named. Answer the question the law asks, not the one with a number, and read the draft for the sentence that books the bus.</em></p>
+
+<p>There's a <a href="/transport">tool for this</a> on the site. It checks the four legal routes, reads section I, dates the two-stage appeal in working days, and writes the letter for where you are. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

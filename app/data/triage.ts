@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca"],
       },
     ],
     choices: [
@@ -868,6 +868,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "ehcp",
             note: "If the exclusions come from needs the school isn't meeting, ask the council for an EHC needs assessment yourself.",
+          },
+        },
+      },
+      {
+        id: "transport",
+        label: "The council won't pay for my child's school transport, or what it offers doesn't work.",
+        detail: "\"Within walking distance\", \"not the nearest suitable school\", or a mileage allowance so you drive. Or an EHC plan is being drafted and the school isn't settled.",
+        rec: {
+          toolId: "transport",
+          because:
+            "There are four legal routes, and one is enough: needs that mean they can't walk it (any distance), over 2 or 3 miles by the walking route, no safe route, or low income. For a child with an EHC plan, section I decides the \"nearest suitable school\" before the transport form does. It checks each route, dates the appeal in working days, and writes the letter.",
+          then: {
+            toolId: "ehcp",
+            note: "If the real argument is about which school section I names, that's the EHC plan, and the SEND Tribunal.",
           },
         },
       },

@@ -78,6 +78,29 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              An autistic ten-year-old, a school 2.6 miles away, and a council
+              that says it&rsquo;s walking distance and not the nearest
+              anyway.{" "}
+              <Link
+                href="/transport"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                School transport
+              </Link>{" "}
+              checks the four legal routes, shows{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                why section I of an EHC plan often decided it months earlier
+              </span>
+              , dates the appeal in working days, and writes the letter. A new{" "}
+              <Link
+                href="/writing/the-bus-is-booked-in-section-i"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A school that suspends a child three days, then four, then four,
               and a parent who never writes back because each one seems too
               small.{" "}
@@ -142,32 +165,6 @@ export default function Now() {
               defence. A new{" "}
               <Link
                 href="/writing/the-drawer-plan"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A seven-year-old who&rsquo;s still in nappies, awake three times
-              a night and bolts at every kerb, and a parent who says
-              they&rsquo;re fine: that&rsquo;s just how they are.{" "}
-              <Link
-                href="/dla"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                DLA for a child
-              </Link>{" "}
-              asks the age first, because{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the test is a comparison with an ordinary child of the same age
-              </span>
-              . It reads which care and mobility rates the needs point to,
-              counts what the award opens, drafts each answer starting from
-              what most children that age do, and dates the claim from
-              today&rsquo;s call. A new{" "}
-              <Link
-                href="/writing/normal-for-us"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
