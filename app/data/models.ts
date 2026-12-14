@@ -235,7 +235,7 @@ export const models: Model[] = [
     tagline: "We estimate probability by how easily examples come to mind.",
     explanation:
       "Plane crashes feel more dangerous than car crashes because they're more vivid and memorable. The availability heuristic makes us systematically overestimate dramatic, recent, or emotionally resonant risks and underestimate mundane, distributed ones. It usually works — ease of recall once tracked real frequency — and breaks precisely when something other than frequency (vividness, repetition, an algorithmic feed) curates what you remember. The correction isn't to suppress intuition — it's to check where your examples came from, then look up the base rate.",
-    essays: ["availability-heuristic"],
+    essays: ["availability-heuristic", "the-bus-is-booked-in-section-i"],
   },
   {
     id: "ostrich-effect",
@@ -415,7 +415,7 @@ export const models: Model[] = [
     tagline: "When a question is hard, we quietly answer an easier one next to it, and don't notice we've swapped.",
     explanation:
       "Daniel Kahneman and Shane Frederick (\"Representativeness revisited\", in Heuristics and Biases, 2002) proposed that many judgement errors share one mechanism. A target question is hard; a related heuristic question is easy and comes to mind at once; the mind answers the easy one and reports it as the answer to the hard one. Asked how happy you are with your life these days, people report their mood right now. In Fritz Strack and colleagues' study (1988), when students were asked how many dates they'd had last month just before rating their happiness, the two answers moved together far more than when the questions came in the other order. Asked how much they'd pay to save birds from oil spills, people answer how strongly they feel. The swap feels like an answer, which is why it isn't noticed. It matters most when the hard question has rules behind it that the easy one ignores. A family facing care home fees asks \"will we have to sell the house?\", because the house is vivid and the rules aren't, and skips three questions that come first: is this a health need the NHS should pay for, does the house count at all, and if it does, must it be sold? The correction is to write down the question you're actually trying to answer, then list the questions that would have to be answered first to settle it, and take them in order. The tool Paying for a Care Home asks them in that order.",
-    essays: ["the-house-question", "one-sentence-not-fifteen-points"],
+    essays: ["the-house-question", "one-sentence-not-fifteen-points", "the-bus-is-booked-in-section-i"],
   },
   {
     id: "mortality-salience",
@@ -604,7 +604,7 @@ export const models: Model[] = [
     tagline: "Whatever happens when nobody acts is the option most people end up with. Choose it on purpose.",
     explanation:
       "Every choice has a default: the outcome you get by doing nothing. It wins far more often than its merits would explain, partly from inertia, partly because a default reads as a recommendation, and partly because leaving it means acting. Eric Johnson and Daniel Goldstein (Science, 2003) found consent to organ donation near universal in European countries where it was the default and far lower where people had to opt in. Brigitte Madrian and Dennis Shea (Quarterly Journal of Economics, 2001) found that when one US firm enrolled new staff in its pension plan automatically, participation among new hires rose from under half to over 85%, and most stayed at the default contribution rate. Defaults are sold to you too. A free trial is a subscription whose default is paying. Klaus Miller, Navdeep Sahni and Avner Strulov-Shlain randomly offered about two million readers of a European newspaper trials that either renewed automatically or ended on their own: around half of those who took the auto-renewing kind kept paying out of inertia and hardly read the paper, while many readers, knowing this about themselves, avoided auto-renewing offers altogether. The lesson for a person is not to resist defaults by willpower at the last moment, when the default is strongest, but to change them at the start, when it's cheap: cancel a trial the day you start it if the free time survives, set up the transfer to savings on payday, make the useful thing the thing that happens if you do nothing. Status quo bias explains why defaults stick; this is how to use that. The tool Before the Trial Ends does it for free trials.",
-    essays: ["make-the-trial-end-on-its-own", "the-whole-year-falls-due", "the-will-you-already-have"],
+    essays: ["make-the-trial-end-on-its-own", "the-whole-year-falls-due", "the-will-you-already-have", "the-bus-is-booked-in-section-i"],
   },
   {
     id: "sludge",

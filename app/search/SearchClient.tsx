@@ -542,6 +542,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "School transport: will the council pay, and what do you write?",
+    href: "/transport",
+    snippet:
+      "Refused free school transport, or offered something that doesn't work? Four legal routes, one is enough. For a child with an EHC plan, section I decides the nearest suitable school first. Dates the appeal and writes the letter.",
+    meta: "School transport — eligibility, EHC plan section I, appeals",
+    titleText:
+      "school transport home to school transport free school transport school bus taxi to school travel assistance travel support send transport sen transport school transport appeal transport refused statutory walking distance walking distance 2 miles 3 miles nearest suitable school section i parental preference parents to provide transport mileage allowance personal travel budget unsafe route route safety extended rights low income free school meals three nearest schools religion or belief journey time escort passenger assistant post-16 transport policy statement stage one review stage two independent appeal panel".toLowerCase(),
+    bodyText:
+      "school transport: will the council pay, and what do you write? (/transport): for children of compulsory school age in england. the council must arrange free, suitable transport to the nearest suitable school for an eligible child (education act 1996, s.508b and schedule 35b): a child who can't reasonably be expected to walk because of special educational needs, a disability or a mobility problem, at any distance; beyond the statutory walking distance of 2 miles under 8 or 3 miles from 8, measured along the shortest route a child could walk with reasonable safety, accompanied as necessary, footpaths included; within it but with no safe walking route; or low-income extended rights (free school meals or maximum working tax credit): 8 to 10, over 2 miles; 11 to 16, 2 to 6 miles to one of the three nearest suitable schools, or 2 to 15 miles to the nearest school preferred for religion or belief. for a child with an ehc plan, a school named alone in section i is treated as the nearest suitable school however far (ombudsman decisions); named as a parental preference with parents responsible for transport, or beside a nearer school, the transport appeal can't change it and the send tribunal can, within two months of the final plan (pd and ad v stockton-on-tees). appeals: stage one review within 20 working days, reply within 20, escalate within 20 to an independent appeal panel, decision within 40; then the local government and social care ombudsman. transport must be free and suitable; dfe guidance best practice 45 minutes primary, 75 minutes secondary; mileage allowance only with agreement. writes the application, the section i letter, stage one and stage two letters, a reply to an unsuitable offer, and a request for the route measurement. reception, post-16 (policy statement by 31 may), wales, scotland and northern ireland get a pointer. worked example: kai, 10, autistic, 2.6 miles. nothing is sent anywhere. pairs with leverage points, defaults and attribute substitution and the essay the bus is booked in section i.",
+  },
+  {
+    type: "Tool",
     title: "Excluded from school: which meeting, which clock, and what do you write?",
     href: "/exclusion",
     snippet:

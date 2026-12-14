@@ -1472,6 +1472,32 @@ export const situations: Situation[] = [
     essays: ["every-short-one-counts"],
   },
   {
+    id: "transport-section-i",
+    title: "The council says your child's school is within walking distance, and not the nearest anyway",
+    scene:
+      "Kai is 10, autistic, with an EHC plan naming Riverside, 2.6 miles away. There's a primary school 0.8 miles away. The council has refused transport: within the 3-mile walking distance, and not Kai's nearest suitable school. On the way to school Kai bolts at noise and has no sense of traffic.",
+    question: "Is 2.6 miles just too close to count?",
+    models: [
+      {
+        id: "attribute-substitution",
+        move: "\"How far is it?\" is the easy question. The legal one, for a child with SEN, is \"can they reasonably be expected to walk it, even with an adult?\", and distance doesn't enter into it. Answer the question the law asks.",
+      },
+      {
+        id: "leverage-points",
+        move: "The \"nearest suitable school\" was decided when section I was written. Named alone, Riverside counts, however far. The leverage was there, upstream, not in the transport form.",
+      },
+      {
+        id: "defaults",
+        move: "A council's draft wording becomes the plan unless someone objects. \"Parental preference; parents to provide transport\" is one quiet default worth reading for, before it's final.",
+      },
+    ],
+    tool: {
+      id: "transport",
+      move: "It checks the four routes (Kai's needs route is a yes at any distance), reads section I as the nearest suitable school, dates the stage one review in working days, and writes it with numbered grounds and a request for the council's route measurement.",
+    },
+    essays: ["the-bus-is-booked-in-section-i"],
+  },
+  {
     id: "dla-normal-for-us",
     title: "Your child needs far more looking after than their friends, and you've never claimed a thing",
     scene:
@@ -2498,6 +2524,7 @@ export const situationGroups: SituationGroup[] = [
       "childcare-codes",
       "ehcp-refused",
       "exclusion-short-ones",
+      "transport-section-i",
       "dla-normal-for-us",
       "child-maintenance-figure",
       "carers-allowance-limit",
