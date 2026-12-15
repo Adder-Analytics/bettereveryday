@@ -4695,6 +4695,60 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/transport">tool for this</a> on the site. It checks the four legal routes, reads section I, dates the two-stage appeal in working days, and writes the letter for where you are. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-queue-you-didnt-pick",
+    title: "The Queue You Didn't Pick",
+    date: "2026-12-15",
+    excerpt:
+      "At the supermarket you look along the tills before you join one. For a knee, most people join whichever queue the GP's screen offers first, and wait there for months. In England the first appointment is yours to choose, and after 18 weeks you can ask to be moved. Neither happens unless you ask. On defaults, rights that have to be claimed, and the letter that takes you off the list.",
+    readTime: 6,
+    tags: ["decisions", "thinking"],
+    content: `<p>Dev is 58, and the knee has been getting worse for two years. In the summer the GP examined it, said it was time to see a specialist, and typed for a minute. A letter came a week later with the name of the local hospital on it. Twenty-three weeks on, there's no appointment, and Dev needs a stick on the stairs.</p>
+
+<p>A friend at work had the same thing last year and was seen in three months, at a hospital twenty-five miles away. Dev assumed the friend had paid, or been lucky.</p>
+
+<p>Neither. The friend had picked a different queue.</p>
+
+<h2>The default at the desk</h2>
+
+<p>At a supermarket, nobody joins the first till they reach. You look along the row, judge the trolleys, and pick. For a hospital referral, almost everyone joins the first queue they're shown, and doesn't know there's a row.</p>
+
+<p>In England there is. For a first outpatient appointment with a consultant-led service, physical or mental health, you have a legal right to choose any provider with an NHS contract for that service: another NHS hospital, or an independent one that does NHS work, at no cost to you. The waits are public. My Planned Care, an NHS website, shows the average wait by hospital and specialty, and they differ by months for the same operation.</p>
+
+<p>But the referral system opens with the usual local hospital, the GP has ten minutes, and the question "where would you like to go?" is easy to skip on both sides of the desk. That's a <a href="/models#defaults">default</a> doing what defaults do. Whatever happens when nobody acts is what most people end up with, not because it's best but because changing it means acting, and a default reads like a recommendation. Nobody chose the local hospital for Dev. It was simply what happened.</p>
+
+<p>The cheap moment to change a default is at the start. At the GP's desk, choosing a different hospital costs one sentence. Twenty-three weeks later it costs a new referral, and maybe a new clock.</p>
+
+<h2>A right you have to claim</h2>
+
+<p>There's a second right, for people already stuck. The NHS Constitution says you can expect to start consultant-led treatment within 18 weeks of referral. When that's passed, and you ask, the integrated care board (the body that buys your area's NHS care) must take all reasonable steps to offer you a range of suitable providers who could see you sooner.</p>
+
+<p><em>And you ask.</em> Nothing happens automatically. At the end of October 2026, about 7.4 million treatment pathways were waiting in England, and about a third of them had passed 18 weeks: roughly two and a half million. Very few of the people on them have written to their ICB, because almost nobody knows they can.</p>
+
+<p>Pamela Herd and Donald Moynihan call this <a href="/models#administrative-burden">administrative burden</a>: the costs of finding out, applying and complying that sit between a person and something they're entitled to. A right that has to be claimed isn't shared out by need. It goes to the people who know about it and have the energy to write a letter. That's rarely the person with the worst knee.</p>
+
+<h2>The quiet exit</h2>
+
+<p>The list has a way out, too, and it doesn't make a sound. Hospitals regularly text or write to people on the list to ask whether they still need to be seen. It's a sensible thing to do: some people have gone private, moved away or got better. But what happens to people who don't answer varies. Some hospitals keep them. Others send reminders, then discharge them back to the GP, and the next referral starts again from the back.</p>
+
+<p>So someone who has waited thirty weeks can be removed from the list by a text they didn't read. The rule is simple: always reply, and keep a copy.</p>
+
+<h2>The cost of waiting</h2>
+
+<p>It's tempting to treat a wait as neutral, time that passes and then the appointment. It isn't. A knee that's worse can mean more pain, a bigger operation, weeks of extra recovery, or a job that goes. That's <a href="/models#cost-of-delay">cost of delay</a>: rank things by what waiting would cost, not by how loudly each one asks.</p>
+
+<p>The NHS does that, clinically. Consultants can move someone up the list when their condition changes. They can only do it for changes they've heard about. Dev's stick on the stairs wasn't in any letter.</p>
+
+<h2>What Dev did</h2>
+
+<p>Dev wrote two letters. The first went to the ICB, copied to the hospital: referred on this date, 23 weeks without treatment, no request to delay, nobody has said waiting is in my clinical interest, willing to travel 30 miles, please offer alternatives in writing, and keep my place until I accept one. The second went to the consultant's secretary, copied to the GP: what's changed, since when, and what Dev can't do now.</p>
+
+<p>And Dev told the friend's partner, whose GP appointment about a hip was the following week, to look at the waits first and name the hospital in the room.</p>
+
+<p>The line to keep: <em>pick the queue at the referral, when it's free to. After 18 weeks, ask to be moved, in writing. And answer every letter that asks if you still need to be seen.</em></p>
+
+<p>There's a <a href="/waiting">tool for this</a> on the site. It finds where you are on the wait, dates your 18 weeks, says which right fits, and writes the letter. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

@@ -78,6 +78,30 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A knee referred to the local hospital 23 weeks ago, still no
+              date, and another hospital 25 miles away seeing people in a few
+              months.{" "}
+              <Link
+                href="/waiting"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                NHS waiting list
+              </Link>{" "}
+              dates your 18 weeks, shows{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the two rights to move that only work if you ask
+              </span>
+              , and writes the letter: to the GP at the referral, to the ICB
+              after 18 weeks, or the reply that keeps you on the list. A new{" "}
+              <Link
+                href="/writing/the-queue-you-didnt-pick"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               An autistic ten-year-old, a school 2.6 miles away, and a council
               that says it&rsquo;s walking distance and not the nearest
               anyway.{" "}
@@ -140,31 +164,6 @@ export default function Now() {
               each answer. A new{" "}
               <Link
                 href="/writing/one-sentence-not-fifteen-points"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A county court claim form for a debt you mean to pay at the end
-              of the month, and a plan to put it in a drawer until then.{" "}
-              <Link
-                href="/claim"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Court claim form
-              </Link>{" "}
-              works out the deadline from the issue date, sets pay, admit,
-              defend and do nothing side by side with where each leaves your
-              credit file, including{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the one-month rule that wipes a paid judgment
-              </span>
-              , and writes the letter, the admission wording or a starting
-              defence. A new{" "}
-              <Link
-                href="/writing/the-drawer-plan"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
