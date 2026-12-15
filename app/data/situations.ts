@@ -1726,6 +1726,32 @@ export const situations: Situation[] = [
     essays: ["one-sentence-not-fifteen-points"],
   },
   {
+    id: "nhs-waiting-referral",
+    title: "You were referred months ago, and there's still no date",
+    scene:
+      "Dev's knee has been getting worse for two years. In the summer the GP referred Dev to orthopaedics at the local hospital; nobody asked where. It's been 23 weeks, there's no appointment, and Dev now needs a stick on the stairs. A friend was seen at a hospital 25 miles away in three months.",
+    question: "Is there anything to do but wait?",
+    models: [
+      {
+        id: "defaults",
+        move: "The referral went to the hospital the GP's system offered first. In England the first appointment is yours to choose, and waits for the same specialty differ by months. Choosing costs one sentence at the referral; afterwards it costs a new referral.",
+      },
+      {
+        id: "administrative-burden",
+        move: "After 18 weeks, the ICB must take all reasonable steps to offer faster alternatives, but only if you ask. A right that has to be claimed is used by the people who know about it. Ask in writing, with a distance you'd travel.",
+      },
+      {
+        id: "cost-of-delay",
+        move: "A wait isn't neutral: a knee that worsens can mean a bigger operation and months off work. Tell the consultant what's changed. Priority is set clinically, and nobody can move you up for a change they haven't heard about.",
+      },
+    ],
+    tool: {
+      id: "waiting",
+      move: "It dates the 18 weeks (passed), writes the request to the ICB for an alternative provider and the letter to the consultant about the knee getting worse, and dates 40 and 52 weeks if it drags on.",
+    },
+    essays: ["the-queue-you-didnt-pick"],
+  },
+  {
     id: "fixed-rate-ending",
     title: "The fixed rate on the mortgage ends in a few months",
     scene:
@@ -2535,6 +2561,7 @@ export const situationGroups: SituationGroup[] = [
       "parent-says-i-manage",
       "pip-it-depends",
       "uc-health-form",
+      "nhs-waiting-referral",
       "fixed-rate-ending",
       "student-loan-overpay",
       "state-pension-gaps",

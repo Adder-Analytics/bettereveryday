@@ -650,6 +650,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "NHS waiting list: can you be seen sooner, and what do you write?",
+    href: "/waiting",
+    snippet:
+      "Waiting months for a hospital appointment or an operation in England? Choose the provider at the referral, ask the ICB for somewhere faster after 18 weeks, and always answer the \"do you still need this?\" letter. Dates the wait and writes the letter.",
+    meta: "NHS waiting list — right to choose, 18 weeks, validation letters",
+    titleText:
+      "nhs waiting list waiting times hospital waiting list referral gp referral right to choose patient choice choose hospital choose provider e-rs ereferral e-referral myplannedcare my planned care 18 weeks 18 week rule referral to treatment rtt nhs constitution integrated care board icb alternative provider pidmas alternative choice move hospital faster appointment independent hospital private hospital nhs funded consultant outpatient appointment operation waiting surgery waiting adhd assessment autism assessment right to choose adhd shared care waiting list validation still need appointment removed from waiting list discharged operation cancelled 28 days cancelled operation pals complaint health ombudsman treatment time guarantee".toLowerCase(),
+    bodyText:
+      "nhs waiting list: can you be seen sooner, and what do you write? (/waiting): for england. about 7.4 million pathways waiting at the end of october 2026, 65.8% within 18 weeks, median 12.1 weeks (nhs england rtt statistics). the right to choose (nhs choice framework; nhs standing rules regulations 2012): for a first outpatient appointment with a consultant-led service, physical or mental health, any provider with an nhs contract for that service, including independent hospitals, free; not for urgent or emergency care, maternity, prison, the armed forces or detention under the mental health act. adhd and autism assessments are covered, but several icbs cap independent provider activity since april 2026; ask the gp about shared care before choosing. the right to start consultant-led treatment within 18 weeks of referral (nhs constitution): after 18 weeks, if you ask, the icb must take all reasonable steps to offer suitable alternative providers; not if you chose to wait, a clinician says waiting is better, or you missed an appointment. 40 weeks: the alternative choice scheme (pidmas). waiting list validation texts and letters: some trusts discharge people who don't reply. an operation cancelled on the day for non-clinical reasons: a new date within 28 days or treatment funded elsewhere. complaints within 12 months, then the parliamentary and health service ombudsman. writes the letter to the gp naming a provider, a right to choose adhd referral, the request to the icb, a letter to the consultant when it's worse, the validation reply, the 28-day letter and a complaint, with a calendar file (.ics). scotland's 12-week treatment time guarantee, wales and northern ireland get a pointer. worked example: dev, 58, a knee, 23 weeks. nothing is sent anywhere. pairs with defaults, administrative burden and cost of delay and the essay the queue you didn't pick.",
+  },
+  {
+    type: "Tool",
     title: "The Universal Credit health form: which test, and what do you write?",
     href: "/wca",
     snippet:

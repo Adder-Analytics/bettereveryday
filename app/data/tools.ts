@@ -796,6 +796,18 @@ export const tools: Tool[] = [
     essays: ["one-sentence-not-fifteen-points"],
   },
   {
+    id: "waiting",
+    href: "/waiting",
+    name: "NHS Waiting List: Can You Be Seen Sooner, and What Do You Write?",
+    short: "NHS waiting list",
+    when: "The GP is about to refer you, and the hospital on the letter will be whichever one the system defaults to. Or you were referred months ago and there's still no date. Or a text asks whether you still need your appointment. Or the operation was cancelled on the day.",
+    ask: "Can I be seen somewhere faster, and how do I ask?",
+    does: "For England: finds where you are on the pathway and which right fits. At the referral, the legal right to choose any provider with an NHS contract for a first consultant-led outpatient appointment, physical or mental health (ADHD and autism assessments included), with the exceptions (urgent care, maternity, prison, armed forces, detention) and the ICB caps on independent ADHD providers since 2026. Referred but not seen: re-referral to a shorter queue. Dates 18 weeks from the referral (the NHS Constitution's right to start consultant-led treatment within 18 weeks), when the ICB must take all reasonable steps to offer suitable alternative providers if you ask, and 40 and 52 weeks, with a calendar file (.ics). Says when the 18-week right doesn't apply (you chose to wait, a clinician says waiting is better, a missed appointment). Explains waiting-list validation texts (some trusts discharge non-responders) and the 28-day pledge for an operation cancelled on the day for a non-clinical reason. Writes the letter to the GP naming a provider, a Right to Choose ADHD/autism referral request with the shared care question, the ICB request for an alternative provider, a letter to the consultant when it's got worse, the reply to a validation letter, the 28-day letter and a complaint. Scotland (12-week Treatment Time Guarantee), Wales and Northern Ireland get a pointer.",
+    payoff: "now",
+    models: ["defaults", "administrative-burden", "cost-of-delay"],
+    essays: ["the-queue-you-didnt-pick"],
+  },
+  {
     id: "rent",
     href: "/rent",
     name: "The Rent's Going Up: Pay It or Challenge It?",
@@ -1219,8 +1231,8 @@ export const toolGroups: ToolGroup[] = [
     id: "caring",
     title: "Health, disability and looking after someone",
     blurb:
-      "You care for a parent, a partner or a child for most of the week, and the help for carers comes with a rule that punishes the people it's meant for: earn a pound over the weekly limit and the whole allowance goes. Or someone you love is starting to forget, and nobody can sign for them unless they said so while they still could. Or a parent lives on the State Pension and won't claim the help that comes with it, or needs help with the bath and the stairs but says \"I manage\". Or a parent can't go home from hospital, and everyone asks whether the house will have to be sold before anyone asks whether the NHS should pay. Or your own condition comes and goes, and the PIP form asks whether you can do things you can do on some days and not others, or Universal Credit has sent a health form whose points don't decide the money. These count your earnings the way the rule does, show whether a power of attorney can still be made and what waiting would cost, who should pay for a care home and how long the money lasts, what Pension Credit would pay and open, what to write on the Attendance Allowance form, how PIP scores days you'd otherwise describe from memory, and which answer on the Universal Credit health form meets the test that pays.",
-    toolIds: ["carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca"],
+      "You care for a parent, a partner or a child for most of the week, and the help for carers comes with a rule that punishes the people it's meant for: earn a pound over the weekly limit and the whole allowance goes. Or someone you love is starting to forget, and nobody can sign for them unless they said so while they still could. Or a parent lives on the State Pension and won't claim the help that comes with it, or needs help with the bath and the stairs but says \"I manage\". Or a parent can't go home from hospital, and everyone asks whether the house will have to be sold before anyone asks whether the NHS should pay. Or your own condition comes and goes, and the PIP form asks whether you can do things you can do on some days and not others, or Universal Credit has sent a health form whose points don't decide the money. These count your earnings the way the rule does, show whether a power of attorney can still be made and what waiting would cost, who should pay for a care home and how long the money lasts, what Pension Credit would pay and open, what to write on the Attendance Allowance form, how PIP scores days you'd otherwise describe from memory, and which answer on the Universal Credit health form meets the test that pays. Or you're on an NHS waiting list, at whichever hospital the referral defaulted to, and nobody has mentioned that you can choose another, or ask to be moved after 18 weeks: that tool dates the wait and writes the letter.",
+    toolIds: ["carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting"],
   },
   {
     id: "after-a-death",

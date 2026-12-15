@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting"],
       },
     ],
     choices: [
@@ -1022,6 +1022,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "challenge",
             note: "Found fit for work, or put in the wrong group? Ask for a mandatory reconsideration within a month.",
+          },
+        },
+      },
+      {
+        id: "waiting",
+        label: "I'm on an NHS waiting list, or about to be referred, and the wait is months.",
+        detail: "Or a text asks if I still need my appointment, or my operation was cancelled on the day.",
+        rec: {
+          toolId: "waiting",
+          because:
+            "In England you can choose the hospital for a first appointment, and waits for the same specialty differ by months. After 18 weeks you can ask the ICB to offer somewhere faster. Neither happens unless you ask. It dates your 18 weeks, says which right fits, and writes the letter.",
+          then: {
+            toolId: "sick",
+            note: "Off work while you wait? Sick pay, fit notes, and what your employer can do.",
           },
         },
       },

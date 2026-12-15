@@ -586,6 +586,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the Universal Credit health form you were working through" : null),
   },
   {
+    key: "waiting:v1",
+    tool: "NHS waiting list: can you be seen sooner, and what do you write?",
+    href: "/waiting",
+    label: "Where you are on the wait, the referral date, and the names for the letters",
+    describe: (raw) => (parse(raw) ? "the NHS wait you were working through" : null),
+  },
+  {
     key: "attendance:v1",
     tool: "Attendance Allowance: could they get it, and what do you write?",
     href: "/attendance",
