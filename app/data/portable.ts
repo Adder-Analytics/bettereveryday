@@ -593,6 +593,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the NHS wait you were working through" : null),
   },
   {
+    key: "healthcosts:v1",
+    tool: "Prescriptions, dentist and eye tests: do you pay, and what if a penalty letter comes?",
+    href: "/healthcosts",
+    label: "Your age, benefits, items a month, and the penalty letter's dates",
+    describe: (raw) => (parse(raw) ? "the NHS charges you were checking" : null),
+  },
+  {
     key: "attendance:v1",
     tool: "Attendance Allowance: could they get it, and what do you write?",
     href: "/attendance",

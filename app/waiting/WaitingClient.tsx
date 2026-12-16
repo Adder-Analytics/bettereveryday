@@ -652,6 +652,11 @@ function Handoffs() {
       note: "PIP isn't means-tested and doesn't need a diagnosis or an operation date: it's about what you can do on most days.",
     },
     {
+      href: "/healthcosts",
+      label: "Paying for the prescriptions while you wait?",
+      note: "Who pays nothing, when a prepayment certificate pays, and what to do with a penalty letter.",
+    },
+    {
       href: "/wca",
       label: "On Universal Credit and too ill to work?",
       note: "The health form, and the one answer that decides the money.",
