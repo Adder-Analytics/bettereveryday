@@ -641,6 +641,11 @@ type Handoff = { href: string; label: string; note: string };
 function Handoffs() {
   const list: Handoff[] = [
     {
+      href: "/healthcosts",
+      label: "A penalty letter for a prescription, or not sure the box is true?",
+      note: "What you pay, the earnings line month by month, whether a prepayment certificate pays, and the letter.",
+    },
+    {
       href: "/uc",
       label: "One month's payment dropped by hundreds?",
       note: "Two paydays in one assessment period. See which months drop, and whether the extra shift is worth it.",

@@ -1752,6 +1752,32 @@ export const situations: Situation[] = [
     essays: ["the-queue-you-didnt-pick"],
   },
   {
+    id: "nhs-penalty-letter",
+    title: "A penalty letter for a prescription you thought was free",
+    scene:
+      "Sam is on Universal Credit, works part-time, and has ticked the Universal Credit box for two inhalers every month for years. In March a letter arrives from the NHS Business Services Authority: a prescription in December, not entitled, £19.80 plus a £99 penalty, and more if it isn't paid in 28 days. Sam doesn't understand: nothing changed. Except November's Christmas shifts.",
+    question: "Is the letter wrong, and what stops it happening again?",
+    models: [
+      {
+        id: "notches",
+        move: "Universal Credit passes you for free prescriptions only after an assessment period with take-home pay under a line (£435, or £935 with a child element or limited capability for work). A pound over and the next month's tick is false. It's a cliff that moves every month, and most people think of it as a status.",
+      },
+      {
+        id: "administrative-burden",
+        move: "The pharmacy doesn't check; the NHSBSA checks months later, by matching records. The cost of a mistake lands long after the moment you could have avoided it. The National Audit Office found about 30% of healthcare penalty notices later cancelled because a valid exemption turned out to exist. Find the month before deciding.",
+      },
+      {
+        id: "recertification",
+        move: "The same goes for certificates: a MedEx, a MatEx or a prepayment certificate ends on a date, and the box becomes untrue the day after. Diarise the end, or the exemption ends by default.",
+      },
+    ],
+    tool: {
+      id: "healthcosts",
+      move: "It shows the charge, the £99 penalty and the £49.50 surcharge date, says pay or set up a Direct Debit before then, writes the request to waive the penalty, and shows whether a £114.50 prepayment certificate would pay for Sam (about six months a year over the line).",
+    },
+    essays: ["the-box-on-the-back-of-the-form"],
+  },
+  {
     id: "fixed-rate-ending",
     title: "The fixed rate on the mortgage ends in a few months",
     scene:
@@ -2562,6 +2588,7 @@ export const situationGroups: SituationGroup[] = [
       "pip-it-depends",
       "uc-health-form",
       "nhs-waiting-referral",
+      "nhs-penalty-letter",
       "fixed-rate-ending",
       "student-loan-overpay",
       "state-pension-gaps",

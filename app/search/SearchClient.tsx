@@ -650,6 +650,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Prescriptions, dentist and eye tests: do you pay, and what if a penalty letter comes?",
+    href: "/healthcosts",
+    snippet:
+      "Free prescriptions, NHS dental charges, sight tests, glasses and hospital travel in England: who pays, the Universal Credit earnings line that changes month by month, whether a prepayment certificate pays, and what to do with a penalty charge notice.",
+    meta: "NHS charges — prescriptions, PPC, dentist, penalty charge notice",
+    titleText:
+      "nhs charges prescription charge free prescriptions prescription exemption exempt box back of prescription form prepayment certificate ppc prescription season ticket hrt ppc hrt certificate medical exemption certificate medex fp92a maternity exemption certificate matex fw8 penalty charge notice pcn prescription fine nhs fine nhsbsa nhs business services authority surcharge universal credit free prescriptions universal credit earnings 435 935 assessment period low income scheme hc1 hc2 hc3 fp57 refund hc5 dental charges nhs dentist band 1 band 2 band 3 dentist cost can't find nhs dentist no nhs dentist urgent dental 111 filling failed free repair sight test free eye test glasses voucher hospital travel costs htcs diabetes thyroid levothyroxine epilepsy cancer".toLowerCase(),
+    bodyText:
+      "prescriptions, dentist and eye tests: do you pay, and what if a penalty letter comes? (/healthcosts): for england, 2026/27. prescriptions £9.90 an item (frozen); prepayment certificates £32.05 for 3 months, £114.50 for 12 (10 monthly payments), £19.80 for listed hrt medicines. dental bands from april 2026: £27.90 (check-up, urgent), £76.60 (fillings, root canals, extractions), £332.10 (crowns, dentures, bridges). free prescriptions: under 16, 16 to 18 in full-time education, 60 or over, pregnant or a baby in the last 12 months (matex), listed medical conditions (medex: diabetes on medication, underactive thyroid, epilepsy, cancer treatment, addison's, hypoparathyroidism, myasthenia gravis, a permanent fistula, a disability that means you can't go out alone), pension credit guarantee credit, income-based jsa, income-related esa, income support, an hc2, and universal credit only if net earnings in the last assessment period were £435 or less (£935 with a child element or limited capability for work). the dentist is not free at 60 or with a medex. penalty charge notice: the charge plus five times it, capped at £100; a surcharge of half the penalty, capped at £50, after 28 days; challenge with proof, or pay or set up a direct debit. nao 2019: 5.6 million healthcare pcns 2014 to 2018, about 30% later cancelled. one dental charge per course of treatment; follow-on treatment within 2 months free; failed fillings and crowns redone free within 12 months; no nhs dentist: 111 for urgent care, write to the icb. writes the challenge, the request to waive the penalty, the gp request for a medex, the free-repair letter and the icb letter, with a calendar file (.ics). worked example: sam, 34, universal credit, two inhalers, one month over the line. nothing is sent anywhere. pairs with notches, recertification and administrative burden and the essay the box on the back of the form.",
+  },
+  {
+    type: "Tool",
     title: "NHS waiting list: can you be seen sooner, and what do you write?",
     href: "/waiting",
     snippet:

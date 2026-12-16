@@ -4749,6 +4749,54 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/waiting">tool for this</a> on the site. It finds where you are on the wait, dates your 18 weeks, says which right fits, and writes the letter. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-box-on-the-back-of-the-form",
+    title: "The Box on the Back of the Form",
+    date: "2026-12-16",
+    excerpt:
+      "At the pharmacy you tick a box that says you don't have to pay, and nobody checks. Months later the NHS does, and if it wasn't true that day, the charge comes back with a penalty five times its size. On Universal Credit the box can be true in March and false in April. On cliffs that move, checks that come late, and the people who pay when they needn't.",
+    readTime: 6,
+    tags: ["decisions", "thinking"],
+    content: `<p>Sam has two inhalers, a preventer and a reliever, and has picked them up from the same pharmacy every month for six years. Sam works part-time and gets Universal Credit. On the back of the prescription form there's a list of boxes, and one says the patient gets Universal Credit. Sam ticks it, signs, and the pharmacist hands over the bag. Nobody has ever asked a question.</p>
+
+<p>In March a letter comes from the NHS Business Services Authority. It's about a prescription in December. Sam wasn't entitled to it free. The charge was £19.80; there's a penalty of £99 on top; and if nothing is paid or challenged in 28 days, another £49.50.</p>
+
+<p>Sam's first thought is that it's a mistake. Nothing changed in December. Sam was on Universal Credit then, the same as every month.</p>
+
+<h2>A status that's really a month</h2>
+
+<p>The box doesn't mean what it looks like it means. Universal Credit doesn't make prescriptions free. Universal Credit <em>with low enough earnings</em> does: take-home pay of £435 or less in the last assessment period, or £935 if the award includes a child or limited capability for work, counted together for a couple.</p>
+
+<p>That's a <a href="/models#notches">notch</a>: a line where one pound either side changes the answer completely. And unlike most notches, this one is crossed again every month. In November Sam picked up Christmas shifts and took home £1,010. So for December the box was false. In January it was true again. Sam thought of the exemption as a thing Sam had. The rule thinks of it as a thing each month has.</p>
+
+<p>Plenty of other benefits work like a status: if you get Pension Credit's guarantee part, you're exempt, every month. People who moved to Universal Credit from tax credits or the old benefits carried that habit with them, and the box on the form, which just says "Universal Credit", doesn't tell them otherwise.</p>
+
+<h2>A check that comes late</h2>
+
+<p>The second thing that makes this hard is when the check happens. At the counter, nobody looks. The pharmacist isn't allowed to refuse the medicine and can't see your Universal Credit statement anyway. The check comes months later, when the NHSBSA matches the forms against DWP and certificate records, and sends a letter to anyone who doesn't match.</p>
+
+<p>That's the worst possible timing for learning anything. A mistake you find out about in the moment, you fix. A mistake you find out about four months later, after you've made it four more times, arrives as a bill. Pamela Herd and Donald Moynihan call costs like this <a href="/models#administrative-burden">administrative burden</a>: the effort of learning a rule and proving you meet it, which falls hardest on the people with least time and money. Here the burden has a twist. It isn't the cost of claiming. It's the cost of being wrong about whether you could.</p>
+
+<p>And the matching isn't perfect. When the National Audit Office looked in 2019, it counted 5.6 million healthcare penalty notices issued in four years, and found about three in ten were later cancelled because the person had a valid exemption after all. So the first thing to do with the letter isn't to pay it or to bin it. It's to find the month: the assessment period before the date on the letter, and the take-home pay on that statement.</p>
+
+<h2>The people who pay when they needn't</h2>
+
+<p>The other half of the story runs the opposite way, and it's bigger. Someone with an underactive thyroid takes levothyroxine every day for life. That condition is on the list for a medical exemption certificate, which makes <em>every</em> NHS prescription free, not just the thyroid one. But the certificate isn't automatic. The GP practice has to apply for it, and nobody tells you to ask. So people pay £9.90 an item for years.</p>
+
+<p>The same goes for pregnancy, which brings a maternity exemption certificate, but only if the midwife sends the form. And for anyone who needs two items a month with no exemption: a prepayment certificate costs £114.50 a year, payable in ten instalments, and covers every item. Twelve items and it has paid for itself. At two a month it saves more than £120.</p>
+
+<p>Certificates end, too. A medical or maternity exemption, or a prepayment certificate, runs out on a date, and the box becomes false the next day. That's <a href="/models#recertification">recertification</a>: anything you have to renew ends by default. Diarise the end date, the day the card arrives.</p>
+
+<h2>What Sam did</h2>
+
+<p>Sam found November's statement in the online journal: £1,010. The letter was right. So Sam set up a Direct Debit for the £118.80 before the 28 days ran out, which stopped the surcharge, and wrote to ask for the penalty to be waived, explaining the one month of shifts and that Sam hadn't known the exemption worked month by month. That may or may not work. It costs a stamp.</p>
+
+<p>Then Sam did the sum for the future. A 12-month certificate is £114.50. Two items a month in a month over the line cost £19.80. If about six months a year are over the line, the certificate pays for itself, and the box stops being a monthly guess. If it's fewer, the cheaper habit is to open the statement before going to the pharmacy. Either way, the question gets asked at the counter, not answered by a letter in March.</p>
+
+<p>The line to keep: <em>tick only what you can prove, for that day. On Universal Credit, check last month's pay before you tick. And if you have a listed condition, ask for the certificate; nobody will offer it.</em></p>
+
+<p>There's a <a href="/healthcosts">tool for this</a> on the site. It reads what you pay for prescriptions, the dentist and eye tests in England, checks the Universal Credit line, works out whether a prepayment certificate pays, and, if a letter has come, says whether to challenge or pay, by when, and writes the letter. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

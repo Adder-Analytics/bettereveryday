@@ -808,6 +808,18 @@ export const tools: Tool[] = [
     essays: ["the-queue-you-didnt-pick"],
   },
   {
+    id: "healthcosts",
+    href: "/healthcosts",
+    name: "Prescriptions, Dentist and Eye Tests: Do You Pay, and What If a Penalty Letter Comes?",
+    short: "NHS charges",
+    when: "You tick a box on the back of the prescription form every month and have never checked it. Or you're on Universal Credit and your pay went up one month. Or you pay for two items a month, one at a time. Or a penalty charge notice has arrived for a prescription or dental treatment months ago.",
+    ask: "Should I be paying, which box is true this month, and what do I do about the letter?",
+    does: "For England, with the 2026/27 charges (£9.90 an item; prepayment certificates £32.05 for 3 months, £114.50 for 12, £19.80 for HRT; dental Bands 1 to 3 at £27.90, £76.60 and £332.10): reads what you pay for prescriptions, the dentist, sight tests, glasses vouchers and hospital travel from age, full-time education, pregnancy or a recent birth, the medical exemption conditions, eye conditions and the low-income benefits or an HC2/HC3. Checks the Universal Credit line (net earnings of £435 or less in the last assessment period, £935 with a child element or limited capability for work), which changes month by month. Flags a missing MedEx or MatEx, that free prescriptions at 60 don't cover the dentist, and when a prepayment certificate pays. For a penalty charge notice: the penalty (five times the charge, capped at £100), the surcharge after 28 days (half the penalty, capped at £50), the date, and whether to challenge with proof, pay by Direct Debit, or find the month first. At the dentist: one charge per course, free follow-on treatment within 2 months, failed fillings and crowns redone free within 12 months, and what to do with no NHS dentist. Writes the challenge, the request to waive the penalty, the GP request for a MedEx, the free-repair letter and the letter to the ICB, with a calendar file (.ics). Scotland, Wales and Northern Ireland get a pointer.",
+    payoff: "now",
+    models: ["notches", "recertification", "administrative-burden"],
+    essays: ["the-box-on-the-back-of-the-form"],
+  },
+  {
     id: "rent",
     href: "/rent",
     name: "The Rent's Going Up: Pay It or Challenge It?",
@@ -1231,8 +1243,8 @@ export const toolGroups: ToolGroup[] = [
     id: "caring",
     title: "Health, disability and looking after someone",
     blurb:
-      "You care for a parent, a partner or a child for most of the week, and the help for carers comes with a rule that punishes the people it's meant for: earn a pound over the weekly limit and the whole allowance goes. Or someone you love is starting to forget, and nobody can sign for them unless they said so while they still could. Or a parent lives on the State Pension and won't claim the help that comes with it, or needs help with the bath and the stairs but says \"I manage\". Or a parent can't go home from hospital, and everyone asks whether the house will have to be sold before anyone asks whether the NHS should pay. Or your own condition comes and goes, and the PIP form asks whether you can do things you can do on some days and not others, or Universal Credit has sent a health form whose points don't decide the money. These count your earnings the way the rule does, show whether a power of attorney can still be made and what waiting would cost, who should pay for a care home and how long the money lasts, what Pension Credit would pay and open, what to write on the Attendance Allowance form, how PIP scores days you'd otherwise describe from memory, and which answer on the Universal Credit health form meets the test that pays. Or you're on an NHS waiting list, at whichever hospital the referral defaulted to, and nobody has mentioned that you can choose another, or ask to be moved after 18 weeks: that tool dates the wait and writes the letter.",
-    toolIds: ["carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting"],
+      "You care for a parent, a partner or a child for most of the week, and the help for carers comes with a rule that punishes the people it's meant for: earn a pound over the weekly limit and the whole allowance goes. Or someone you love is starting to forget, and nobody can sign for them unless they said so while they still could. Or a parent lives on the State Pension and won't claim the help that comes with it, or needs help with the bath and the stairs but says \"I manage\". Or a parent can't go home from hospital, and everyone asks whether the house will have to be sold before anyone asks whether the NHS should pay. Or your own condition comes and goes, and the PIP form asks whether you can do things you can do on some days and not others, or Universal Credit has sent a health form whose points don't decide the money. These count your earnings the way the rule does, show whether a power of attorney can still be made and what waiting would cost, who should pay for a care home and how long the money lasts, what Pension Credit would pay and open, what to write on the Attendance Allowance form, how PIP scores days you'd otherwise describe from memory, and which answer on the Universal Credit health form meets the test that pays. Or you're on an NHS waiting list, at whichever hospital the referral defaulted to, and nobody has mentioned that you can choose another, or ask to be moved after 18 weeks: that tool dates the wait and writes the letter. Or you tick the exempt box at the pharmacy every month without knowing it's checked months later: that one says which box is true this month, whether a prepayment certificate pays, and what to do when a penalty letter comes.",
+    toolIds: ["carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
   },
   {
     id: "after-a-death",

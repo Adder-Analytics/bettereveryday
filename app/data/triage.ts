@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1036,6 +1036,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "sick",
             note: "Off work while you wait? Sick pay, fit notes, and what your employer can do.",
+          },
+        },
+      },
+      {
+        id: "healthcosts",
+        label: "I've had a penalty letter for a prescription or dental treatment, or I'm not sure if I should be paying.",
+        detail: "Or I'm on Universal Credit and don't know if the free prescription box is true this month, or I can't find an NHS dentist.",
+        rec: {
+          toolId: "healthcosts",
+          because:
+            "The box on the back of the prescription form is a declaration, checked months later; on Universal Credit it depends on last month's earnings. It reads what you pay, whether a prepayment certificate pays, and whether to challenge or pay a penalty, by when, with the letter.",
+          then: {
+            toolId: "unlocks",
+            note: "On Universal Credit? What else it unlocks, and what you have to ask for.",
           },
         },
       },

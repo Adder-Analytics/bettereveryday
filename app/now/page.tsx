@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              Two inhalers a month, the Universal Credit box ticked every
+              time, and a penalty letter for December that says it
+              wasn&rsquo;t true.{" "}
+              <Link
+                href="/healthcosts"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                NHS charges
+              </Link>{" "}
+              reads what you pay for prescriptions, the dentist and eye
+              tests, checks{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the earnings line that changes every month
+              </span>
+              , works out whether a prepayment certificate pays, and writes
+              the letter when a penalty comes. A new{" "}
+              <Link
+                href="/writing/the-box-on-the-back-of-the-form"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A knee referred to the local hospital 23 weeks ago, still no
               date, and another hospital 25 miles away seeing people in a few
               months.{" "}
@@ -141,29 +166,6 @@ export default function Now() {
               , dates it in school days, and writes the letter. A new{" "}
               <Link
                 href="/writing/every-short-one-counts"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A Universal Credit health form, ladders of tick boxes, and a
-              total of 15 points that changed nothing on the statement.{" "}
-              <Link
-                href="/wca"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                UC health form
-              </Link>{" "}
-              scores both tests the form hides, and marks{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the single answers that pay the health element on their own
-              </span>
-              , dates the three months from the first fit note, and drafts
-              each answer. A new{" "}
-              <Link
-                href="/writing/one-sentence-not-fifteen-points"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
