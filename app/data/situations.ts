@@ -1060,6 +1060,32 @@ export const situations: Situation[] = [
     essays: ["ask-once-in-writing-with-a-date"],
   },
   {
+    id: "insurance-claim-refused",
+    title: "Your insurance claim was turned down, and the policy was cancelled too",
+    scene:
+      "The flat was burgled: a laptop, a bike and a ring, £4,200. Six weeks later the insurer writes that you answered no to \"any claims in the last five years?\" when there was a £350 phone claim three years ago. You'd forgotten. The claim is refused, the policy is void, and the letter calls it final.",
+    question: "Is that fair, and is there anything left to argue?",
+    models: [
+      {
+        id: "burden-of-proof",
+        move: "The letter reads like a finding. It's an assertion the insurer has to prove: that the question was clear, that it would have acted differently, and, to keep the premiums, that you lied rather than forgot. Ask for the evidence before you accept the conclusion.",
+      },
+      {
+        id: "authority-bias",
+        move: "\"Final response\" sounds like the last word. It's the last word from the insurer, and the start of six months in which a free, independent ombudsman can decide what's fair. The headed paper isn't the law.",
+      },
+      {
+        id: "sludge",
+        move: "Most people stop at the first refusal, which is why it costs the insurer so little to send one. The complaint is one page, the ombudsman is free, and the dates are fixed: write it once and diarise them.",
+      },
+    ],
+    tool: {
+      id: "insurance",
+      move: "It names the test for \"you didn't tell us\" (the 2012 Act), and with the insurer's own figure of £312 against the £240 paid it works out the payment the law fixes for a careless mistake: 76.9% of £4,200, about £3,231, with the policy reinstated. Then it dates the ombudsman deadline and writes the summary.",
+    },
+    essays: ["careless-is-not-lying"],
+  },
+  {
     id: "flight-went-wrong",
     title: "Your flight was hours late or cancelled, and the airline says it wasn't their fault",
     scene:
@@ -2546,6 +2572,7 @@ export const situationGroups: SituationGroup[] = [
       "lending-money",
       "message-wants-money",
       "something-went-wrong",
+      "insurance-claim-refused",
       "flight-went-wrong",
       "deposit-deductions",
       "parking-ticket",

@@ -593,6 +593,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the NHS wait you were working through" : null),
   },
   {
+    key: "insurance:v1",
+    tool: "Insurance claim turned down or cut: was that fair, and what do you write?",
+    href: "/insurance",
+    label: "The claim, the insurer's reason, the premiums and the complaint dates",
+    describe: (raw) => (parse(raw) ? "the insurance claim you were challenging" : null),
+  },
+  {
     key: "healthcosts:v1",
     tool: "Prescriptions, dentist and eye tests: do you pay, and what if a penalty letter comes?",
     href: "/healthcosts",

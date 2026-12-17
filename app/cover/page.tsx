@@ -45,6 +45,13 @@ export default function CoverPage() {
           >
             the survival check
           </Link>
+          . Already claimed and been turned down? See{" "}
+          <Link
+            href="/insurance"
+            className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+          >
+            insurance claim refused
+          </Link>
           . Nothing you enter is sent anywhere; it stays in your browser.
         </p>
       </header>

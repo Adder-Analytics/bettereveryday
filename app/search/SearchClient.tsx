@@ -314,6 +314,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Insurance claim turned down or cut: was that fair, and what do you write?",
+    href: "/insurance",
+    snippet:
+      "Home, car, travel, pet, gadget or life claim refused, cut or the policy voided. The test each reason has to meet, who has to prove it, the proportionate payment for an honest mistake, the dates, and the letters.",
+    meta: "Insurance claim refused — non-disclosure, wear and tear, storm, ombudsman",
+    titleText:
+      "insurance claim refused insurance claim rejected declined claim turned down insurer won't pay insurance won't pay out claim denied policy voided policy cancelled avoided void ab initio premiums kept non-disclosure nondisclosure misrepresentation didn't declare didn't disclose forgot previous claim medical condition pre-existing conviction modification cidra consumer insurance disclosure and representations act 2012 careless deliberate reckless proportionate settlement proportionate payment wear and tear gradual damage gradual deterioration storm damage not a storm flood escape of water leak subsidence late notification told them too late condition alarm not set door not locked unoccupied section 11 insurance act 2015 underinsured underinsurance average clause sum insured rebuild cost exclusion not covered excluded low offer cash settlement total loss write-off valuation trade guides matching set betterment fraud exaggerated claim delay slow claim loss adjuster surveyor home insurance buildings contents car insurance motor travel insurance pet insurance vet phone insurance gadget life insurance critical illness income protection complaint final response eight weeks 8 weeks six months financial ombudsman service fos free complaint letter".toLowerCase(),
+    bodyText:
+      "insurance claim turned down or cut: was that fair, and what do you write? (/insurance): for consumer policies anywhere in the uk. names the test each reason has to meet and who has to prove it. you didn't tell us: the consumer insurance (disclosure and representations) act 2012, only questions asked count, deliberate or reckless is for the insurer to prove, an honest careless mistake means a proportionate payment (premium paid divided by the premium they'd have charged) not a refusal, unless they'd never have insured you and then the premiums are refunded. wear and tear is an exclusion for the insurer to prove; storm claims use the ombudsman's three questions; late notification needs prejudice; a broken condition like an alarm can't defeat a loss it couldn't have prevented (insurance act 2015 section 11); underinsurance is treated as misrepresentation; exclusions read narrowly; write-off valuations against the trade guides; matching sets; fraud has to be proved and one exaggeration can cost the whole claim; delay (icobs 8.1, section 13a). dates the insurer's 8 weeks and the 6 months to go to the financial ombudsman service (free, awards up to £455,000, interest at base rate plus 1 for cases referred since january 2026), with a calendar file, and writes the complaint and the ombudsman summary. worked example: jo's £4,200 burglary claim, policy voided for a forgotten £350 phone claim, insurer would have charged £312 not £240, so 76.9%, about £3,231. pairs with the burden of proof, authority bias and sludge models and the essay careless is not lying.".toLowerCase(),
+  },
+  {
+    type: "Tool",
     title: "Flight delayed or cancelled",
     href: "/flight",
     snippet:

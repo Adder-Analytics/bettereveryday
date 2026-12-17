@@ -436,6 +436,18 @@ export const tools: Tool[] = [
     essays: ["ask-once-in-writing-with-a-date"],
   },
   {
+    id: "insurance",
+    href: "/insurance",
+    name: "Insurance Claim Turned Down or Cut: Was That Fair, and What Do You Write?",
+    short: "Insurance claim refused",
+    when: "You claimed on your home, car, travel, pet, phone or life insurance, and the letter says no. Or it offers a fraction of the quote. Or it says you didn't mention something when you bought the policy, so the policy is void. Or it's been months and nobody has decided anything.",
+    ask: "Was that a fair reason, who has to prove it, and what do I send?",
+    does: "For consumer policies anywhere in the UK: names the test each reason has to meet and who has to prove it. \"You didn't tell us\": the Consumer Insurance (Disclosure and Representations) Act 2012 (only questions asked count; deliberate or reckless is for the insurer to prove; an honest, careless mistake means a proportionate payment, worked out from the premium you paid and the one they'd have charged, not a refusal, unless they'd never have insured you, and then they refund the premiums). Wear and tear (an exclusion, theirs to prove; ask for the report). Storm (the ombudsman's three questions). Late notice (most decisions want the insurer to show it was prejudiced). A broken condition such as an alarm or lock (Insurance Act 2015, s11: a term that couldn't have prevented this loss can't defeat it). Underinsurance (treated as a misrepresentation, so proportionate). Exclusions (read narrowly). A low offer or a write-off valuation (the trade guides; like-for-like; matching sets). Fraud (theirs to prove; one exaggeration can cost the whole claim). Delay (ICOBS 8.1, s13A). Dates the insurer's 8 weeks and the ombudsman's 6 months from the final response, with a calendar file (.ics), and writes the complaint and the summary for the Financial Ombudsman Service (free; awards up to £455,000; interest at base rate plus 1 point for cases referred since January 2026). Honest about weak cases.",
+    payoff: "now",
+    models: ["burden-of-proof", "sludge", "authority-bias"],
+    essays: ["careless-is-not-lying"],
+  },
+  {
     id: "flight",
     href: "/flight",
     name: "Flight Delayed or Cancelled",
@@ -1221,8 +1233,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "refund", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, an insurance claim turned down, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "refund", "insurance", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge"],
     compact: true,
   },
   {
