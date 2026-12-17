@@ -78,6 +78,30 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A £4,200 burglary claim refused, and the policy voided, over a
+              £350 phone claim forgotten on the form three years ago.{" "}
+              <Link
+                href="/insurance"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Insurance claim refused
+              </Link>{" "}
+              names the test each reason has to meet, who has to prove it,
+              works out{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the share the law fixes for an honest mistake
+              </span>
+              , dates the ombudsman&rsquo;s six months, and writes the
+              complaint. A new{" "}
+              <Link
+                href="/writing/careless-is-not-lying"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               Two inhalers a month, the Universal Credit box ticked every
               time, and a penalty letter for December that says it
               wasn&rsquo;t true.{" "}
@@ -143,29 +167,6 @@ export default function Now() {
               , dates the appeal in working days, and writes the letter. A new{" "}
               <Link
                 href="/writing/the-bus-is-booked-in-section-i"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A school that suspends a child three days, then four, then four,
-              and a parent who never writes back because each one seems too
-              small.{" "}
-              <Link
-                href="/exclusion"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Excluded from school
-              </Link>{" "}
-              counts the term the way the law does, shows{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                when the governors have to meet, whether or not you ask
-              </span>
-              , dates it in school days, and writes the letter. A new{" "}
-              <Link
-                href="/writing/every-short-one-counts"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

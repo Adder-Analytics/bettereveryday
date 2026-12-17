@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -686,6 +686,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "rule",
             note: "Put anything over £100 on a credit card, and decide the next step before the first message. Decide that once.",
+          },
+        },
+      },
+      {
+        id: "insurance",
+        label: "My insurance claim was turned down, cut, or the policy was cancelled.",
+        detail: "They say I didn't tell them something, it's wear and tear, it wasn't a storm, I told them too late, or it's just taking months.",
+        rec: {
+          toolId: "insurance",
+          because:
+            "An insurer's no is a reason, and each reason has its own test, most of them for the insurer to meet. An honest mistake on the application means a proportionate payment by law, not nothing. It names the test, works out the payment, dates the 8 weeks and the ombudsman's 6 months, and writes the complaint.",
+          then: {
+            toolId: "cover",
+            note: "At the next renewal: insure the losses you couldn't absorb, and answer every question as if it'll be checked after a claim.",
           },
         },
       },

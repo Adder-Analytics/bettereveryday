@@ -4797,6 +4797,64 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/healthcosts">tool for this</a> on the site. It reads what you pay for prescriptions, the dentist and eye tests in England, checks the Universal Credit line, works out whether a prepayment certificate pays, and, if a letter has come, says whether to challenge or pay, by when, and writes the letter. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "careless-is-not-lying",
+    title: "Careless Is Not Lying",
+    date: "2026-12-17",
+    excerpt:
+      "An insurer refuses a burglary claim and voids the policy, because of a phone claim three years ago that was forgotten on the form. It reads like a verdict. Since 2013 the law has a precise answer to that letter, and it's rarely zero. On reasons that have tests, burdens that sit with the other side, and the arithmetic of an honest mistake.",
+    readTime: 6,
+    tags: ["decisions", "finance"],
+    content: `<p>Jo's flat was burgled in September: a laptop, a bike and a ring. Jo had contents insurance, sent the receipts and photos, and claimed £4,200.</p>
+
+<p>Six weeks later a letter came. The insurer had checked a shared claims database and found a claim from three years earlier: £350 for a phone dropped in a car park. When Jo bought the policy, the online form had asked, "Have you made any insurance claims in the last five years?" Jo had clicked no. So, the letter said, the policy was void from the start, the claim was refused, and the premiums would be kept. Jo complained, and the reply was headed <em>Final Response</em>.</p>
+
+<p>Jo's first thought was that it was fair, more or less. The question was clear. The answer was wrong. And the letter had the tone of something decided.</p>
+
+<h2>The old rule, and the new one</h2>
+
+<p>For most of the twentieth century, the letter would have been right. Insurance law grew up around ships, and the rule written into the Marine Insurance Act 1906 governed household policies too: the customer had to disclose every fact that might matter to the insurer, asked about or not, and any material slip, however innocent, let the insurer walk away from the whole policy. All or nothing. The Law Commission spent years describing how unfair that was for ordinary people who couldn't know what an underwriter considered material.</p>
+
+<p>So since April 2013 consumer insurance in the UK has run on a different statute, the Consumer Insurance (Disclosure and Representations) Act 2012. It changed three things.</p>
+
+<p>First, the only duty is to take reasonable care when answering the insurer's questions. There's no duty to volunteer anything they didn't ask.</p>
+
+<p>Second, a wrong answer only matters if it made a difference: the insurer has to show it would have refused the policy, or offered it on different terms.</p>
+
+<p>Third, and this is the part almost nobody knows, the remedy depends on your state of mind. If the answer was deliberate or reckless, the insurer can void the policy and keep the premiums, but it's for the insurer to prove that. If it was careless, an honest mistake, the law sets the remedy precisely. If they'd never have insured you, they can void the policy but must refund the premiums. If they'd have added an exclusion, the policy is treated as if it had one. And if they'd simply have charged more, they must pay the claim <em>in proportion</em>: the premium you paid, divided by the premium they'd have charged.</p>
+
+<h2>The arithmetic of an honest mistake</h2>
+
+<p>Jo's insurer had, helpfully, put its own figure in the final response: with the phone claim declared, it would have charged £312 a year instead of £240. That one sentence answers the letter. A forgotten £350 claim is careless, not dishonest. The insurer would still have insured Jo. So the claim is payable at £240 ÷ £312, which is 76.9%: about £3,231 of the £4,200, less the excess. The policy carries on. Voiding it wasn't one of the remedies the law allows for a careless answer.</p>
+
+<p>The Financial Ombudsman Service applies this every week. Its decisions are full of insurers who treated a careless answer as a lie, or cancelled a policy where the Act only allowed a cut, and were told to pay.</p>
+
+<h2>Every reason has a test</h2>
+
+<p>The deeper lesson isn't about the 2012 Act. It's about what a refusal letter is. It reads like a finding, but it's a claim made by the insurer, and almost every reason an insurer gives has a test it has to meet, usually one the insurer has to <a href="/models#burden-of-proof">prove</a>:</p>
+
+<ul>
+<li><strong>"Wear and tear."</strong> An exclusion. You show the event happened; they show, with evidence, that gradual deterioration was the main cause. Ask for the report: a surprising number rest on a phone call and a photo.</li>
+<li><strong>"It wasn't a storm."</strong> The ombudsman asks three questions: storm conditions on the date, damage of the kind storms cause, and the storm as the main cause. Look up the weather records yourself.</li>
+<li><strong>"You told us too late."</strong> Most ombudsman decisions want the insurer to show the delay actually hurt it: it couldn't inspect, or the damage grew.</li>
+<li><strong>"The alarm wasn't set."</strong> Since 2016, section 11 of the Insurance Act 2015 stops an insurer relying on a term aimed at one kind of loss to refuse a different one. An unset burglar alarm has nothing to say about a burst pipe.</li>
+<li><strong>"You were underinsured."</strong> The ombudsman treats a too-low value as an answer to a question, so the same logic applies: a careless figure gets a proportionate cut, not a refusal.</li>
+</ul>
+
+<p>Not every refusal is wrong. A Which? freedom-of-information request found the ombudsman upheld about a quarter of home-insurance complaints about declined claims, and more than half about delays. Some exclusions are clear, fit the facts and were pointed out at the sale. Some roofs really were worn out. And if you knowingly gave a wrong answer, the Act is on the insurer's side. The point isn't that the answer is always yes. It's that the answer isn't decided by the letter. It's decided by the test, and you can only apply the test once you know which one it is.</p>
+
+<h2>Why people stop</h2>
+
+<p>Most people accept the first no. Part of that is <a href="/models#authority-bias">authority</a>: the headed paper, the words "final response", the sense that someone qualified has weighed it. Part is <a href="/models#sludge">sludge</a>: the next step looks like a fight with a large company, and you're already tired from the burglary. Neither tells you anything about whether the refusal was right.</p>
+
+<p>And the next step is smaller than it looks. A final response starts a six-month window to go to the ombudsman, which is free, decides what's fair and reasonable rather than only what the small print says, and can award up to £455,000 plus interest. If the insurer hasn't answered a complaint within eight weeks, you can go anyway. You don't need a claims company; they'd take a share of money the ombudsman would have sent you directly.</p>
+
+<p>Jo sent the ombudsman's form three things: the final response, the sentence with the insurer's own premium figure, and the division.</p>
+
+<p>The line to keep: <em>an insurer's no is a reason, and every reason has a test. Ask which, ask who has to prove it, and ask for the evidence. An honest mistake costs a share of the claim, not all of it.</em></p>
+
+<p>There's a <a href="/insurance">tool for this</a> on the site. It names the test for your insurer's reason, works out the proportionate payment, dates the eight weeks and the six months, and writes the complaint and the ombudsman summary. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
