@@ -770,6 +770,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Car on finance: hand it back, sell it, or keep paying, and are you owed commission?",
+    href: "/carfinance",
+    snippet:
+      "PCP or hire purchase you want out of or can't keep up with: half the total price is the most handing it back can cost, a third paid means no repossession without a court order, the ways out side by side, and where commission complaints stand.",
+    meta: "Car finance — voluntary termination, PCP, HP, commission",
+    titleText:
+      "car finance pcp personal contract purchase hp hire purchase conditional sale car loan car on finance want out of car finance get out of car finance end car finance early hand the car back give the car back return the car voluntary termination vt voluntarily terminate section 99 section 100 s99 s100 half rule 50% rule 50 percent half the total amount payable total amount payable settlement figure settlement statement section 97 early settlement rebate negative equity car worth less than finance sell a car on finance part exchange part-exchange balloon payment final payment optional final payment gfv guaranteed future value end of pcp pcp ending voluntary surrender repossession car repossessed snatch back protected goods one third rule section 90 court order time order section 129 default notice termination notice arrears on car finance missed car payments can't afford car payments car finance arrears fair wear and tear bvrla excess mileage charge damage charges lease personal contract hire pch early termination charge motor finance commission car finance claim car finance compensation dca discretionary commission mis-sold car finance fca redress scheme scheme dropped financial ombudsman car finance complaint claims management company".toLowerCase(),
+    bodyText:
+      "car on finance: hand it back, sell it, or keep paying, and are you owed commission? (/carfinance): for consumer pcp and hire purchase (and conditional sale) agreements anywhere in the uk, regulated by the consumer credit act 1974. voluntary termination (sections 99 and 100): you can end the agreement in writing at any time before the final payment falls due and hand the car back; you owe the gap between half the total amount payable (deposit, all payments, fees and any final balloon payment) and what you've paid, plus arrears, plus damage beyond fair wear and tear (s100(4)); you don't need to have reached half first. before halfway each payment cuts the exit cost pound for pound, so leaving early saves nothing; after halfway each payment buys only another month of the car. pcp final payments push halfway late. protected goods (section 90): once a third is paid the lender can't repossess without a court order or your consent; taken without one, the agreement ends and you can recover everything paid (section 91); time orders (section 129). a default notice gives at least 14 days; once the lender terminates, the section 99 right is gone. voluntary surrender has no cap: the lender auctions the car and bills the shortfall. compares selling (car value against the settlement figure), handing back now, paying to the halfway date then handing back, and keeping it; end of a pcp: value against the final payment. excess mileage charges after voluntary termination are contested at the ombudsman. leases (no statutory right; contract charge) and personal loans (you own the car) explained. commission: agreements 6 april 2007 to 1 november 2024; supreme court johnson v firstrand 2025; fca scheme ps26/3 march 2026 (average about £830); on 15 december 2026 the fca dropped its defence of the scheme, asked for a stay to 16 february 2027, said a new scheme very unlikely, complaints back to the normal rules (eight weeks, then the financial ombudsman), update promised by end of january 2027. no claims company needed. writes the request for the settlement and section 77 statements, the section 99 notice, the letter if you can't keep up, and the commission complaint; calendar file (.ics) for the halfway date, the default notice, the fca update. worked example: a £23,543 pcp, 30 payments of £289 in, settlement £11,740, value £9,800: handing it back costs £1,102, nothing after four more payments. pairs with the anchoring, sunk cost and defaults models and the essay the halfway line.",
+  },
+  {
+    type: "Tool",
     title: "Fixed rate ending: what does waiting cost, and by when?",
     href: "/remortgage",
     snippet:
@@ -1378,6 +1390,12 @@ export type SearchResult = {
 
 /** Score and rank a fixed set of terms — the strict-AND primary, then the near-miss fallback. */
 function runSearch(terms: string[]): { docs: SearchDoc[]; partial: boolean } {
+  // A multi-word query that appears as a phrase in a page's title fields is a
+  // stronger hit than the same words scattered: "car finance" should find the
+  // car finance tool before an essay that mentions a car and, separately,
+  // finance. Worth one point, so it breaks ties without overriding a better
+  // term match.
+  const phrase = terms.length > 1 ? terms.join(" ") : "";
   const scored = docs.map((doc) => {
     let score = 0;
     let matched = 0;
@@ -1386,6 +1404,7 @@ function runSearch(terms: string[]): { docs: SearchDoc[]; partial: boolean } {
       if (s > 0) matched += 1;
       score += s;
     }
+    if (phrase && doc.titleText.includes(phrase)) score += 1;
     return { doc, score, matched };
   });
 

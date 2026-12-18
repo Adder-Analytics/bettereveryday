@@ -593,6 +593,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the NHS wait you were working through" : null),
   },
   {
+    key: "carfinance:v1",
+    tool: "Car on finance: hand it back, sell it, or keep paying, and are you owed commission?",
+    href: "/carfinance",
+    label: "The agreement's figures, the car's value, the lender's letters and the commission details",
+    describe: (raw) => (parse(raw) ? "the car finance you were working out" : null),
+  },
+  {
     key: "insurance:v1",
     tool: "Insurance claim turned down or cut: was that fair, and what do you write?",
     href: "/insurance",

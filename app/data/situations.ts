@@ -1804,6 +1804,32 @@ export const situations: Situation[] = [
     essays: ["the-box-on-the-back-of-the-form"],
   },
   {
+    id: "car-finance-out",
+    title: "You want out of the car finance, and the settlement figure is more than the car is worth",
+    scene:
+      "Thirty payments into a four-year PCP, your hours are cut and £289 a month is too much. The lender's settlement figure is £11,740; the car would sell for £9,800. The dealer says the way out is to find the £1,940 gap, so you're thinking of a loan to cover it.",
+    question: "Is that really the price of getting out?",
+    models: [
+      {
+        id: "anchoring",
+        move: "The settlement figure arrives first and sets the size of the problem. It's the price of buying the car outright, not of giving it back. Work out the other number, half the total amount payable less what you've paid, before you compare anything.",
+      },
+      {
+        id: "sunk-cost",
+        move: "Before halfway, every payment lowers the cost of handing it back pound for pound, so paying on to halfway isn't throwing good money after bad: it's the same money, and you keep the car meanwhile. After halfway, each payment buys only another month of driving, so the money already in doesn't argue for staying.",
+      },
+      {
+        id: "defaults",
+        move: "Ring a lender and the default offered is a settlement figure or a voluntary surrender, which has no cap. The section 99 notice isn't offered; it's asked for, in writing.",
+      },
+    ],
+    tool: {
+      id: "carfinance",
+      move: "Half of £23,543 is £11,772; with £10,670 paid, handing it back costs £1,102, not £1,940, and four more payments get to halfway, after which it costs nothing. It draws both lines, sets the routes side by side, writes the section 99 notice and the commission complaint.",
+    },
+    essays: ["the-halfway-line"],
+  },
+  {
     id: "fixed-rate-ending",
     title: "The fixed rate on the mortgage ends in a few months",
     scene:
@@ -2617,6 +2643,7 @@ export const situationGroups: SituationGroup[] = [
       "nhs-waiting-referral",
       "nhs-penalty-letter",
       "fixed-rate-ending",
+      "car-finance-out",
       "student-loan-overpay",
       "state-pension-gaps",
       "pension-withdrawal",

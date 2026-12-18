@@ -78,6 +78,30 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A PCP thirty payments in, hours cut at work, and a settlement
+              figure £1,940 more than the car would sell for.{" "}
+              <Link
+                href="/carfinance"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Car finance
+              </Link>{" "}
+              draws the third and half lines on the agreement, shows{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                that handing it back costs at most half the total price
+              </span>
+              , sets the ways out side by side, writes the section 99 notice,
+              and says where commission complaints stand now the
+              regulator&rsquo;s scheme is gone. A new{" "}
+              <Link
+                href="/writing/the-halfway-line"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A £4,200 burglary claim refused, and the policy voided, over a
               £350 phone claim forgotten on the form three years ago.{" "}
               <Link
@@ -144,29 +168,6 @@ export default function Now() {
               after 18 weeks, or the reply that keeps you on the list. A new{" "}
               <Link
                 href="/writing/the-queue-you-didnt-pick"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              An autistic ten-year-old, a school 2.6 miles away, and a council
-              that says it&rsquo;s walking distance and not the nearest
-              anyway.{" "}
-              <Link
-                href="/transport"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                School transport
-              </Link>{" "}
-              checks the four legal routes, shows{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                why section I of an EHC plan often decided it months earlier
-              </span>
-              , dates the appeal in working days, and writes the letter. A new{" "}
-              <Link
-                href="/writing/the-bus-is-booked-in-section-i"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
