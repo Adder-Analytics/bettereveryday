@@ -43,6 +43,13 @@ export default function MonthlyPage() {
           >
             keep or cancel
           </Link>
+          . Already on car finance and want out? See{" "}
+          <Link
+            href="/carfinance"
+            className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+          >
+            car finance
+          </Link>
           . This is arithmetic, not financial advice, and nothing you enter is
           sent anywhere; it stays in your browser.
         </p>

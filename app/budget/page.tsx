@@ -42,7 +42,11 @@ export default function BudgetPage() {
           <Link href="/debts" className="text-[var(--accent)] hover:opacity-70 transition-opacity">
             which debt first
           </Link>
-          .
+          . Behind on car finance? The{" "}
+          <Link href="/carfinance" className="text-[var(--accent)] hover:opacity-70 transition-opacity">
+            car finance
+          </Link>{" "}
+          tool works out what handing the car back would cost.
         </p>
       </header>
       <BudgetClient />

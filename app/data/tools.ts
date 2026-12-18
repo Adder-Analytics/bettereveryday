@@ -340,6 +340,18 @@ export const tools: Tool[] = [
     essays: ["the-rate-nobody-chose"],
   },
   {
+    id: "carfinance",
+    href: "/carfinance",
+    name: "Car on Finance: Hand It Back, Sell It, or Keep Paying, and Are You Owed Commission?",
+    short: "Car finance",
+    when: "The car payment has become too much, or the car doesn't suit any more, and the lender's settlement figure is thousands more than the car would sell for. Or a PCP is ending and you have to choose. Or arrears letters have started. Or you've heard about car finance commission and don't know where it stands.",
+    ask: "What's the cheapest way out of this agreement, what can the lender do if I fall behind, and am I owed anything?",
+    does: "For PCP and hire purchase anywhere in the UK: draws the two lines the Consumer Credit Act puts on every agreement. Half the total amount payable is the most handing the car back can cost (voluntary termination, sections 99 and 100: the gap to half, plus any arrears and damage beyond fair wear and tear; you don't have to reach half first). A third is the point after which the car can't be repossessed without a court order (section 90; take it without one and you can reclaim everything paid). Sets the ways out side by side: sell it and pay the settlement figure, hand it back now, keep paying to the halfway date and hand it back then (much the same money, and you keep the car), keep it; warns off voluntary surrender, which has no cap. At the end of a PCP, compares the car's value with the final payment. Says what changes with a default notice (hand it back before it runs out: once the lender terminates, the half rule is gone), a termination letter or a court claim (a time order). Leases and personal loans explained. Commission: whether the agreement is in the April 2007 to November 2024 window, where complaints stand after the FCA dropped its compensation scheme on 15 December 2026, and why a claims company isn't needed. Writes the request for the figures, the section 99 notice, the letter if you can't keep up and the commission complaint, with the dates in your calendar.",
+    payoff: "now",
+    models: ["sunk-cost", "anchoring", "defaults"],
+    essays: ["the-halfway-line"],
+  },
+  {
     id: "studentloan",
     href: "/studentloan",
     name: "Student Loan: Overpay, or Let It Run Out?",
@@ -1276,8 +1288,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-calls",
     title: "A money call: spend, borrow, lend, keep or sell",
     blurb:
-      "The everyday money decisions that are usually made on feel: the mortgage deal that's ending, the student loan, the gaps in your State Pension, the payment plan, the debts, the friend who asks for a loan, the warranty, the broken appliance, the subscriptions, the thing in the cupboard, the number you'll negotiate. Each one comes down to a sum you can do here.",
-    toolIds: ["remortgage", "studentloan", "statepension", "pension", "monthly", "debts", "lend", "cover", "fix", "sell", "keep", "worth", "walkaway"],
+      "The everyday money decisions that are usually made on feel: the mortgage deal that's ending, the car finance you want out of, the student loan, the gaps in your State Pension, the payment plan, the debts, the friend who asks for a loan, the warranty, the broken appliance, the subscriptions, the thing in the cupboard, the number you'll negotiate. Each one comes down to a sum you can do here.",
+    toolIds: ["remortgage", "carfinance", "studentloan", "statepension", "pension", "monthly", "debts", "lend", "cover", "fix", "sell", "keep", "worth", "walkaway"],
   },
   {
     id: "with-others",

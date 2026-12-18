@@ -134,7 +134,7 @@ const nodes: Record<string, TriageNode> = {
         id: "options",
         label: "It's the options themselves",
         short: "The options",
-        choiceIds: ["whether-or-not", "two-odds", "even", "several", "keep-looking", "time-money", "repair", "sell", "remortgage", "studentloan", "statepension", "pension", "monthly", "debts", "subscriptions", "trial"],
+        choiceIds: ["whether-or-not", "two-odds", "even", "several", "keep-looking", "time-money", "repair", "sell", "remortgage", "carfinance", "studentloan", "statepension", "pension", "monthly", "debts", "subscriptions", "trial"],
       },
       {
         id: "stakes",
@@ -323,6 +323,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "bills",
             note: "If the payment's going up and you share it, rework who pays what before the first new bill.",
+          },
+        },
+      },
+      {
+        id: "carfinance",
+        label: "I want out of my car finance, or I'm falling behind on it.",
+        detail: "A PCP or hire purchase, a settlement figure far above what the car is worth, a PCP ending, arrears letters, or the commission news.",
+        rec: {
+          toolId: "carfinance",
+          because:
+            "On a PCP or hire purchase, half the total amount payable is the most handing the car back can cost, by law, and once a third is paid the lender needs a court order to take it. The settlement figure is the price of keeping the car, not of leaving. It draws both lines on your agreement, sets the ways out side by side, writes the notice and says where the commission complaints stand.",
+          then: {
+            toolId: "budget",
+            note: "If other bills are behind too, put the priority debts first before choosing.",
           },
         },
       },

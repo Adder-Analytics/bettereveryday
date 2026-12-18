@@ -4855,6 +4855,66 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/insurance">tool for this</a> on the site. It names the test for your insurer's reason, works out the proportionate payment, dates the eight weeks and the six months, and writes the complaint and the ombudsman summary. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-halfway-line",
+    title: "The Halfway Line",
+    date: "2026-12-18",
+    excerpt:
+      "The lender's settlement figure says getting out of the car finance costs £1,940 more than the car is worth. The law has said otherwise since 1938: half the total price is the most leaving can cost, and before halfway, leaving early saves nothing. On the number that arrives first, the number that doesn't arrive at all, and the route with no cap.",
+    readTime: 6,
+    tags: ["decisions", "finance"],
+    content: `<p>Alex took a four-year PCP on a small hatchback: £2,000 down, £289 a month, and a final payment of £7,960 at the end if Alex wanted to keep it. The agreement said the total amount payable was £23,543. Thirty payments in, Alex's hours were cut, and £289 a month stopped fitting.</p>
+
+<p>Alex rang the lender and asked what it would take to get out. The answer was a settlement figure: £11,740. A car-buying website said the car would fetch about £9,800. The dealer, asked the same question, did the subtraction: sell it, find the £1,940 gap, and you're free. Alex started looking at personal loans to cover it.</p>
+
+<p>That subtraction is right about one thing. If you want to <em>own</em> the car outright today, the settlement figure is the price, and selling it means making up the difference. But Alex didn't want to own the car. Alex wanted to stop paying for it. Those are different questions, and the law answers the second one with a different number.</p>
+
+<h2>Two lines on every agreement</h2>
+
+<p>In the 1930s, hire purchase was how ordinary households bought furniture, sewing machines and pianos, and it had a well-known abuse. Miss one payment near the end, and the firm could take the goods back and keep every payment already made. It was called snatch-back, and some firms were said to prefer customers who would fall behind late.</p>
+
+<p>The Hire-Purchase Act 1938 drew a line through it: once a third of the price had been paid, the goods couldn't be taken back without a court order. A second line, nearly as old, capped what a hirer owed for ending the agreement early: no more than half the total price. Both lines were carried into the Consumer Credit Act 1974, where they still sit, as sections 90 and 99 to 100. And because a PCP is, in law, a hire-purchase or conditional-sale agreement with a large final payment, both apply to the way most cars in Britain are now bought.</p>
+
+<p>The half line works like this. You can end the agreement at any time before the last payment falls due, by telling the lender in writing, and hand the car back. You then owe the difference between half the total amount payable and what you've paid, plus anything already overdue, plus the cost of any damage beyond fair wear and tear. You don't have to have reached half first. Consumer guides often say you do; the Financial Ombudsman's decisions say plainly that you don't.</p>
+
+<p>For Alex: half of £23,543 is £11,772. Alex had paid £2,000 plus thirty payments of £289, £10,670. The gap was £1,102. Not £1,940, and no loan needed for the difference.</p>
+
+<h2>Before halfway, leaving early saves nothing</h2>
+
+<p>Here is the part that surprised me when I worked it through. Below the halfway line, every monthly payment reduces the cost of handing the car back by exactly the amount of the payment. Pay £289 this month, and next month the exit costs £289 less. So the total you'll have paid by the time you're out is the same, half the total price, whether you leave today or in four months.</p>
+
+<p>Which means that, if the payments can be found, handing the car back early doesn't save a penny. It just stops you driving it sooner. Alex's four more payments of £289 came to £1,156, much the same as the £1,102 lump sum, and paid that way Alex kept the car for four more months of getting to work. After the fourth payment, the exit cost nothing at all.</p>
+
+<p>Past the halfway line, the arithmetic flips. Each further payment no longer buys a cheaper exit; it buys one more month of the car, and if you've decided you don't want the car, that month is all it buys. "I've paid so much already" feels like a reason to keep going, and the law has made sure it isn't one: the money already in only matters up to half.</p>
+
+<p>There's one twist with a PCP. The final payment is part of the total amount payable, so it's part of what gets halved. With a big final payment, halfway arrives late, sometimes in the last few months, and on some agreements the monthly payments never reach it at all. That isn't a reason to despair; it's a reason to work out the number. The gap still shrinks by a full payment every month.</p>
+
+<h2>The number that doesn't arrive</h2>
+
+<p>Why did Alex start with £1,940? Because it was the first number on the table, and it came with a frame: this is what you owe. Nobody rang Alex to say there was a second number, half the total less what had been paid, because nobody's job is to say so. The lender's job is to quote the settlement figure. The dealer's is to sell the next car.</p>
+
+<p>Worse, the route people most often end up on isn't either. Ring a lender in difficulty and you may be offered a "voluntary surrender": the lender collects the car, sells it at auction, and sends you a bill for the shortfall. It sounds like the same thing. It isn't. A surrender has no cap. Auction prices are low, fees are added, and the bill can be far more than half. The right to hand it back for half is only yours if you ask for it, in writing, by name: notice under section 99.</p>
+
+<p>And it can be lost. If you fall behind, the lender sends a default notice giving at least fourteen days to pay. If that runs out and the lender ends the agreement itself, the section 99 right goes with it. So the most important date for anyone struggling with car finance is the one on the default notice, and the notice to hand the car back should go before it.</p>
+
+<p>The third line matters there too. Once a third is paid, the lender can't take the car without a court order or your agreement, and if it does, the agreement ends and you can reclaim everything you paid. In court, you can ask for a time order to pay the arrears over time and keep the car. That's not a reason to stop paying; it's a reason not to panic when someone at the door says they've come for the keys.</p>
+
+<h2>When the half line is the wrong answer</h2>
+
+<p>None of this means handing the car back is always right. If the car is worth more than the settlement figure, handing it back gives that difference to the lender; selling it and paying off the finance keeps it for you. At the end of a PCP, the same comparison decides it: if the car is worth more than the final payment, part-exchange or sell it rather than giving it back for nothing. The half line is a ceiling on the loss, not a reason to take it.</p>
+
+<p>And none of it applies to a lease (personal contract hire is hiring, not buying, and its early termination charge is set by the contract) or to a personal loan, where the car is yours from the start and you can simply sell it.</p>
+
+<h2>And the commission</h2>
+
+<p>Alex's agreement was signed in 2024, inside the window, April 2007 to November 2024, when most dealers were paid commission by the lender, often more for a higher interest rate, and few customers were told how much. After the Supreme Court ruled in 2025 that a large, hidden commission could make a credit relationship unfair, the Financial Conduct Authority built a compensation scheme. This week, on 15 December 2026, it said it would no longer defend that scheme against lenders' legal challenges, and that complaints would go back to the ordinary route: the lender has eight weeks, then the Financial Ombudsman, free. It says it wants people to receive at least what the scheme would have paid, and has promised an update by the end of January.</p>
+
+<p>The practical advice survives the turmoil. A complaint is one letter, sent to the lender, not the dealer. No claims company is needed, and any you sign with will take a share of whatever comes back. Alex sent one the same week as the notice.</p>
+
+<p>The line to keep: <em>the settlement figure is the price of keeping the car, not of giving it back. On a PCP or hire purchase, half the total price is the most leaving can cost, and before halfway, leaving early saves nothing. Ask for it by name, in writing, before any default notice runs out.</em></p>
+
+<p>There's a <a href="/carfinance">tool for this</a> on the site. You give the total amount payable, the deposit, the monthly payment and how many you've made. It draws the third and half lines on your agreement, sets the ways out side by side with the car's value, gives the halfway date, writes the section 99 notice, and says where the commission complaints stand. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
