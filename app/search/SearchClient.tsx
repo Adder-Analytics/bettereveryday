@@ -770,6 +770,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Service charge bill: do you have to pay it, and what do you write?",
+    href: "/servicecharge",
+    snippet:
+      "A leasehold service charge or major works bill: the checks with yes-or-no answers first (name and address, summary of rights, the 18-month rule, the £250 consultation cap), what to pay now and what's in question, and the letters.",
+    meta: "Service charge — leasehold, major works, section 20, section 20B",
+    titleText:
+      "service charge service charges leasehold leaseholder lease flat flats freeholder landlord managing agent block management service charge bill service charge demand service charge too high dispute service charge challenge service charge unreasonable service charge do i have to pay service charge refuse to pay service charge withhold service charge major works section 20 s20 consultation section 20 notice notice of intention £250 cap qualifying works dispensation section 20za daejan section 20b s20b 18 month rule 18-month rule eighteen months old costs balancing charge year end accounts reserve fund sinking fund section 21 summary of costs section 22 invoices section 21b summary of rights and obligations section 47 section 48 landlord name and address section 19 reasonable section 27a first-tier tribunal property chamber leasehold valuation tribunal section 20c paragraph 5a administration charges late fees legal costs forfeiture section 146 section 167 £350 section 81 county court claim service charge building safety act cladding remediation leaseholder protections deed of certificate estate charge estate management charge fleecehold leasehold and freehold reform act 2024 lease advice lease".toLowerCase(),
+    bodyText:
+      "service charge bill: do you have to pay it, and what do you write? (/servicecharge): for leaseholders in england and wales (landlord and tenant act 1985). the checks with yes-or-no answers come first, and each does something different to the money: no landlord's name and an address in england and wales for notices (landlord and tenant act 1987 s47 and s48) means the charge is not yet due; no summary of rights and obligations (s21b) means you can withhold until it's sent: both delay, neither cancels. works where one leaseholder pays more than £250 need two-stage consultation (s20, notice of intention and estimates, 30 days each) or the contribution is capped at £250 unless the tribunal grants dispensation (s20za; daejan v benson 2013, prejudice). costs incurred more than 18 months before they are demanded are not payable at all unless you were told in writing within 18 months (s20b): the tool works out the cut-off date from the demand. reasonableness (s19) and administration charges (schedule 11) are for the tribunal on evidence. paying isn't agreeing (s27a(5)): pay the undisputed part, dispute the rest in writing. first-tier tribunal property chamber about £114 to apply and £227 for a hearing; ask for s20c and paragraph 5a orders. forfeiture: none for £350 or less unless over three years (s167), none for a service charge until agreed, admitted or decided (housing act 1996 s81). county court claim: reply in 14 days, ask for transfer to the tribunal. building safety act 2022 leaseholder protections in england: nothing for cladding, other defects capped. leasehold and freehold reform act 2024 service charge changes from 1 april 2027 and 1 november 2027. pointers for scotland (property factors, housing and property chamber), northern ireland, freehold estate charges and renters. writes the request for the summary, invoices and consultation notices, the letter holding a defective demand, the letter paying the clear part and disputing the rest, the reply to a forfeiture threat. worked example: a £4,960 demand with an unconsulted £3,400 roof share and a £600 lift repair outside 18 months: pay £1,210, dispute £3,750. pairs with the burden of proof and bargaining in the shadow models and the essay delay, cap or delete.",
+  },
+  {
+    type: "Tool",
     title: "Car on finance: hand it back, sell it, or keep paying, and are you owed commission?",
     href: "/carfinance",
     snippet:
@@ -1389,6 +1401,12 @@ export type SearchResult = {
 };
 
 /** Score and rank a fixed set of terms — the strict-AND primary, then the near-miss fallback. */
+/** What a page is called: its shown title and the short name before the dash in its meta line. */
+function named(doc: SearchDoc): string {
+  const short = doc.meta ? doc.meta.split(" — ")[0] : "";
+  return `${doc.title} ${short}`.toLowerCase();
+}
+
 function runSearch(terms: string[]): { docs: SearchDoc[]; partial: boolean } {
   // A multi-word query that appears as a phrase in a page's title fields is a
   // stronger hit than the same words scattered: "car finance" should find the
@@ -1405,6 +1423,13 @@ function runSearch(terms: string[]): { docs: SearchDoc[]; partial: boolean } {
       score += s;
     }
     if (phrase && doc.titleText.includes(phrase)) score += 1;
+    // Many pages list a phrase among their keywords; the page *named* for it is
+    // the better answer. "service charge" had tied the service charge tool with
+    // Pension Credit (which mentions service charges) and fallen to document
+    // order. Half a point more for the phrase in the shown title or short name, and a quarter
+    // more if that page is a tool, so the instrument leads its own playbook
+    // entry. Multi-word queries only; single words are unchanged.
+    if (phrase && named(doc).includes(phrase)) score += doc.type === "Tool" ? 0.75 : 0.5;
     return { doc, score, matched };
   });
 

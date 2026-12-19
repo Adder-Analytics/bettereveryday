@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1204,6 +1204,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "notice",
             note: "If it's a notice from a private landlord, check whether it's valid and when the landlord could really go to court.",
+          },
+        },
+      },
+      {
+        id: "servicecharge",
+        label: "The service charge on my flat is far more than I expected.",
+        detail: "A leasehold flat or house: a share of major works I wasn't told about, a year-end balancing charge, fees added, or a letter threatening the lease.",
+        rec: {
+          toolId: "servicecharge",
+          because:
+            "Some faults delay a service charge (no landlord's name and address, no summary of your rights), one caps it (works over £250 a flat without consultation) and one deletes it (costs spent more than 18 months before they were demanded). It runs those checks first, dates the 18-month cut-off from your demand, splits the bill into what to pay now and what's in question, and writes the letters. Paying the clear part doesn't stop you challenging the rest.",
+          then: {
+            toolId: "budget",
+            note: "If the bill lands on top of other arrears, see which come first.",
           },
         },
       },

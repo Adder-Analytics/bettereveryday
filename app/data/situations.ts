@@ -1940,6 +1940,28 @@ export const situations: Situation[] = [
     essays: ["not-how-much-it-went-up"],
   },
   {
+    id: "service-charge-bill",
+    title: "The service charge bill has a roof in it nobody mentioned",
+    scene:
+      "The half-yearly demand for your flat is usually about £960. This one is £4,960: your £3,400 share of a new roof you first heard of on the bill, and £600 for a lift repair from more than a year and a half ago. It feels like you either pay it all or refuse and wait for the solicitor's letter.",
+    question: "Do I have to pay all of this?",
+    models: [
+      {
+        id: "burden-of-proof",
+        move: "Most of what makes a service charge payable is the landlord's paperwork: the name and address on the demand, the summary of your rights, the consultation notices, a warning about old costs. Ask for it before arguing about price. Where it's missing, the landlord has to put it right, not you.",
+      },
+      {
+        id: "bargaining-in-the-shadow",
+        move: "Every conversation with the managing agent happens in the shadow of what the tribunal would decide. Know that figure: £250 for unconsulted works unless dispensation is granted, nothing for costs outside 18 months. Then negotiate from it.",
+      },
+    ],
+    tool: {
+      id: "servicecharge",
+      move: "It dates the 18-month cut-off from the demand, runs the checks that have yes-or-no answers, and splits the bill: £1,210 to pay now, £3,750 in question. Then it writes the request for the invoices and notices, and the letter paying the clear part and disputing the rest.",
+    },
+    essays: ["delay-cap-or-delete"],
+  },
+  {
     id: "benefit-decision",
     title: "A benefit decision went against you",
     scene:
@@ -2615,6 +2637,7 @@ export const situationGroups: SituationGroup[] = [
       "benefit-decision",
       "repair-not-fixed",
       "rent-going-up",
+      "service-charge-bill",
       "notice-to-leave",
       "council-turned-away",
       "redundancy-offer",

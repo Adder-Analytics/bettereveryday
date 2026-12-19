@@ -593,6 +593,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the NHS wait you were working through" : null),
   },
   {
+    key: "servicecharge:v1",
+    tool: "Service charge bill: do you have to pay it, and what do you write?",
+    href: "/servicecharge",
+    label: "The demand's amount and dates, what came with it, the works, older costs and what you dispute",
+    describe: (raw) => (parse(raw) ? "the service charge bill you were checking" : null),
+  },
+  {
     key: "carfinance:v1",
     tool: "Car on finance: hand it back, sell it, or keep paying, and are you owed commission?",
     href: "/carfinance",
