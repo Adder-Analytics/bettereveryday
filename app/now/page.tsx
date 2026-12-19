@@ -78,6 +78,29 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A £4,960 service charge on a flat: a £3,400 share of a roof
+              nobody consulted on, and £600 for a lift repair from 2025.{" "}
+              <Link
+                href="/servicecharge"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Service charge
+              </Link>{" "}
+              runs the checks with yes-or-no answers first, shows{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                which faults delay a bill, which cap it at £250 and which delete it
+              </span>
+              , works out the 18-month cut-off from the demand, and writes the
+              letter paying the clear part and disputing the rest. A new{" "}
+              <Link
+                href="/writing/delay-cap-or-delete"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A PCP thirty payments in, hours cut at work, and a settlement
               figure £1,940 more than the car would sell for.{" "}
               <Link
@@ -144,30 +167,6 @@ export default function Now() {
               the letter when a penalty comes. A new{" "}
               <Link
                 href="/writing/the-box-on-the-back-of-the-form"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A knee referred to the local hospital 23 weeks ago, still no
-              date, and another hospital 25 miles away seeing people in a few
-              months.{" "}
-              <Link
-                href="/waiting"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                NHS waiting list
-              </Link>{" "}
-              dates your 18 weeks, shows{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the two rights to move that only work if you ask
-              </span>
-              , and writes the letter: to the GP at the referral, to the ICB
-              after 18 weeks, or the reply that keeps you on the list. A new{" "}
-              <Link
-                href="/writing/the-queue-you-didnt-pick"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

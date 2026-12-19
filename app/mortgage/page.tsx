@@ -48,6 +48,14 @@ export default function MortgagePage() {
           >
             a fixed rate ending
           </Link>
+          . A service charge bill for a leasehold flat you don&rsquo;t think is
+          right? See{" "}
+          <Link
+            href="/servicecharge"
+            className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+          >
+            service charge
+          </Link>
           .
         </p>
       </header>

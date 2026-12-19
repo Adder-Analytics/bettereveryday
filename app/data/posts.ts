@@ -4915,6 +4915,65 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/carfinance">tool for this</a> on the site. You give the total amount payable, the deposit, the monthly payment and how many you've made. It draws the third and half lines on your agreement, sets the ways out side by side with the car's value, gives the halfway date, writes the section 99 notice, and says where the commission complaints stand. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "delay-cap-or-delete",
+    title: "Delay, Cap or Delete",
+    date: "2026-12-19",
+    excerpt:
+      "A £4,960 service charge bill, a roof nobody mentioned and a lift repair from last year. It feels like a choice between paying it all and refusing it all. The law offers something better: checks with yes-or-no answers, which either delay a bill, cap it or delete it, and a rule that paying isn't agreeing. On doing the cheap checks before the expensive argument.",
+    readTime: 6,
+    tags: ["decisions", "finance"],
+    content: `<p>Sam owns a flat in a block of twelve. Twice a year a demand arrives from the managing agent, usually for about £960: cleaning, the communal electricity, the buildings insurance, the agent's fee. This one was for £4,960. It added Sam's £3,400 share of a new roof, which was the first Sam had heard of it, and £600 for a lift repair from more than a year and a half before.</p>
+
+<p>Sam saw two options. Pay it, and accept that leasehold is like that. Or refuse, and wait for the letters. Neither felt right. Paying meant giving up on a bill that looked wrong; refusing meant late fees, a solicitor's letter, maybe a county court claim, and the vague threat, which every leaseholder has heard, that the landlord could take the flat.</p>
+
+<p>Both options treat the bill as one thing, to be accepted or fought as a whole. It isn't one thing. It's a set of separate claims, and the law tests each one differently.</p>
+
+<h2>The argument everyone has, and the checks nobody runs</h2>
+
+<p>When people dispute a service charge, they usually argue about price. The roof shouldn't cost that much. The insurance has doubled. The agent does nothing for its fee. These are real arguments, and the law backs them: a service charge is payable only so far as the costs were reasonably incurred and the work is of a reasonable standard. But "reasonable" has no yes-or-no answer. It's decided by a tribunal, on evidence, against what the market would charge, and the landlord doesn't have to have picked the cheapest option, only a reasonable one. It's slow, uncertain, and the place most disputes run aground.</p>
+
+<p>Underneath it sits a different kind of rule, which turns on dates and paperwork rather than anyone's opinion of a roof. There are four that matter most for a bill like Sam's, in England and Wales:</p>
+
+<ul>
+<li>Does the demand give the landlord's own name, and an address in England or Wales for notices?</li>
+<li>Did it come with the prescribed summary of leaseholders' rights and obligations?</li>
+<li>Was any of it spent more than 18 months before it was demanded?</li>
+<li>For works where one flat's share is over £250, were the leaseholders consulted first?</li>
+</ul>
+
+<p>Each of these can be answered by looking at a piece of paper: the demand, its enclosures, the invoices, the letters that did or didn't arrive. That makes them cheap to run. And they matter more than people expect, because what each one does to the bill is different.</p>
+
+<h2>Three kinds of fault</h2>
+
+<p>The first two checks <strong>delay</strong>. A demand without the landlord's name and address is treated as not yet due; one without the summary of rights can be withheld until the summary is sent. Neither cancels anything. Once the demand is put right, the money is owed. So these are reasons to hold the money (in a separate account, not spent) and to say why in writing. They're not a reason to celebrate.</p>
+
+<p>The consultation rule <strong>caps</strong>. Major works where any one leaseholder pays more than £250 need consultation in two stages: a notice describing the work, with thirty days to comment and suggest a contractor, and then the estimates, with another thirty days. If that didn't happen, each leaseholder's share is limited to £250, unless the landlord asks the tribunal for "dispensation". Since a Supreme Court case in 2013, the tribunal's main question is whether the missing steps actually cost the leaseholders anything, and it often grants dispensation on conditions. So for Sam's roof, the cap turns a £3,400 bill into a £250 one plus a strong card to play, not a guaranteed saving.</p>
+
+<p>The 18-month rule <strong>deletes</strong>. Costs incurred more than 18 months before they're demanded can't be charged at all, unless within those 18 months the leaseholder was told in writing that they'd been incurred and would be charged later. It doesn't matter whether the cost was reasonable, or whether the lift really needed fixing. The question is only when the money was spent and when Sam was told. Sam's £600 was spent before the cut-off, and no letter had come. It wasn't owed.</p>
+
+<p>Before choosing between paying and refusing, then, it's worth knowing which kind of fault you have. A delay is worth a letter and patience. A cap is worth a negotiation. A deletion is worth a firm no.</p>
+
+<h2>Paying isn't agreeing</h2>
+
+<p>The second thing the either-or misses is that you don't have to choose. The Landlord and Tenant Act says in terms that paying a service charge doesn't, by itself, count as agreeing that it was payable. You can pay and still apply to the tribunal afterwards. That changes the whole shape of the decision.</p>
+
+<p>Withholding everything feels like leverage, but it mostly isn't. The real leverage is in the rules, and the rules work just as well after you've paid. What withholding does buy is late fees, debt-recovery charges and a court claim, each of which is a fresh argument. Paying everything without a word gives up the challenge in practice, if not in law. The move that dominates both is the boring one: pay the part nobody disputes, by the due date, with a letter that disputes the rest and says why.</p>
+
+<p>For Sam that meant £1,210 paid on time (the usual £960 and £250 for the roof) and £3,750 disputed in writing: £600 under the 18-month rule and £3,150 above the consultation cap. The letter also asked for the invoices and the consultation notices, asked that no fees be added while the dispute was open, and said that if it went to the tribunal Sam would ask for an order stopping the landlord's legal costs going on the service charge, which many leases would otherwise allow.</p>
+
+<h2>The fence around the flat</h2>
+
+<p>And the threat that hangs over all of this, losing the flat, is mostly a threat. A landlord can't forfeit a long lease of a home for unpaid service charges unless the amount has been agreed or admitted, or a tribunal or court has decided it's payable. It can't forfeit at all for £350 or less unless it's been owed for more than three years. Even then there's a formal notice, and a court can grant relief. A letter mentioning forfeiture over a bill you're disputing in writing is pressure, not the next step. (A county court claim is different: that needs a reply within fourteen days, and you can ask for the service charge question to go to the tribunal.)</p>
+
+<h2>The general move</h2>
+
+<p>Sam's problem has a shape that turns up well beyond leasehold. A big, disputed demand arrives, and the mind frames it as one decision: accept or fight. The better first step is to break it into its separate claims, then run the checks that have yes-or-no answers before the argument that doesn't. The cheap checks are quick, they don't depend on persuading anyone, and they often settle more than the expensive argument ever would. And look for the rule that lets you keep your options open while you do it. Here, it's that paying isn't agreeing.</p>
+
+<p>The line to keep: <em>a service charge bill isn't one thing to accept or refuse. Check the yes-or-no rules first: the name and address and the summary delay it, missing consultation caps it, 18 months deletes it. Then pay what's clearly owed, on time, and dispute the rest in writing. Paying isn't agreeing.</em></p>
+
+<p>There's a <a href="/servicecharge">tool for this</a> on the site. You give the amount, the date on the demand and what came with it. It works out the 18-month cut-off date, runs the checks, splits the bill into what to pay now and what's in question, and writes the letters: asking for the invoices, holding a defective demand, paying the clear part and disputing the rest. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

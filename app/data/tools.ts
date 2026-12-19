@@ -892,6 +892,18 @@ export const tools: Tool[] = [
     essays: ["they-dont-know-until-its-written"],
   },
   {
+    id: "servicecharge",
+    href: "/servicecharge",
+    name: "Service Charge Bill: Do You Have to Pay It, and What Do You Write?",
+    short: "Service charge",
+    when: "You own a flat (or a house) on a lease, and the service charge demand is bigger than you expected: a share of a roof or windows you weren't told about, a year-end balancing charge, a line of fees. It feels like a choice between paying it all and refusing it all, and someone has mentioned that landlords can take the flat.",
+    ask: "Do I have to pay all of this, what can I hold back, and what do I write?",
+    does: "For leaseholders in England and Wales. Runs the checks with yes-or-no answers first, and says what each does to the money: no landlord's name and address, or no summary of your rights, delays the bill until it's fixed; works over £250 a flat without consultation are capped at £250 unless a tribunal grants dispensation (section 20); costs spent more than 18 months before they were demanded, without a written warning, aren't payable at all (section 20B), with the cut-off date worked out from your demand. Then reasonableness and fees, which the tribunal decides on evidence. Splits the bill into what to pay now and what's in question, because paying isn't agreeing (section 27A(5)). Explains the limits on forfeiture (nothing for £350 or less; nothing for a disputed service charge until it's decided), what to do with a county court claim, the building safety protections in England, and the 2024 Act's changes from April and November 2027. Writes the request for the summary, invoices and consultation notices, the letter holding a defective demand, the letter paying the clear part and disputing the rest, and the reply to a forfeiture threat. Pointers for Scotland, Northern Ireland, freehold estate charges and renters.",
+    payoff: "now",
+    models: ["burden-of-proof", "bargaining-in-the-shadow"],
+    essays: ["delay-cap-or-delete"],
+  },
+  {
     id: "dismissed",
     href: "/dismissed",
     name: "Dismissed: Do You Have a Claim, and By When?",
@@ -1251,10 +1263,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "renting",
-    title: "Renting and your home: repairs, the rent, a notice to leave, the deposit, the council",
+    title: "Renting and your home: repairs, the rent, a notice to leave, the deposit, the council, the service charge",
     blurb:
-      "The landlord won't fix the damp, is putting the rent up, wants the home back, or is keeping the deposit, or you're about to lose your home and need the council. The rules for renters in England changed on 1 May 2026, and social tenants now have Awaab's Law. These check where you stand, date what matters, and write the letter.",
-    toolIds: ["repairs", "rent", "notice", "homeless", "deposit"],
+      "The landlord won't fix the damp, is putting the rent up, wants the home back, or is keeping the deposit, or you're about to lose your home and need the council. Or you own a flat on a lease and the service charge bill has a roof in it nobody mentioned. The rules for renters in England changed on 1 May 2026, and social tenants now have Awaab's Law. These check where you stand, date what matters, and write the letter.",
+    toolIds: ["repairs", "rent", "notice", "homeless", "deposit", "servicecharge"],
   },
   {
     id: "work",
