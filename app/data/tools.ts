@@ -904,6 +904,18 @@ export const tools: Tool[] = [
     essays: ["delay-cap-or-delete"],
   },
   {
+    id: "records",
+    href: "/records",
+    name: "Your Records: Get What They Hold on You, and What If They Don't Reply?",
+    short: "Your records",
+    when: "You're in a dispute with an organisation (an insurer, an employer, the DWP, a lender, the council, a school) and it keeps quoting a file you've never seen: a call you don't remember, an assessor's report, witness statements, notes. It feels like you have to argue blind, or that asking would make things worse.",
+    ask: "How do I get what they hold on me, by when do they have to send it, and what if they don't?",
+    does: "A subject access request, anywhere in the UK, from the first letter to the ICO. Free, no reason needed, one calendar month from the day they get it. Says what to ask for from whoever holds it (call recordings and claim notes from an insurer, the investigation report and emails from an employer, the PA4 or WCA report from the DWP, the affordability assessment from a lender), and asks for everything as well so a narrow search can't miss it. Works out the deadline: the corresponding date next month, moved off weekends and bank holidays; started from when they had your ID; paused while they waited for a clarification (the 2025 Act's \"stop the clock\"); extended by two months only if they said so, with reasons, inside the first month. Warns when another deadline (a mandatory reconsideration, Acas, a tribunal) comes first, because the request doesn't stop any other clock, and when CCTV is about to be overwritten. Writes the request, the ID and clarification replies, the challenge to a thin extension, the letter asking for what's missing, the reply to a fee or refusal, the complaint under the new right to complain (from 19 June 2026), and the text for the ICO, with the three-month date.",
+    payoff: "now",
+    models: ["information-asymmetry", "value-of-information", "burden-of-proof"],
+    essays: ["the-file-theyve-already-read"],
+  },
+  {
     id: "dismissed",
     href: "/dismissed",
     name: "Dismissed: Do You Have a Claim, and By When?",
@@ -1257,8 +1269,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, an insurance claim turned down, a message that wants paying now. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "refund", "insurance", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, an insurance claim turned down, a message that wants paying now, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "refund", "insurance", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
     compact: true,
   },
   {

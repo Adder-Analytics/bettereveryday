@@ -4974,6 +4974,56 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/servicecharge">tool for this</a> on the site. You give the amount, the date on the demand and what came with it. It works out the 18-month cut-off date, runs the checks, splits the bill into what to pay now and what's in question, and writes the letters: asking for the invoices, holding a defective demand, paying the clear part and disputing the rest. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-file-theyve-already-read",
+    title: "The File They've Already Read",
+    date: "2026-12-20",
+    excerpt:
+      "An insurer quotes a call you don't remember. A dismissal letter rests on statements you've never seen. In most disputes with an organisation, the other side is arguing from a file it has read and you haven't. You can ask for it, free, in a month. But don't wait for it. On closing the information gap without missing the deadline that matters.",
+    readTime: 6,
+    tags: ["decisions", "finance"],
+    content: `<p>Jordan was dismissed after a disciplinary hearing. The letter said the decision had been reached "having considered the investigation report and the witness statements". Jordan had never seen either. At the hearing the manager had read out a few sentences from something, and that was all.</p>
+
+<p>Jordan's instinct was a sensible one: find out what the statements said before deciding whether to fight. A friend said there was a way to get them, a "subject access request", and that the company would have a month to reply. So Jordan planned to send it and wait.</p>
+
+<p>That plan had one good idea in it and one mistake. Both are worth looking at, because the same shape turns up in almost every dispute an ordinary person has with an organisation.</p>
+
+<h2>Arguing against the version you fear</h2>
+
+<p>Think about who knows what. The insurer that turned down your claim has the recording of the call where you took out the policy, the claim handler's notes, and the loss adjuster's report. The DWP has the assessor's report that scored your PIP. The employer has the investigation notes and every email about you. The lender has the affordability check it ran, or didn't. Each of them writes to you in conclusions: <em>you told us</em>, <em>the evidence shows</em>, <em>having considered</em>. The file behind the conclusion stays on their side of the desk.</p>
+
+<p>Economists call this information asymmetry. George Akerlof's 1970 paper on used cars showed what it does to a market: when sellers know which cars are bad and buyers don't, buyers treat every car as a possible lemon. In a dispute it does something similar to your judgement. Not knowing what's in the file, you argue against the version you imagine, which is usually worse than the real one. Or you give up, because it feels like they must have something. Sometimes they do. Often the call recording shows you answered the question you were actually asked, or the assessor's report quotes things you never said, or the statements are thinner than the letter made them sound. You can't know until you see it.</p>
+
+<p>The fix is already in the law. In the UK, anyone can ask an organisation for a copy of the personal data it holds about them. It's free. You don't have to give a reason, and wanting it for a dispute is fine: the courts have said motive doesn't matter. It doesn't need a special form; an email to the data protection officer will do. And the organisation has one calendar month from the day it gets the request to reply. Hardly anyone uses it, for the same reason people don't use most rights: it sounds technical and it isn't anyone's job to tell you.</p>
+
+<h2>Ask for everything, and name what matters</h2>
+
+<p>The right covers your personal data, not every document: an email that mentions you counts; the company handbook doesn't. Organisations only have to search reasonably and proportionately, which leaves room for a narrow search to miss the thing you need. So the best request does two things at once. It asks for all the personal data they hold about you, and it names the items that matter most: the call recordings, the claim notes, the investigation report and the statements it relied on, the emails between named managers over a given period. Asking for everything keeps the request whole; naming the items makes them hard to overlook.</p>
+
+<p>The month has rules too, and they're worth knowing because they decide whether the organisation is late. It runs to the same date the following month, moved to the next working day if that falls on a weekend or a bank holiday. If they reasonably need proof of who you are, the month starts when they have it. If they hold a lot about you and ask what you're after, the clock pauses until you reply. They can take two extra months only if the request is complex, and only if they tell you so, with reasons, within the first month. An extension announced after the deadline isn't an extension; it's a late reply.</p>
+
+<h2>The mistake: waiting</h2>
+
+<p>Here's where Jordan's plan went wrong. A claim for unfair dismissal has to start with contacting Acas for early conciliation within three months less a day of the dismissal. Jordan was dismissed ten weeks earlier. A request sent that day would be due back in a month; the Acas deadline was in three weeks. Waiting for the file would have meant losing the right to use it.</p>
+
+<p>This is the general trap. <strong>A subject access request doesn't stop any other clock.</strong> Not the one month for a mandatory reconsideration of a benefit decision, not the six months for the Financial Ombudsman, not a tribunal deadline, not the fourteen days to reply to a court claim. The file is something you add when it arrives, not something you wait for. Jordan's right move was to do both at once: send the request that day, and contact Acas that week with what Jordan already knew, saying the records had been asked for.</p>
+
+<p>Decision theorists have a test for this. The value of information is how much it could change what you do. The file is worth a lot if it could change whether you bring a claim, and nothing at all if the deadline passes before it arrives. Most of the time the answer is the same: make the move the deadline requires, and use the information to improve it rather than to decide whether to start.</p>
+
+<h2>When they don't answer</h2>
+
+<p>Organisations miss the month all the time. Since June 2026 every organisation has had to have a process for data protection complaints and acknowledge one within thirty days, and the regulator, the Information Commissioner's Office, expects you to complain to them first. If that goes nowhere, you can complain to the ICO, ideally within three months of your last real contact. A court can order them to comply and award compensation, though that's a step for advice. Most of the time a short, dated letter saying the deadline has passed is enough to shake the file loose.</p>
+
+<p>And when it arrives with pages blacked out, the same principle applies: exemptions cover particular things (other people's details, legal advice, their plans for negotiating with you) and only the parts they cover. Ask which exemption applies to which part, and for the rest.</p>
+
+<h2>The general move</h2>
+
+<p>Whenever an organisation's letter states a conclusion about you, there's a file behind it. Before you argue with the conclusion, ask for the file. It's cheap, it's quick, and it turns a guessing game into an argument about what's actually there. But never let the asking replace the deadline that matters: send the request and meet the other deadline in the same week.</p>
+
+<p>The line to keep: <em>before arguing with what they say about me, ask for the file they've already read. It's free, needs no reason, and the month starts the day they get it. But it doesn't stop any other clock, so I meet my own deadline with what I have and add the rest when it comes.</em></p>
+
+<p>There's a <a href="/records">tool for this</a> on the site. You say who holds your records and where you are with it. It suggests what to ask for, works out the deadline (including ID checks, pauses and extensions), warns you if another deadline comes first, and writes the request, the chaser, the reply to a refusal and the complaint. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

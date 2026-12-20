@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1204,6 +1204,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "notice",
             note: "If it's a notice from a private landlord, check whether it's valid and when the landlord could really go to court.",
+          },
+        },
+      },
+      {
+        id: "records",
+        label: "They keep quoting a file about me I've never seen.",
+        detail: "An insurer, employer, the DWP, a lender, the council or a school: a call recording, an assessor's report, notes, emails or witness statements.",
+        rec: {
+          toolId: "records",
+          because:
+            "A subject access request gets you a copy of what they hold about you: free, no reason needed, within one calendar month of the day they get it. It says what to ask for from whoever holds it, works out the deadline (including ID checks, pauses and extensions), warns you if another deadline comes first, and writes the request, the chaser and the complaint.",
+          then: {
+            toolId: "challenge",
+            note: "If it's a benefit decision, the one-month reconsideration deadline doesn't wait for the file.",
           },
         },
       },
