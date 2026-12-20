@@ -1962,6 +1962,28 @@ export const situations: Situation[] = [
     essays: ["delay-cap-or-delete"],
   },
   {
+    id: "file-you-havent-seen",
+    title: "They keep quoting a file you've never seen",
+    scene:
+      "The insurer turned down your claim because of something you \"said on a call\" when you took out the policy. You don't remember saying it, and when you ask, they read you one line from their notes. It feels like arguing with someone who has the script while you're guessing.",
+    question: "How do I find out what they actually have on me?",
+    models: [
+      {
+        id: "information-asymmetry",
+        move: "They've read the file; you haven't. Every letter from them is a conclusion drawn from it, and you're arguing against the version you fear. Close the gap first: ask for the recording, the notes and the underwriting record.",
+      },
+      {
+        id: "burden-of-proof",
+        move: "Once you have the file, ask what it shows, not what they say it shows. If they rely on a call, the recording is the evidence, and a careless answer isn't a lie.",
+      },
+    ],
+    tool: {
+      id: "records",
+      move: "It writes a subject access request naming the call recordings, the claim notes and what they recorded when you applied, dates the month from the day they get it, and warns if your complaint or ombudsman deadline comes first, because the request doesn't stop that clock.",
+    },
+    essays: ["the-file-theyve-already-read"],
+  },
+  {
     id: "benefit-decision",
     title: "A benefit decision went against you",
     scene:
@@ -2634,6 +2656,7 @@ export const situationGroups: SituationGroup[] = [
       "mortgage-behind",
       "tax-return-due",
       "bailiff-letter",
+      "file-you-havent-seen",
       "benefit-decision",
       "repair-not-fixed",
       "rent-going-up",

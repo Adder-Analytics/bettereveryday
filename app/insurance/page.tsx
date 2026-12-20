@@ -39,6 +39,10 @@ export default function InsurancePage() {
           <Link href="/cover" className="text-[var(--accent)] hover:opacity-70 transition-opacity">
             insure it or carry it
           </Link>
+          . Want the call recordings and the claim notes they&rsquo;re relying on? See{" "}
+          <Link href="/records" className="text-[var(--accent)] hover:opacity-70 transition-opacity">
+            your records
+          </Link>
           .
         </p>
       </header>

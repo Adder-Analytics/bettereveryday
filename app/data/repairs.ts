@@ -205,7 +205,7 @@ const BANK_HOLIDAYS = new Set([
   "2028-01-03", "2028-04-14", "2028-04-17", "2028-05-01", "2028-05-29", "2028-08-28", "2028-12-25", "2028-12-26",
 ]);
 
-function isWorkingDay(iso: string): boolean {
+export function isWorkingDay(iso: string): boolean {
   const day = new Date(`${iso}T00:00:00`).getDay();
   return day !== 0 && day !== 6 && !BANK_HOLIDAYS.has(iso);
 }

@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              An insurer quoting a call you don&rsquo;t remember, a disciplinary
+              resting on statements nobody showed you, a PIP report with words
+              you never said.{" "}
+              <Link
+                href="/records"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Your records
+              </Link>{" "}
+              writes the subject access request for whoever holds the file,
+              dates the month (with ID checks, pauses and extensions), and{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                warns you when another deadline comes first
+              </span>
+              , because asking for the file doesn&rsquo;t stop any other clock. A
+              new{" "}
+              <Link
+                href="/writing/the-file-theyve-already-read"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A £4,960 service charge on a flat: a £3,400 share of a roof
               nobody consulted on, and £600 for a lift repair from 2025.{" "}
               <Link
@@ -142,31 +167,6 @@ export default function Now() {
               complaint. A new{" "}
               <Link
                 href="/writing/careless-is-not-lying"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Two inhalers a month, the Universal Credit box ticked every
-              time, and a penalty letter for December that says it
-              wasn&rsquo;t true.{" "}
-              <Link
-                href="/healthcosts"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                NHS charges
-              </Link>{" "}
-              reads what you pay for prescriptions, the dentist and eye
-              tests, checks{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the earnings line that changes every month
-              </span>
-              , works out whether a prepayment certificate pays, and writes
-              the letter when a penalty comes. A new{" "}
-              <Link
-                href="/writing/the-box-on-the-back-of-the-form"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

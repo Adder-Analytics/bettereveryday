@@ -44,7 +44,12 @@ export default function DismissedPage() {
           <Link href="/leaving" className="text-[var(--accent)] hover:opacity-70 transition-opacity">
             the final payslip tool
           </Link>
-          {" "}too.
+          {" "}too. For the investigation notes, statements and emails about
+          you, see{" "}
+          <Link href="/records" className="text-[var(--accent)] hover:opacity-70 transition-opacity">
+            your records
+          </Link>
+          , but don&rsquo;t wait for them to contact Acas.
         </p>
       </header>
       <DismissedClient />
