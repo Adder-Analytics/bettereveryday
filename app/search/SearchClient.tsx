@@ -770,6 +770,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Scammed or money taken: will your bank pay it back, and what do you write?",
+    href: "/fraud",
+    snippet:
+      "Tricked into a bank transfer, or money taken without you: which rules apply, the date the bank must pay by, and the claim, the reply to \"gross negligence\" or \"civil dispute\", and the ombudsman text.",
+    meta: "Scammed: money back — APP fraud reimbursement, unauthorised payment, bank refund",
+    titleText:
+      "scammed scam refund scam money back bank won't refund bank refused refund lost money to a scam fraud refund fraud claim app fraud app scam authorised push payment authorised push payment scam apps reimbursement mandatory reimbursement psr payment systems regulator £85,000 85000 excess £100 five business days 5 days stop the clock 35 days 13 months consumer standard of caution gross negligence grossly negligent civil dispute private civil dispute purchase scam marketplace facebook marketplace never arrived seller blocked me safe account scam impersonation scam bank impersonation police impersonation hmrc scam hi mum scam new number scam invoice scam changed bank details romance scam investment scam crypto scam job scam unauthorised payment unauthorized payment payment i didn't make card used without permission account hacked one time passcode otp code shared code payment services regulations 2017 regulation 76 regulation 77 £35 contingent reimbursement model crm code chargeback section 75 financial ombudsman fos complaint final response eight weeks report fraud action fraud recovery scam money mule".toLowerCase(),
+    bodyText:
+      "scammed or money taken: will your bank pay it back, and what do you write? (/fraud): picks up where is it a scam ends. who pressed the button decides the rulebook. unauthorised (someone else made the payment, including with a code you were tricked into giving): payment services regulations 2017, refund by the end of the next business day (reg 76), at most £35 (reg 77), refused only for fraud or gross negligence, which the bank must prove with evidence (reg 75), notify within 13 months (reg 74). authorised push payment scam by uk faster payments or chaps on or after 7 october 2024: psr mandatory reimbursement, within five business days of the claim, up to 35 if the bank stops the clock, up to £85,000, optional excess up to £100, none if vulnerable, claim within 13 months of the last payment, refused only for gross negligence against the consumer standard of caution (intervention, prompt reporting, information requests, police reporting) or a private civil dispute (burden on the bank), all or nothing. before october 2024: the voluntary contingent reimbursement model code. card payments: chargeback and section 75. abroad, cash, gift cards, crypto, payment apps and own-account transfers: complaint that the bank should have intervened (consumer duty, philipp v barclays). complaints: eight weeks, 15 business days for payment services complaints, then the financial ombudsman within six months of the final response. writes the claim, chaser, information reply, gross negligence reply, civil dispute reply, partial refund reply, intervention complaint and ombudsman text. worked example: £420 games console on a marketplace, bank says civil dispute. pairs with the burden of proof and sludge models and the essay who pressed the button.",
+  },
+  {
+    type: "Tool",
     title: "Your records: get what they hold on you, and what if they don't reply?",
     href: "/records",
     snippet:

@@ -5024,6 +5024,54 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/records">tool for this</a> on the site. You say who holds your records and where you are with it. It suggests what to ask for, works out the deadline (including ID checks, pauses and extensions), warns you if another deadline comes first, and writes the request, the chaser, the reply to a refusal and the complaint. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "who-pressed-the-button",
+    title: "Who Pressed the Button",
+    date: "2026-12-21",
+    excerpt:
+      "Sam paid £420 for a console that never came, and the bank called it a civil dispute. Someone else read out a code to \"the fraud team\" and was told it was their own fault. In the UK most of this money has to be paid back, and the first question isn't how careless you were. It's who made the payment.",
+    readTime: 6,
+    tags: ["decisions", "finance"],
+    content: `<p>Two weeks before Christmas, Sam found a games console on a marketplace for £420, about what it cost in the shops, which was the point: it was sold out everywhere else. The seller, "Dan", was friendly, sent a photo of the box next to that day's newspaper, and asked for a bank transfer because the platform's checkout "took a big cut". The account name was J Mills. Dan said it was his partner's. Sam paid. Ten minutes later the listing was gone and Sam was blocked.</p>
+
+<p>Sam called the bank the next morning. A week later a letter arrived: "Having reviewed your claim, this appears to be a civil dispute between you and the seller. We recommend you contact the seller directly." Sam felt stupid, read it twice, and nearly left it there.</p>
+
+<p>That letter is wrong, and the way it's wrong is worth understanding, because the same shape turns up in nearly every scam refund refusal.</p>
+
+<h2>The first question</h2>
+
+<p>When money disappears, people ask themselves how careless they were. The law asks something else first: who pressed the button?</p>
+
+<p>If someone else made the payment (they used your card details, got into your banking app, or used a one-time code you were tricked into reading out), the payment is <em>unauthorised</em>. Under the Payment Services Regulations 2017 the bank has to refund it by the end of the next business day after you tell it. You can be asked to bear £35 at most. It can refuse only if it shows you acted fraudulently or with "gross negligence", and the fact that your card or code was used isn't enough to show that on its own. The bank has to give you its evidence. Banks often say that reading out a code is gross negligence. It's not automatically so: the bar is a serious disregard of an obvious risk, and being taken in by a skilled criminal who sounds exactly like your bank often isn't that.</p>
+
+<p>If you made the payment yourself because you were deceived, it's an <em>authorised push payment</em> scam. Until October 2024 that was mostly a matter of goodwill: a voluntary code most big banks had signed, applied unevenly. Since 7 October 2024 it's been a rule. For UK bank transfers sent by Faster Payments or CHAPS, your bank has to reimburse you within five business days of your claim (up to 35 if it pauses to ask you for information), up to £85,000, less an excess of no more than £100, and none at all if you were vulnerable. The sending and receiving banks split the cost, which is the point: both now have a reason to stop the money moving.</p>
+
+<p>Outside those two, there's no automatic right, but there's still an argument. A card payment has its own routes, a chargeback and, for credit cards, section 75. Money sent abroad, crypto, cash, gift cards, a payment app's own balance, or savings moved first into an account in your own name aren't covered by the reimbursement rules. The complaint there is different: the bank should have noticed a payment that was wildly out of character and stopped to ask. The Financial Ombudsman has ordered refunds from the point a bank should have stepped in.</p>
+
+<p>Knowing which box you're in decides which letter you write. It also changes how the conversation feels. You stop defending yourself and start asking the bank to meet a rule.</p>
+
+<h2>Whose job it is to prove</h2>
+
+<p>Back to Sam. Sam was tricked into a UK bank transfer after October 2024, so the reimbursement rules apply. The bank can refuse for only a few reasons. The main two are that Sam was grossly negligent (ignored a specific warning from the bank or the police, didn't report it promptly, wouldn't answer reasonable questions) or that it wasn't a scam at all, but a "private civil dispute".</p>
+
+<p>A civil dispute is a real seller who sent something late, broken or not as described. That's a matter for the seller and the courts. A scam is a "seller" who never meant to send anything. The regulator's guidance says that where a bank thinks a claim is a civil dispute, it's for the bank to show why and to explain it clearly. Look at what Sam has: an account in a different name from the seller, a listing that vanished, a block ten minutes after payment. That's not a disagreement about a console. There was no console.</p>
+
+<p>This is the pattern in most refusals: a conclusion written in the voice of a finding. "This appears to be a civil dispute." "You were grossly negligent." "You authorised this payment." Each reads like the end of the matter. Each is actually a claim the bank has to support. The useful reply doesn't try to prove your innocence. It asks for their evidence: <em>which part of the standard of caution do you say I failed, and what do you rely on? What evidence do you have that this payee was a genuine seller?</em></p>
+
+<h2>All or nothing</h2>
+
+<p>One more thing banks don't always say. Under the old voluntary code, banks often split the loss: "you should have been more careful, so we'll refund half." The mandatory rules don't have a half. A claim is either reimbursed in full, less the excess, or refused for gross negligence, and gross negligence is a high bar. If you've been offered 50% for "shared responsibility" on a transfer since October 2024, ask for the rest.</p>
+
+<p>The rules are working, roughly. The regulator's figures for early 2026 show about four in five claims settled within five days and nearly nine in ten pounds claimed paid back. The refusals are the minority. But they land on people who already feel ashamed, and a first refusal is cheap for a bank to send. Most people stop there.</p>
+
+<h2>What to do</h2>
+
+<p>Call the bank the moment you realise. Minutes matter to whether money can be frozen at the other end. Then put the claim in writing, so there's a dated record. Report it to Report Fraud and keep the reference. If the bank says no, reply in writing, say it's a formal complaint, and ask for their evidence and the recordings of your calls. If the final answer is still no, or eight weeks pass, the Financial Ombudsman is free and you have six months. And expect a call offering to "recover" your money for a fee. That's a second scam.</p>
+
+<p>The line to keep: <em>if I didn't make the payment, it's unauthorised, and the bank refunds it unless it proves gross negligence. If I was tricked into a UK bank transfer, the bank reimburses it in full, less £100 at most, unless it shows I was grossly negligent or it wasn't a scam. Either way, it's theirs to show, not mine to disprove.</em></p>
+
+<p>There's a <a href="/fraud">tool for this</a> on the site. You say who made the payment, how the money went and where you are with the bank. It works out which rules apply, gives you the dates the bank has to meet, and writes the claim, the reply to "grossly negligent" or "civil dispute", the complaint and the ombudsman text. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

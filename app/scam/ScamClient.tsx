@@ -571,6 +571,13 @@ type Handoff = { href: string; label: string; note: string };
 function Handoffs({ inp, read }: { inp: ScamInputs; read: ScamRead }) {
   const s = inp.what;
   const list: Handoff[] = [];
+  if (read.kind === "undo") {
+    list.push({
+      href: "/fraud",
+      label: "Will the bank pay it back?",
+      note: "Which rules cover it, the dates the bank has to meet, and the letter when it says no or \"it's a civil dispute\".",
+    });
+  }
   if (inp.who === "family" && inp.asks.includes("money") && read.kind !== "undo") {
     list.push({
       href: withSubject("/lend", s),

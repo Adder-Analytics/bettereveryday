@@ -600,6 +600,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the service charge bill you were checking" : null),
   },
   {
+    key: "fraud:v1",
+    tool: "Scammed or money taken: will your bank pay it back, and what do you write?",
+    href: "/fraud",
+    label: "How the money went, the amounts and dates, where you are with the bank, and the names for the letters",
+    describe: (raw) => (parse(raw) ? "the scam refund claim you were working on" : null),
+  },
+  {
     key: "records:v1",
     tool: "Your records: get what they hold on you, and what if they don't reply?",
     href: "/records",

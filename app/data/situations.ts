@@ -1038,6 +1038,28 @@ export const situations: Situation[] = [
     essays: ["judge-the-ask-not-the-look"],
   },
   {
+    id: "scammed-bank-says-no",
+    title: "You lost money to a scam and the bank won't pay it back",
+    scene:
+      "You paid £420 by bank transfer for a console on a marketplace. The seller blocked you the moment the money landed. You told the bank the next day, and a week later it wrote that this \"appears to be a civil dispute between you and the seller\". You feel foolish, and you're about to let it go.",
+    question: "Does the bank have to pay this back, and what do I say to \"civil dispute\" or \"grossly negligent\"?",
+    models: [
+      {
+        id: "burden-of-proof",
+        move: "Their letter reads like a finding, but under the rules it's for the bank to show this was a civil dispute, or that you were grossly negligent. Ask for their evidence instead of trying to prove your innocence.",
+      },
+      {
+        id: "sludge",
+        move: "Most people stop at the first no, and the first no is cheap to send. A short written reply that names the rule and asks for a final response costs you ten minutes and turns it into a complaint the ombudsman can see.",
+      },
+    ],
+    tool: {
+      id: "fraud",
+      move: "It works out which rules apply from who pressed the button, gives you the date the bank should have paid by, and writes the reply to \"civil dispute\", listing what shows the seller never meant to send anything, and asking the bank for its evidence.",
+    },
+    essays: ["who-pressed-the-button"],
+  },
+  {
     id: "something-went-wrong",
     title: "Something you paid for went wrong, and they've fobbed you off",
     scene:
@@ -2656,6 +2678,7 @@ export const situationGroups: SituationGroup[] = [
       "mortgage-behind",
       "tax-return-due",
       "bailiff-letter",
+      "scammed-bank-says-no",
       "file-you-havent-seen",
       "benefit-decision",
       "repair-not-fixed",
