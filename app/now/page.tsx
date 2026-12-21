@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              £420 by bank transfer for a Christmas console that never came,
+              and a bank letter calling it &ldquo;a civil dispute&rdquo;.{" "}
+              <Link
+                href="/fraud"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Scammed: money back
+              </Link>{" "}
+              starts from{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                who pressed the button
+              </span>
+              , which decides the rules: unauthorised, the October 2024
+              reimbursement rules, or neither. It dates what the bank owes and
+              writes the reply to &ldquo;grossly negligent&rdquo; or
+              &ldquo;civil dispute&rdquo;. A new{" "}
+              <Link
+                href="/writing/who-pressed-the-button"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               An insurer quoting a call you don&rsquo;t remember, a disciplinary
               resting on statements nobody showed you, a PIP report with words
               you never said.{" "}
@@ -143,30 +168,6 @@ export default function Now() {
               regulator&rsquo;s scheme is gone. A new{" "}
               <Link
                 href="/writing/the-halfway-line"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A £4,200 burglary claim refused, and the policy voided, over a
-              £350 phone claim forgotten on the form three years ago.{" "}
-              <Link
-                href="/insurance"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Insurance claim refused
-              </Link>{" "}
-              names the test each reason has to meet, who has to prove it,
-              works out{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the share the law fixes for an honest mistake
-              </span>
-              , dates the ombudsman&rsquo;s six months, and writes the
-              complaint. A new{" "}
-              <Link
-                href="/writing/careless-is-not-lying"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

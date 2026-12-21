@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "refund", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -686,6 +686,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "rule",
             note: "There'll be another one. Decide your line once, so you never have to judge one on the spot.",
+          },
+        },
+      },
+      {
+        id: "fraud",
+        label: "I've lost money to a scam, or money left my account that I didn't send, and the bank won't pay it back.",
+        detail: "A transfer for something that never came, a \"safe account\", a code I read out, payments I never made. The bank says no, or \"civil dispute\", or hasn't answered.",
+        rec: {
+          toolId: "fraud",
+          because:
+            "Who pressed the button decides the rules. If someone else made the payment, the bank must refund it by the next working day unless it proves gross negligence. If you were tricked into a UK bank transfer after 7 October 2024, it must reimburse you within five working days, up to £85,000, less £100 at most, unless it shows gross negligence or a genuine civil dispute. It gives you the dates and writes the reply.",
+          then: {
+            toolId: "records",
+            note: "Ask for the recordings of your calls with the bank: what its warnings actually said decides a lot.",
           },
         },
       },

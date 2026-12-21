@@ -436,6 +436,18 @@ export const tools: Tool[] = [
     essays: ["judge-the-ask-not-the-look"],
   },
   {
+    id: "fraud",
+    href: "/fraud",
+    name: "Scammed or Money Taken: Will Your Bank Pay It Back, and What Do You Write?",
+    short: "Scammed: money back",
+    when: "You've lost money: a bank transfer for something that never came, savings moved to a \"safe account\", a code you read out to \"the bank\", payments you never made. You've told the bank, and it says no, or \"it's a civil dispute\", or offers part, or says nothing. It feels like your fault, and like there's nothing to argue with.",
+    ask: "Which rules cover this, what does the bank have to pay back and by when, and what do I write when it says no?",
+    does: "Starts from who pressed the button. If someone else made the payment (your card or account used, a code you were tricked into giving), it's unauthorised: the bank must refund by the end of the next business day, you bear £35 at most, and a refusal needs proof of gross negligence (Payment Services Regulations 2017, regs 74–77). If you made it because you were tricked, by UK bank transfer on or after 7 October 2024, the mandatory reimbursement rules apply: back within five business days (35 if the bank pauses to ask), up to £85,000, less an excess of £100 at most (none if you were vulnerable), all or nothing, refused only for gross negligence or a genuine civil dispute, with the burden on the bank. Before October 2024, the voluntary code. Card payments go to chargeback and section 75; money abroad, crypto, cash, payment apps and transfers to your own account get the complaint that the bank should have stopped it. Dates the bank's deadline, the 13 months, the complaint and the six months for the Financial Ombudsman. Writes the claim, the chaser, the answer to an information request, the reply to \"grossly negligent\" and to \"civil dispute\", the request for the rest of a partial refund, the should-have-intervened complaint and the ombudsman text.",
+    payoff: "now",
+    models: ["burden-of-proof", "sludge"],
+    essays: ["who-pressed-the-button"],
+  },
+  {
     id: "refund",
     href: "/refund",
     name: "Get Your Money Back",
@@ -1269,8 +1281,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, an insurance claim turned down, a message that wants paying now, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "refund", "insurance", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "fraud", "refund", "insurance", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
     compact: true,
   },
   {
