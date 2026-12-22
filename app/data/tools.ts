@@ -460,6 +460,18 @@ export const tools: Tool[] = [
     essays: ["ask-once-in-writing-with-a-date"],
   },
   {
+    id: "broadband",
+    href: "/broadband",
+    name: "Phone and Broadband: Can You Leave Without Paying, and What Are You Owed?",
+    short: "Phone and broadband",
+    when: "The letter says your broadband or mobile goes up in April. Or it crawls every evening, or the line has been dead for a week and the engineer never came. You'd leave, but there are months left on the contract and you assume the exit fee is the end of it. Or you've left, and the final bill has a fee you don't recognise.",
+    ask: "Is there a way out without the fee, what am I owed for the faults, and is leaving worth it even if I pay?",
+    does: "For home phone, broadband, TV bundles and mobile anywhere in the UK. Finds the door each problem opens: a price rise your contract didn't set out (leave free within a month of the notice; since 17 January 2025 any rise in a new contract has to be in pounds and pence, so an inflation-linked one breaks Ofcom's rule); broadband below the minimum guaranteed speed (Ofcom's speed code: 30 days from your report to fix it, then leave free, with any landline or TV in the bundle); the 14-day cooling-off; the end of the minimum term (no fee, and no notice charged past the switch date). Works out the automatic compensation (from April 2026: £10.34 a day once a fault runs past two working days, £32.31 a missed engineer, £6.46 a day for a late start), the most an exit fee should be (the rest of the term at the price you pay, usually less), and whether leaving still pays after the fee. A phone you've paid off: go SIM-only. A complaint: the ombudsman after six weeks (since 8 April 2026), or straight away with a deadlock letter. Dates it, with a calendar file, and writes the message.",
+    payoff: "now",
+    models: ["loyalty-penalty", "sludge"],
+    essays: ["the-doors-in-the-contract"],
+  },
+  {
     id: "insurance",
     href: "/insurance",
     name: "Insurance Claim Turned Down or Cut: Was That Fair, and What Do You Write?",
@@ -1281,8 +1293,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "fraud", "refund", "insurance", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
     compact: true,
   },
   {

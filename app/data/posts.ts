@@ -5072,6 +5072,56 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/fraud">tool for this</a> on the site. You say who made the payment, how the money went and where you are with the bank. It works out which rules apply, gives you the dates the bank has to meet, and writes the claim, the reply to "grossly negligent" or "civil dispute", the complaint and the ombudsman text. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-doors-in-the-contract",
+    title: "The Doors in the Contract",
+    date: "2026-12-22",
+    excerpt:
+      "Priya's broadband was sold as at least 30 Mbps and gives 9. There are 14 months left at £34, so leaving looks like £476, and Priya has decided to put up with it. That's the wrong sum. A phone or broadband contract has several ways out that cost nothing, and they only open if you write in.",
+    readTime: 5,
+    tags: ["decisions", "finance"],
+    content: `<p>Priya's broadband and TV cost £34 a month. When Priya signed, the welcome email said the connection would give "at least 30 Mbps". Most evenings it gives 9, even with a cable plugged straight into the router. There are 14 months left on a 24-month contract, and a cheaper provider is offering £24. Priya did the sum everyone does, 14 times £34, got £476, and decided to put up with it.</p>
+
+<p>That sum is wrong twice over. It's the wrong number, and it's the wrong question.</p>
+
+<h2>The fee is a number, not a wall</h2>
+
+<p>An exit fee feels like a penalty for breaking a promise. It isn't one. It's meant to cover what the provider loses when you leave early, so it can't be more than you'd have paid for the rest of the contract, and most providers take off VAT or the costs they no longer bear, so it's usually less. On Priya's figures, nearer £400 than £476. It should be worked out on the price Priya actually pays, not the full price before a discount; Ofcom fined EE in 2018 for getting exactly that wrong.</p>
+
+<p>Once it's a number, it can be compared. Fourteen months at £24 is £336. Add a £400 fee and leaving costs £736, against £476 for staying. So on these figures Priya is right to stay. Somebody paying £45 for a deal they could get at £25 isn't: the fee can pay for itself and still leave them ahead. The question isn't "is there a fee?" It's "is the fee bigger than the gap?"</p>
+
+<h2>But first, check for a free door</h2>
+
+<p>That's the second mistake. Before the fee comes into it, the rules put several ways out in the contract that cost nothing at all. They're there because Ofcom decided that a long contract is only fair if the provider keeps its side of it.</p>
+
+<ul>
+<li><strong>A speed below the guarantee.</strong> Most big providers have signed Ofcom's Broadband Speeds Code of Practice. When you buy, they have to give you a minimum guaranteed speed. If you get less, report it. They then have 30 days to fix it, and if they can't, you can leave without a fee, and take any landline or TV bought in the same bundle with you.</li>
+<li><strong>A price rise that wasn't in the contract.</strong> A rise the contract set out is allowed. Since 17 January 2025, any rise in a new contract has to be written in pounds and pence before you sign, so a rise "linked to inflation" in a contract that started after that breaks Ofcom's rule. And a rise the contract didn't set out at all is a change to the contract: the provider has to tell you at least a month ahead, and you can leave free within a month of being told.</li>
+<li><strong>The first 14 days.</strong> A contract made online or by phone can be cancelled within 14 days without a fee.</li>
+<li><strong>The end of the minimum term.</strong> After that, there's no fee, just the notice period, and you can't be charged notice beyond the day you switch. For broadband the new provider arranges it; for mobile you text PAC to 65075. If you're on a mobile contract with a phone, the end of the term is also usually the day you start paying for a phone you already own.</li>
+</ul>
+
+<p>Priya has the first door. The report Priya made three weeks ago started the 30 days. If the speed is still under 30 Mbps in nine days' time, Priya can leave without paying anything, and the TV goes too. The £476 that looked like a wall was never going to be paid.</p>
+
+<h2>Why the doors stay shut</h2>
+
+<p>Nearly everyone knows the contract has a fee. Almost nobody knows it has doors, and the reason is that every one of them needs you to act. The speed door needs a report, which starts a clock. The price door needs a message inside a month of a letter most people skim. The end of the term needs you to notice it, and the end date is on an email from two years ago. Nothing is hidden. It's just that the cost of using the doors is a small amount of effort at exactly the moment you're least inclined to spend it, which is what economists call <a href="/models#sludge">sludge</a>. And the price for staying put is set on the bet that you won't: the <a href="/models#loyalty-penalty">loyalty penalty</a>.</p>
+
+<p>The same is true of the money you're owed when things go wrong. Most big providers have signed Ofcom's automatic compensation scheme for landline and broadband. If a fault isn't fixed after two full working days, it's £10.34 for every day after that. A missed engineer is £32.31. A new connection that starts late is £6.46 a day. It's meant to appear on the bill without asking. Sometimes it doesn't, and the only way to know is to have reported the fault the day it happened and to check.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Find your contract summary.</strong> It has the end date, the price, the price-rise terms and the speed guarantee. Put the end date in your calendar now.</li>
+<li><strong>Check for a free door before you look at the fee.</strong> A speed below the guarantee, a rise that wasn't in the contract, the first 14 days, the end of the term.</li>
+<li><strong>Write, don't call.</strong> A written report starts the speed clock. A written message inside the month uses the price door. A written complaint starts the six weeks after which you can go to the ombudsman (the Communications Ombudsman or CISAS, free).</li>
+<li><strong>If there's no free door, do the sum.</strong> The fee, plus the new deal for the months left, against staying. Then ring the leaving line with the new price: they'll often match it.</li>
+</ul>
+
+<p>The line to keep: <em>a contract has doors in it. Before I pay to leave, I check for a free one, and I put the end date in my calendar the day I sign.</em></p>
+
+<p>There's a <a href="/broadband">tool for this</a> on the site. You say what kind of contract it is and what's happened. It finds the door, works out the exit fee and the compensation, does the sum on leaving, dates it, and writes the message. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -700,6 +700,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "records",
             note: "Ask for the recordings of your calls with the bank: what its warnings actually said decides a lot.",
+          },
+        },
+      },
+      {
+        id: "broadband",
+        label: "My phone or broadband is going up, slow or broken, and I think I'm stuck in the contract.",
+        detail: "A price rise letter, speeds below what they promised, a fault or a missed engineer, an exit fee I don't agree with.",
+        rec: {
+          toolId: "broadband",
+          because:
+            "A contract has doors in it. A price rise your contract didn't set out lets you leave free within a month of the notice. Broadband below the minimum guaranteed speed has to be fixed within 30 days of your report, or you can leave free. And most providers owe you money when the line goes down or the engineer doesn't come: £10.34 a day, £32.31 a visit.",
+          then: {
+            toolId: "unlocks",
+            note: "On Universal Credit or other benefits? A social tariff can cut the bill more than switching.",
           },
         },
       },

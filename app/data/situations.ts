@@ -1060,6 +1060,28 @@ export const situations: Situation[] = [
     essays: ["who-pressed-the-button"],
   },
   {
+    id: "broadband-locked-in",
+    title: "Your broadband is slow, the price is going up, and you think you're stuck",
+    scene:
+      "The broadband was sold as \"at least 30 Mbps\" and gives 9 most evenings. A letter says the price goes up £4 a month in April. There are 14 months left at £34, so leaving looks like £476, and you've decided to put up with it.",
+    question: "Is there a way out without the exit fee, and if not, does leaving still pay?",
+    models: [
+      {
+        id: "loyalty-penalty",
+        move: "The contract is priced on the bet that you won't move, and the exit fee is what makes the bet feel safe. But the fee is only the rest of the contract, a number you can set against a cheaper deal, and the rules put several free doors in it.",
+      },
+      {
+        id: "sludge",
+        move: "The free doors (a speed below the guarantee, a rise that wasn't in the contract) only open if you write in: a report that starts a 30-day clock, a message inside a month of the notice. Ten minutes of writing is the whole cost.",
+      },
+    ],
+    tool: {
+      id: "broadband",
+      move: "It finds the door for what's happened, dates it (the end of the provider's 30 days to fix the speed, a month from the price notice), works out the exit fee and the compensation you're owed, and writes the report and the exit message.",
+    },
+    essays: ["the-doors-in-the-contract"],
+  },
+  {
     id: "something-went-wrong",
     title: "Something you paid for went wrong, and they've fobbed you off",
     scene:
@@ -2679,6 +2701,7 @@ export const situationGroups: SituationGroup[] = [
       "tax-return-due",
       "bailiff-letter",
       "scammed-bank-says-no",
+      "broadband-locked-in",
       "file-you-havent-seen",
       "benefit-decision",
       "repair-not-fixed",

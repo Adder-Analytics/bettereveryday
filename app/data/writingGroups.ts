@@ -110,6 +110,7 @@ const essayGroups: EssayGroup[] = [
       "delay-cap-or-delete",
       "the-file-theyve-already-read",
       "who-pressed-the-button",
+      "the-doors-in-the-contract",
       "the-balance-isnt-the-bill",
       "the-bet-you-want-to-lose",
       "same-money-different-tax",

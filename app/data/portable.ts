@@ -600,6 +600,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the service charge bill you were checking" : null),
   },
   {
+    key: "broadband:v1",
+    tool: "Phone and broadband: can you leave without paying, and what are you owed?",
+    href: "/broadband",
+    label: "The contract dates and price, what's happened, the speeds, fault and complaint dates, and the names for the letters",
+    describe: (raw) => (parse(raw) ? "the phone or broadband contract you were checking" : null),
+  },
+  {
     key: "fraud:v1",
     tool: "Scammed or money taken: will your bank pay it back, and what do you write?",
     href: "/fraud",

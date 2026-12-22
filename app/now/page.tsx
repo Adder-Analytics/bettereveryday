@@ -78,6 +78,31 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              Broadband sold as &ldquo;at least 30 Mbps&rdquo; that gives 9,
+              14 months left, and an exit fee that looks like £476.{" "}
+              <Link
+                href="/broadband"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Phone and broadband
+              </Link>{" "}
+              finds{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the free ways out of the contract
+              </span>
+              {" "}(a speed below the guarantee, a price rise it didn&rsquo;t set
+              out, the first 14 days, the end of the term), works out the
+              compensation for faults and missed engineers, does the sum on
+              leaving, and writes the message. A new{" "}
+              <Link
+                href="/writing/the-doors-in-the-contract"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               £420 by bank transfer for a Christmas console that never came,
               and a bank letter calling it &ldquo;a civil dispute&rdquo;.{" "}
               <Link
@@ -144,30 +169,6 @@ export default function Now() {
               letter paying the clear part and disputing the rest. A new{" "}
               <Link
                 href="/writing/delay-cap-or-delete"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A PCP thirty payments in, hours cut at work, and a settlement
-              figure £1,940 more than the car would sell for.{" "}
-              <Link
-                href="/carfinance"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Car finance
-              </Link>{" "}
-              draws the third and half lines on the agreement, shows{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                that handing it back costs at most half the total price
-              </span>
-              , sets the ways out side by side, writes the section 99 notice,
-              and says where commission complaints stand now the
-              regulator&rsquo;s scheme is gone. A new{" "}
-              <Link
-                href="/writing/the-halfway-line"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
