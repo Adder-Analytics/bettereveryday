@@ -600,6 +600,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the service charge bill you were checking" : null),
   },
   {
+    key: "holiday:v1",
+    tool: "Package holiday: changed, cancelled or ruined — what are you owed?",
+    href: "/holiday",
+    label: "The holiday's dates and price, how you paid, what changed or went wrong, and the names for the letters",
+    describe: (raw) => (parse(raw) ? "the package holiday you were checking" : null),
+  },
+  {
     key: "broadband:v1",
     tool: "Phone and broadband: can you leave without paying, and what are you owed?",
     href: "/broadband",

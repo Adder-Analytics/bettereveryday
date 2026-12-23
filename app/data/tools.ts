@@ -472,6 +472,18 @@ export const tools: Tool[] = [
     essays: ["the-doors-in-the-contract"],
   },
   {
+    id: "holiday",
+    href: "/holiday",
+    name: "Package Holiday: Changed, Cancelled or Ruined — What Are You Owed?",
+    short: "Package holiday",
+    when: "The tour operator emails: the hotel has changed \"to one of a similar standard\", or there's a fuel surcharge, or the holiday is cancelled and there's a voucher waiting. Or you need to cancel and the fee is most of the price. Or you're there, the room isn't what you booked, and the hotel and the tour operator each say it's the other's problem.",
+    ask: "Do I have to accept this, what am I owed, and who do I ask?",
+    does: "For package holidays booked in the UK (a flight and hotel booked together with one company, or a tour operator's holiday), under the Package Travel Regulations 2018. Checks it's a package (if not, hands on to the flight tool). Then reads what's happened: a surcharge (only for fuel, taxes or exchange rates, never within 20 days of departure, and over 8% of the price you can cancel free); a significant change to the hotel, dates or flights (your choice: accept, an alternative, or a full refund); their cancellation (a full refund within 14 days, a voucher only if you want one, and compensation unless too few people booked and you were told in time, or there were unavoidable circumstances); your cancellation (free if the FCDO advises against travel or there's a disaster at the destination; otherwise a reasonable fee, or transfer the booking to someone else up to 7 days before); a holiday that went wrong (the organiser answers for every part; tell the rep, then a price reduction for the nights affected, worked out per night, and compensation for loss of enjoyment); a late refund; a company gone bust (ATOL, the card routes). Dates it, with a calendar file, and writes the letter, the section 75 claim or the chargeback request.",
+    payoff: "now",
+    models: ["defaults", "burden-of-proof"],
+    essays: ["the-name-on-the-booking"],
+  },
+  {
     id: "insurance",
     href: "/insurance",
     name: "Insurance Claim Turned Down or Cut: Was That Fair, and What Do You Write?",
@@ -1293,8 +1305,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
     compact: true,
   },
   {

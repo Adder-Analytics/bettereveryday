@@ -1082,6 +1082,28 @@ export const situations: Situation[] = [
     essays: ["the-doors-in-the-contract"],
   },
   {
+    id: "holiday-changed",
+    title: "The tour operator has changed your holiday, and says it's that or nothing",
+    scene:
+      "Seven nights in Lanzarote, £2,640, flights and a beachfront hotel. Seven weeks before you go, an email: the hotel is \"no longer available\" and you've been moved to one \"of a similar standard\" three kilometres inland. Reply in ten days or the change is accepted.",
+    question: "Do you have to accept it, and if you don't, do you lose the money?",
+    models: [
+      {
+        id: "defaults",
+        move: "The email is built so that doing nothing accepts the change, and a voucher is offered first when they cancel. Both are defaults set by the side that benefits. The rule's default is the other way: a significant change, or their cancellation, means your money back within 14 days.",
+      },
+      {
+        id: "burden-of-proof",
+        move: "\"Of a similar standard\" is their description, not a finding. A different hotel somewhere else is a change to a main part of the holiday, and on a package it's the company that has to show a problem wasn't its responsibility, not you.",
+      },
+    ],
+    tool: {
+      id: "holiday",
+      move: "It reads the change against the Package Travel Regulations (significant, so it's your choice), dates your reply and the 14-day refund, and writes the letter that cancels for a refund or accepts without giving up compensation.",
+    },
+    essays: ["the-name-on-the-booking"],
+  },
+  {
     id: "something-went-wrong",
     title: "Something you paid for went wrong, and they've fobbed you off",
     scene:
@@ -2702,6 +2724,7 @@ export const situationGroups: SituationGroup[] = [
       "bailiff-letter",
       "scammed-bank-says-no",
       "broadband-locked-in",
+      "holiday-changed",
       "file-you-havent-seen",
       "benefit-decision",
       "repair-not-fixed",

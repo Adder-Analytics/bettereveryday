@@ -111,6 +111,7 @@ const essayGroups: EssayGroup[] = [
       "the-file-theyve-already-read",
       "who-pressed-the-button",
       "the-doors-in-the-contract",
+      "the-name-on-the-booking",
       "the-balance-isnt-the-bill",
       "the-bet-you-want-to-lose",
       "same-money-different-tax",
