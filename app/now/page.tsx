@@ -78,6 +78,30 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A beachfront hotel swapped seven weeks out for one &ldquo;of a
+              similar standard&rdquo; inland, and ten days to object.{" "}
+              <Link
+                href="/holiday"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Package holiday
+              </Link>{" "}
+              reads a surcharge, a change, a cancellation or a holiday that
+              wasn&rsquo;t as booked against the rules, shows{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                when it&rsquo;s your choice and your money back in 14 days, not a voucher
+              </span>
+              , works out the 8% line or a fair price reduction, and writes the
+              letter. A new{" "}
+              <Link
+                href="/writing/the-name-on-the-booking"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               Broadband sold as &ldquo;at least 30 Mbps&rdquo; that gives 9,
               14 months left, and an exit fee that looks like £476.{" "}
               <Link
@@ -146,29 +170,6 @@ export default function Now() {
               new{" "}
               <Link
                 href="/writing/the-file-theyve-already-read"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A £4,960 service charge on a flat: a £3,400 share of a roof
-              nobody consulted on, and £600 for a lift repair from 2025.{" "}
-              <Link
-                href="/servicecharge"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Service charge
-              </Link>{" "}
-              runs the checks with yes-or-no answers first, shows{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                which faults delay a bill, which cap it at £250 and which delete it
-              </span>
-              , works out the 18-month cut-off from the demand, and writes the
-              letter paying the clear part and disputing the rest. A new{" "}
-              <Link
-                href="/writing/delay-cap-or-delete"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

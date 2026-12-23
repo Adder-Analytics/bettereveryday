@@ -5122,6 +5122,56 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/broadband">tool for this</a> on the site. You say what kind of contract it is and what's happened. It finds the door, works out the exit fee and the compensation, does the sum on leaving, dates it, and writes the message. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-name-on-the-booking",
+    title: "The Name on the Booking",
+    date: "2026-12-23",
+    excerpt:
+      "Dee booked a beachfront hotel in Lanzarote. Seven weeks out, the tour operator moved the family to one \"of a similar standard\" three kilometres inland, and said silence meant yes. Dee assumed it was that or lose £2,640. On a package, it's neither: one company answers for the whole trip, and the choice is Dee's.",
+    readTime: 5,
+    tags: ["decisions", "finance"],
+    content: `<p>Dee booked seven nights in Lanzarote for the family in the new year: flights and a beachfront hotel together, from one tour operator, £2,640. Seven weeks before departure an email arrived. The hotel was "no longer available". They'd been moved to another "of a similar standard", three kilometres inland. If Dee didn't object within ten days, the change would be accepted.</p>
+
+<p>Dee read it as an ultimatum: take the new hotel, or cancel and lose most of the money. It's neither. And the reason is the most useful fact about a package holiday: whose name is on the booking.</p>
+
+<h2>One company answers for all of it</h2>
+
+<p>A package is a flight and a hotel (or another big part of a trip) booked together with one company, or a holiday a tour operator sells as one. Under the Package Travel Regulations 2018, the company that put it together is responsible for every part, whoever actually runs the hotel or flies the plane. That's what you're buying when you book a package rather than the pieces: when the hotel blames the airline, and the airline blames the tour operator, the law has already answered. It's the name on the booking.</p>
+
+<p>It's also why the rules can be so plain. Before you go, the date decides what kind of problem it is.</p>
+
+<ul>
+<li><strong>A change before departure is your choice.</strong> Small changes are allowed if the contract says so. But if a main part changes (the dates, the hotel, where it is, its standard, flight times that eat into the holiday), you choose: accept it, take an alternative (with money back if it's worth less), or end the contract with no fee and get everything back within 14 days.</li>
+<li><strong>A surcharge has a line at 8%.</strong> The price can only go up if the contract says so, only for fuel, taxes set by someone else or exchange rates, with the sum shown, and never within 20 days of departure. Over 8% of the price, you can cancel free instead.</li>
+<li><strong>Their cancellation is your money, not their voucher.</strong> A full refund within 14 days, and compensation on top unless too few people booked and you were told in time, or there were unavoidable circumstances at the destination.</li>
+<li><strong>Your cancellation is free if the destination is the problem.</strong> If the FCDO advises against travel, or a disaster hits, you get everything back. For your own reasons there's a fee, which has to be reasonable and justified, and you can usually transfer the booking to someone else instead, up to seven days before.</li>
+</ul>
+
+<p>Dee's case is the first. A different hotel, somewhere else, is a change to a main part of the holiday, whatever the email calls it. So the choice is Dee's: go, ask what else they'll offer, or cancel and have £2,640 back in a fortnight.</p>
+
+<h2>Why it feels like their choice</h2>
+
+<p>Two things in Dee's email were doing the work, and neither was the law. One was the <a href="/models#defaults">default</a>: "if we don't hear from you, the change is accepted". Most people don't reply to emails like that, so a deadline turns silence into consent. The same trick sits behind the voucher offered first when a holiday is cancelled: accepting is one click, and asking for the cash takes a letter. Both defaults are set by the side that benefits from them. The rule's default runs the other way.</p>
+
+<p>The other was the description. "Of a similar standard" sounds like a finding. It's a claim, made by the party who'd rather you didn't cancel. On a package the <a href="/models#burden-of-proof">burden</a> mostly sits with the company: when something isn't as booked, it owes you a price reduction and compensation unless it can show the problem was your fault, an unconnected third party's, or something nobody could have avoided.</p>
+
+<h2>While you're there, and after</h2>
+
+<p>If the holiday goes wrong once you've arrived (a building site by the pool, a room that isn't the one in the brochure, the transfer that never came), the same name answers for it. Tell their rep, or their holiday line, as soon as you can and in writing: they have to put it right, and a claim later is weaker if they never had the chance. If they don't fix it, you're owed an "appropriate" price reduction for the time it was wrong and compensation for what it cost you, including the spoiled holiday itself. A useful way to put a number on it is per night: the price divided by the nights, times the nights affected, times how much of each night was lost.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Check it's a package.</strong> Booked together, with one company, at one time or for one price? Then these rules apply. Booked separately, each part stands alone.</li>
+<li><strong>Answer in writing, before their deadline.</strong> Say what you choose. If you accept a change, say you're accepting without giving up any claim.</li>
+<li><strong>Ask for money, not a voucher,</strong> unless you really want another holiday with them. The refund is due within 14 days.</li>
+<li><strong>Use the card.</strong> Paid by credit card, even only the deposit, for a package over £100? The card provider is jointly liable under section 75. By debit card, ask your bank for a chargeback.</li>
+</ul>
+
+<p>The line to keep: <em>when a package changes before I go, it's my choice, not theirs. A big change, a surcharge over 8% or their cancellation means my money back in 14 days, not a voucher.</em></p>
+
+<p>There's a <a href="/holiday">tool for this</a> on the site. You say how you booked and what's happened. It reads it against the rules, works out the refund, the 8% line or a fair price reduction, dates it, and writes the letter. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

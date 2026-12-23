@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -700,6 +700,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "records",
             note: "Ask for the recordings of your calls with the bank: what its warnings actually said decides a lot.",
+          },
+        },
+      },
+      {
+        id: "holiday",
+        label: "My package holiday has been changed, cancelled or wasn't as booked, or I need to cancel it.",
+        detail: "A different hotel, a surcharge, a voucher instead of a refund, a cancellation fee, a room that wasn't as described.",
+        rec: {
+          toolId: "holiday",
+          because:
+            "On a package, the company you booked with answers for all of it. Before you go, a significant change or a surcharge over 8% lets you cancel for a full refund, and their cancellation means your money back within 14 days, not a voucher. If it went wrong while you were there, you're owed a price reduction and compensation.",
+          then: {
+            toolId: "flight",
+            note: "A flight cancelled or delayed? The airline may owe fixed compensation on top.",
           },
         },
       },
