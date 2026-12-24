@@ -458,6 +458,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Tax back on work costs: what can you claim, and for which years?",
+    href: "/workcosts",
+    snippet:
+      "A uniform you wash, your own car at less than 55p a mile, weeks you had to work from home, a professional fee: the tax relief for every year a claim can still reach, the year about to close, and the claim.",
+    meta: "Work costs — job expenses, uniform tax rebate, mileage allowance relief, P87",
+    titleText:
+      "tax back on work costs job expenses employment expenses tax relief for employees claim tax back tax rebate tax refund uniform tax rebate uniform allowance washing uniform laundry flat rate expense flat rate expenses £60 £125 £140 nurse uniform scrubs police uniform protective clothing safety boots overalls tools p87 form p87 claim tax relief online mileage allowance relief mar amap approved mileage allowance payments 45p 55p 25p 24p 20p mileage rate increase business mileage own car for work care worker mileage home carer driving between clients working from home tax relief £6 a week £312 wfh relief ended april 2026 required to work from home professional fees subscriptions list 3 approved professional bodies nmc hcpc registration fee union fees four years backdate claim 2022/23 deadline 5 april 2027 £2,500 self assessment refund company tax refund agent".toLowerCase(),
+    bodyText:
+      "tax back on work costs: what can you claim, and for which years? (/workcosts): for employees anywhere in the uk. a claim for tax relief on job expenses can go back four tax years plus the current one, so every 5 april the oldest year falls off: 2022/23 closes on 5 april 2027. relief is at your top rate (20/40/45%, or scotland's 19 to 48%, year by year), only on tax you paid. uniform or protective clothing you wash, repair or replace yourself: a flat rate expense with no receipts, £60 for most jobs, £125 for nurses, midwives, healthcare assistants and similar, £140 for police officers up to chief inspector, or your job's listed amount; ordinary clothes don't count. your own car, motorcycle or bicycle for business journeys (not your commute): mileage allowance relief on the gap between what your employer pays and the approved rate, 45p a mile for cars and vans to 2025/26 and 55p from 6 april 2026 (announced 21 may 2026, backdated; the first change in fifteen years), 25p after 10,000 miles, motorcycles 24p, bicycles 20p. working from home: £6 a week for weeks your employer required it (not by choice), 2022/23 to 2025/26; the relief ended for employees on 6 april 2026. professional fees on hmrc's approved list (list 3). tools and kit used only for the job, with receipts. claim online or by p87 for up to £2,500 of expenses a year; over that, or if you file a return, through self assessment. hmrc asks for evidence except for flat rates. writes the claim with each year's figures, the p87 covering letter, the request for your employer's homeworking confirmation, the request to be paid 55p backdated, and the chaser after eight weeks, with a calendar file (.ics). refund agents often keep 30% to 40%; the claim is free. worked example: jo, a home care worker, uniform plus 6,000 miles a year at 25p, about £1,380 over five years. nothing is sent anywhere. pairs with the cost of delay and sludge models and the essay one year falls off each april.",
+  },
+  {
+    type: "Tool",
     title: "Is your tax code right?",
     href: "/taxcode",
     snippet:

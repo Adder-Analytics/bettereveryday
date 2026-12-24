@@ -2230,6 +2230,28 @@ export const situations: Situation[] = [
     essays: ["before-the-total-closes"],
   },
   {
+    id: "work-costs-unclaimed",
+    title: "You pay for things your job needs, and nobody has said it's a tax claim",
+    scene:
+      "You're a home care worker. The agency's tunic goes in your washing machine every night, and you drive about 6,000 miles a year between clients in your own car. The agency pays 25p a mile. You've done it for five years and assumed the 25p was the end of it.",
+    question: "Can I get any of it back, for how many years, and is it worth the form?",
+    models: [
+      {
+        id: "cost-of-delay",
+        move: "Ask what waiting costs. A claim reaches back four tax years, so it doesn't lapse all at once: every 5 April the oldest year drops off. Put off the form one more spring and a whole year's relief goes with it.",
+      },
+      {
+        id: "sludge",
+        move: "The relief has always been there; the work of claiming it is the only thing between you and it, and nobody's job is to tell you. One claim covers every open year, and the flat rates need no receipts.",
+      },
+    ],
+    tool: {
+      id: "workcosts",
+      move: "It works out each open year (the £60 uniform flat rate, the gap to the approved rate of 45p a mile, 55p since April 2026), dates the year about to close, and writes the claim. Here, about £1,380.",
+    },
+    essays: ["one-year-falls-off-each-april"],
+  },
+  {
     id: "uc-two-paydays",
     title: "Your Universal Credit dropped by hundreds the month after an extra payday",
     scene:
@@ -2735,6 +2757,7 @@ export const situationGroups: SituationGroup[] = [
       "redundancy-offer",
       "final-payslip",
       "tax-code",
+      "work-costs-unclaimed",
       "uc-two-paydays",
       "uc-unlocks",
       "off-sick",

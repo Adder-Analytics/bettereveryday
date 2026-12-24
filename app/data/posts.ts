@@ -5172,6 +5172,52 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/holiday">tool for this</a> on the site. You say how you booked and what's happened. It reads it against the rules, works out the refund, the 8% line or a fair price reduction, dates it, and writes the letter. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "one-year-falls-off-each-april",
+    title: "One Year Falls Off Each April",
+    date: "2026-12-24",
+    excerpt:
+      "Jo washes the agency's tunic every night and drives 6,000 miles a year between clients at 25p a mile. Five years of that is about £1,380 of tax relief Jo has never claimed. It doesn't expire all at once. Every 5 April, one year of it goes.",
+    readTime: 5,
+    tags: ["decisions", "finance"],
+    content: `<p>Jo is a home care worker. The agency's tunic goes in Jo's washing machine every night, because the agency doesn't wash it. Between the first visit and the last, Jo drives about 6,000 miles a year in Jo's own car, and the agency pays 25p a mile. Jo has done this for five years, and assumed that the 25p was the end of it.</p>
+
+<p>It isn't. Both are tax claims. Nobody at the agency mentioned them, because it isn't anybody's job to.</p>
+
+<h2>What the rules give back</h2>
+
+<p>An employee who pays for something the job needs, and isn't paid back, can have it taken off their taxable pay. For a uniform, HMRC doesn't want receipts: there's a flat rate for washing, repairing and replacing it, £60 a year for most jobs, more for some (£125 for nurses and healthcare staff, £140 for police officers). For a car used on business journeys, not the commute, there's an approved rate: 45p a mile for the first 10,000 miles until last April, and 55p since 6 April 2026, the first change in fifteen years. If your employer pays less, the gap counts as a cost. For Jo that's 20p a mile, £1,200 a year, and 30p this year, £1,800.</p>
+
+<p>Relief isn't the cost itself; it's the tax on it. Jo pays basic rate, so each year is worth 20% of the cost: £252 for each past year, £372 for this one. About £1,380 in all, from one claim.</p>
+
+<h2>A window that moves</h2>
+
+<p>A claim can go back four tax years, plus the one you're in. That sounds like a generous deadline, and it's why people put it off: there's always next year. But the window doesn't close all at once. It slides. On 5 April every year, the oldest year falls out of it, and that year's relief can never be claimed. On 5 April 2027 it's 2022/23. For Jo, that's £252.</p>
+
+<p>That's the shape of a lot of money people are owed: not a cliff, but a slow leak, one year at a time, each loss too small and too quiet to notice. Don Reinertsen's advice for sorting work is to ask what waiting costs, not how urgent something feels (the <a href="/models#cost-of-delay">cost of delay</a>). A form with no deadline printed on it never feels urgent. But this one has a price for waiting, and it's a year's relief every spring.</p>
+
+<p>The other reason it doesn't get done is that the only thing standing between people and the money is the effort of claiming it. That's <a href="/models#sludge">sludge</a>: nothing is hidden, but the default is zero, and the work falls on the person least likely to know. HMRC's own research found that most employees who could claim never had. The ones who did were mostly claiming the uniform flat rate, the easiest of the lot.</p>
+
+<h2>Two things that changed this year</h2>
+
+<p>Working from home: from 2022/23 you could claim £6 a week, but only for weeks your employer required you to work at home, not ones you chose. From 6 April 2026 that relief is gone for employees. The years before still count, so someone who had no office to go to can still claim 2022/23 to 2025/26, and the oldest of those goes on 5 April.</p>
+
+<p>Mileage: the rise to 55p was announced on 21 May 2026 and backdated to the start of the tax year. Plenty of employers still pay 45p, or less. That's worth knowing for a reason beyond the tax claim, because <strong>being paid beats being relieved</strong>. Relief gives back your tax rate on the gap: on Jo's 30p gap, 20% of £1,800 is £360. If the agency paid 55p, Jo would get the £1,800 itself, tax-free. The claim is the floor. The request to your employer is worth more.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>List what the job costs you.</strong> A uniform you wash, your own vehicle for work trips, fees your job requires, kit you had to buy, weeks you were required to work from home before April 2026.</li>
+<li><strong>Claim every open year at once.</strong> One online claim (or a P87 by post) covers up to £2,500 of expenses a year; over that, or if you already file one, it's Self Assessment. Flat rates need no receipts; for the rest, keep the evidence.</li>
+<li><strong>Do the oldest year first.</strong> If you've had the cost since 2022/23, its deadline is 5 April 2027.</li>
+<li><strong>Ask your employer too.</strong> For 55p a mile, backdated to April, and for a line confirming you had to work from home, if HMRC asks.</li>
+<li><strong>Don't pay someone to do it.</strong> Refund firms often keep 30% to 40%. It's the same form, and it's free.</li>
+</ul>
+
+<p>The line to keep: <em>a work cost my employer doesn't pay back is a tax claim. I claim it once for every year still open, and each March I check which year is about to fall off.</em></p>
+
+<p>There's a <a href="/workcosts">tool for this</a> on the site. You say where you pay tax, your rate, and what the job costs you. It works out the relief for each year still open, dates the one about to close, and writes the claim and the letters to your employer. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

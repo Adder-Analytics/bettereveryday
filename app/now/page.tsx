@@ -78,6 +78,30 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A care worker&rsquo;s tunic in their own washing machine, 6,000
+              miles a year between clients at 25p a mile, five years of it.{" "}
+              <Link
+                href="/workcosts"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Tax back on work costs
+              </Link>{" "}
+              works out the relief for{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                every tax year a claim can still reach
+              </span>
+              {" "}(the uniform flat rate, the gap to the approved mileage rate,
+              now 55p, past weeks you had to work from home), dates the year
+              about to close, and writes the claim. A new{" "}
+              <Link
+                href="/writing/one-year-falls-off-each-april"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A beachfront hotel swapped seven weeks out for one &ldquo;of a
               similar standard&rdquo; inland, and ten days to object.{" "}
               <Link
@@ -145,31 +169,6 @@ export default function Now() {
               &ldquo;civil dispute&rdquo;. A new{" "}
               <Link
                 href="/writing/who-pressed-the-button"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              An insurer quoting a call you don&rsquo;t remember, a disciplinary
-              resting on statements nobody showed you, a PIP report with words
-              you never said.{" "}
-              <Link
-                href="/records"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Your records
-              </Link>{" "}
-              writes the subject access request for whoever holds the file,
-              dates the month (with ID checks, pauses and extensions), and{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                warns you when another deadline comes first
-              </span>
-              , because asking for the file doesn&rsquo;t stop any other clock. A
-              new{" "}
-              <Link
-                href="/writing/the-file-theyve-already-read"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
