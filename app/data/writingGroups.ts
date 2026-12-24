@@ -134,6 +134,7 @@ const essayGroups: EssayGroup[] = [
       "the-rule-you-remember",
       "the-day-before-the-line",
       "before-the-total-closes",
+      "one-year-falls-off-each-april",
       "future-you-is-not-less-busy",
       "metric-not-the-mission",
       "second-order-thinking",

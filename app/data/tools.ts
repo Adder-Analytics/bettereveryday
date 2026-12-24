@@ -1000,6 +1000,18 @@ export const tools: Tool[] = [
     essays: ["before-the-total-closes"],
   },
   {
+    id: "workcosts",
+    href: "/workcosts",
+    name: "Tax Back on Work Costs: What Can You Claim, and for Which Years?",
+    short: "Tax back on work costs",
+    when: "The work tunic goes in your own washing machine every night. You drive between jobs in your own car and get 25p a mile, or nothing. For two years there was no office to go to. You pay a registration fee to keep the job. Nobody at work has mentioned that any of it is a tax claim, and you'd assumed the payslip was the end of it.",
+    ask: "What can I claim back, for which years, and how much is it?",
+    does: "For employees anywhere in the UK. Works out tax relief for each of the five tax years a claim can still reach (four back and this one), at your top rate (England, Wales and Northern Ireland 20/40/45%; Scotland's six bands, year by year). Uniform and protective clothing you wash yourself: the flat rate, £60 for most jobs, £125 for nurses and healthcare staff, £140 for police officers, or your job's listed amount, no receipts. Your own car for business journeys (not commuting): the gap between what your employer pays and the approved rate, 45p a mile to 2025/26 and 55p from 6 April 2026 (the first rise in fifteen years), 25p after 10,000 miles, 24p motorcycles, 20p bicycles. Working from home: £6 a week for weeks your employer required it, 2022/23 to 2025/26 only, as the relief ended in April 2026. Professional fees on HMRC's approved list, and tools with receipts. Dates the oldest year (2022/23 closes on 5 April 2027) with a calendar file, says whether it's the online claim or P87 (up to £2,500 a year) or Self Assessment, and writes the claim, the covering letter, the request for your employer's homeworking confirmation, the request to be paid 55p backdated, and the chaser.",
+    payoff: "now",
+    models: ["cost-of-delay", "sludge"],
+    essays: ["one-year-falls-off-each-april"],
+  },
+  {
     id: "uc",
     href: "/uc",
     name: "Universal Credit and Your Pay: Which Months Drop, and Is the Extra Shift Worth It?",
@@ -1320,8 +1332,8 @@ export const toolGroups: ToolGroup[] = [
     id: "work",
     title: "Work and Universal Credit: the payslip, the award and what it opens, off sick, let go",
     blurb:
-      "The tax code on your payslip is wrong and nobody's checked, or you're on Universal Credit and one month's payment drops by hundreds because two paydays landed in it, or the award opens school meals, cheaper broadband and free prescriptions nobody mentioned, or you're off sick and the payslip looks thin, or you've been dismissed and don't know if you can do anything, or you're being made redundant and the money on the way out is worked out by hand. Tax codes are a running total that closes on 5 April, sick pay changed in April 2026, tribunal deadlines in October, unfair dismissal in January 2027; holiday, notice and redundancy pay have rules most payslips get wrong. These check each one against what the law gives you, date what's due, and write the letters.",
-    toolIds: ["taxcode", "uc", "unlocks", "sick", "dismissed", "redundancy", "leaving"],
+      "The tax code on your payslip is wrong and nobody's checked, or you wash your own uniform and drive your own car for work and nobody's mentioned it's a tax claim, or you're on Universal Credit and one month's payment drops by hundreds because two paydays landed in it, or the award opens school meals, cheaper broadband and free prescriptions nobody mentioned, or you're off sick and the payslip looks thin, or you've been dismissed and don't know if you can do anything, or you're being made redundant and the money on the way out is worked out by hand. Tax codes are a running total that closes on 5 April, sick pay changed in April 2026, tribunal deadlines in October, unfair dismissal in January 2027; holiday, notice and redundancy pay have rules most payslips get wrong. These check each one against what the law gives you, date what's due, and write the letters.",
+    toolIds: ["taxcode", "workcosts", "uc", "unlocks", "sick", "dismissed", "redundancy", "leaving"],
   },
   {
     id: "caring",

@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1316,6 +1316,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "leaving",
             note: "If you left a job this year, check that final payslip too, and keep the P45.",
+          },
+        },
+      },
+      {
+        id: "workcosts",
+        label: "I pay for things my job needs (a uniform I wash, my own car, fees) and nobody pays me back.",
+        detail: "Scrubs or a branded top in my own washing machine, mileage at 25p or nothing, a registration fee, or years when I had to work from home.",
+        rec: {
+          toolId: "workcosts",
+          because:
+            "Those are tax claims, and nobody makes them for you. A claim goes back four tax years, and every 5 April the oldest one falls off: 2022/23 closes on 5 April 2027. It works out the relief for each open year (the uniform flat rate, the gap to the approved mileage rate, now 55p, the past weeks you had to work from home), dates the deadline and writes the claim.",
+          then: {
+            toolId: "taxcode",
+            note: "Once it goes through, your tax code should go up. Check it, and the rest of it.",
           },
         },
       },

@@ -795,6 +795,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "a speeding letter being dealt with" : null),
   },
   {
+    key: "workcosts:v1",
+    tool: "Tax back on work costs: what can you claim, and for which years?",
+    href: "/workcosts",
+    label: "Your tax rate, the work costs you pay for and the years, and the names for the claim",
+    describe: (raw) => (parse(raw) ? "the work costs you were claiming tax relief on" : null),
+  },
+  {
     key: "taxcode:v1",
     tool: "Is your tax code right?",
     href: "/taxcode",
