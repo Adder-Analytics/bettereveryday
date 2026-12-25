@@ -5218,6 +5218,62 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/workcosts">tool for this</a> on the site. You say where you pay tax, your rate, and what the job costs you. It works out the relief for each year still open, dates the one about to close, and writes the claim and the letters to your employer. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "write-their-no-first",
+    title: "Write Their No First",
+    date: "2026-12-25",
+    excerpt:
+      "Alex asked to work 8 to 4 instead of 9 to 5 and got a two-line no: \"we need full cover until 5pm.\" The law lets an employer refuse for only eight reasons. Most refusals use the same few, so the strongest request answers them before they're given.",
+    readTime: 5,
+    tags: ["decisions", "psychology"],
+    content: `<p>Alex is a customer service adviser at a housing association. Their son's after-school club closes at 5:30, and the drive takes forty minutes, so Alex emailed the team leader: could they work 8 to 4 instead of 9 to 5? Twelve days later the reply came, in two lines. No. "We need full cover until 5pm."</p>
+
+<p>Nobody sat down with Alex. Nobody asked who takes the calls at 8, when the phones open and the team is still on its way in. The request was two lines, and so was the answer.</p>
+
+<h2>The rules most people never read</h2>
+
+<p>Since 6 April 2024, any employee in Great Britain can make a statutory request for flexible working from their first day: different hours, fewer days, working from home, term-time, a job share. Two requests in any twelve months, one at a time. The employer has two months from the day it arrives to decide, appeal included. They can't refuse without consulting you first. And they can refuse only for one of eight business reasons: extra costs, customer demand, being unable to reorganise the work or recruit, quality, performance, not enough work in the hours you want, or planned structural changes.</p>
+
+<p>Eight sounds like a lot. In practice, for any one request, two or three are the obvious ones. Ask for different hours and the answer is customer demand or cover. Ask for fewer days and it's reorganising the work, or recruiting. Ask to work from home and it's quality and performance. You can know, before you send it, roughly what the no will say.</p>
+
+<h2>Hold the funeral first</h2>
+
+<p>Gary Klein's <a href="/models#pre-mortem">pre-mortem</a> is a trick for plans: before you commit, imagine it has already failed, then write the story of why. The tense does the work. "What could go wrong?" invites optimism; "it failed, explain it" gets explanations, and people are measurably better at those.</p>
+
+<p>A request is a plan with one reader. So imagine the refusal email has already arrived. It cites customer demand. Now answer it, in the request, before it's written: the phones open at 8 and nobody takes those calls now; I'd take them. The 4 to 5 queue is already covered on the rota. A request that says that isn't asking the team leader to imagine how it could work. It's already done the imagining. To say no, they have to disagree with something specific, and that's harder than saying "we need cover."</p>
+
+<p>Since 2024 you don't have to explain how your employer would cope. That was a good change: it means a bare request can't be thrown out as incomplete. But the law not asking for it doesn't mean it doesn't help. One honest line per likely reason is the difference between a request that's easy to refuse and one that isn't.</p>
+
+<h2>Make the yes reversible</h2>
+
+<p>The second reason requests get refused is that yes feels permanent, because it is. An agreed change is a change to your contract, with no right to go back. The manager isn't deciding whether 8 to 4 works this term; they're deciding forever, on a guess.</p>
+
+<p>That's a one-way door, and people are rightly slow at those (<a href="/models#reversibility">reversibility</a>). So turn it into a two-way door: offer a trial. Twelve weeks, a review meeting before it ends, and the change carries on unless there's a real problem. The reasons that rest on guesses (quality, performance, customer demand) become things you can test instead of argue. Yes becomes cheap to say.</p>
+
+<p>The same logic cuts the other way for you. If you might want your old hours back, when your child starts secondary school or a treatment ends, a permanent change is a one-way door on your side. Ask for a fixed end date instead, and you go back without a new request.</p>
+
+<h2>When the no arrives anyway</h2>
+
+<p>Alex's refusal has a flaw: nobody consulted them, and that's been a breach since April 2024. The reason itself, customer demand, is on the list, so the appeal answers it with the 8 o'clock calls and the rota, offers the twelve-week trial, and names the missing meeting plainly. There's no legal right of appeal, but the Acas Code says employers should offer one, and it still has to fit inside the two months.</p>
+
+<p>The legal remedy for the procedure alone is small, up to eight weeks' pay with a week capped at £751. The bigger levers are elsewhere. A refusal that stops a parent working around childcare can be indirect sex discrimination, which is uncapped. A change asked for because of a disability is a reasonable adjustment, which has no list of eight reasons and no two-a-year limit. And from autumn 2027, under the Employment Rights Act 2025, a refusal will also have to be reasonable.</p>
+
+<p>Alex should appeal within 14 days, and not wait for the appeal before contacting Acas if it goes nowhere: three months less a day from the refusal is the safe line.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Be exact.</strong> "8am to 4pm, Monday to Friday" beats "a bit more flexibility." A vague request is easy to refuse.</li>
+<li><strong>Write their no first.</strong> Name the two or three reasons they're likeliest to give for this change, and put one line of answer to each in the request.</li>
+<li><strong>Offer a trial.</strong> Or a fixed end date, if you might want to go back.</li>
+<li><strong>Date it.</strong> Two months from the day it arrives. Chase two weeks before.</li>
+<li><strong>If it's no, check how.</strong> Did they talk to you first? Is the reason one of the eight? Is it based on facts that are wrong? Then appeal, answering the reason they gave.</li>
+</ul>
+
+<p>The line to keep: <em>I write their no before I ask, and answer it in the request. I offer a trial so yes isn't forever, and I put the two-month date in my calendar the day I send it.</em></p>
+
+<p>There's a <a href="/flexible">tool for this</a> on the site. You say what you're asking for and where you are with it. It lists the reasons they're likeliest to give and what to say first, writes the request, dates the decision, checks a refusal against the rules and writes the appeal. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

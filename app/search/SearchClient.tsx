@@ -458,6 +458,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Flexible working: ask so it's hard to refuse, and what if they say no?",
+    href: "/flexible",
+    snippet:
+      "Different hours, fewer days, working from home, term-time: the reasons an employer is likeliest to give and what to say first, the statutory request, the two-month date, and the appeal if they say no.",
+    meta: "Flexible working — statutory request, refusal, appeal, eight business reasons",
+    titleText:
+      "flexible working request statutory request flexible working letter template ask to change hours change my working pattern part-time reduce hours fewer days four day week compressed hours 9 day fortnight start earlier finish earlier school run childcare hours work from home hybrid working home working request term-time working job share return from maternity leave parental leave day one right two requests 12 months two month decision refused flexible working rejected flexible working refusal appeal eight business reasons customer demand reorganise work additional costs consult meeting acas code of practice employment rights act 1996 part 8a 80f 80g 80h tribunal eight weeks pay £751 reasonable adjustment disability indirect sex discrimination employment rights act 2025 reasonable refusal autumn 2027 trial period".toLowerCase(),
+    bodyText:
+      "flexible working: ask so it's hard to refuse, and what if they say no? (/flexible): for employees in great britain, with a cautious read for northern ireland. since 6 april 2024 any employee can make a statutory request for flexible working from their first day: different hours, fewer days, compressed hours, working from home, term-time, a job share. two requests in any 12 months, one at a time. the request must be in writing, dated, say it is a statutory request, the change and when it should start, and any earlier request. the employer has two months from the day it arrives to decide, including any appeal, unless you agree to extend. they must consult you before refusing, and may refuse only for one of eight business reasons: extra costs, customer demand, unable to reorganise work among staff, unable to recruit, quality, performance, not enough work when you want to work, planned structural changes. an agreed change is permanent unless you agree a trial or an end date. a tribunal can award up to eight weeks' pay, a week capped at £751 from april 2026 (£6,008). a refusal that hits childcare can be indirect sex discrimination; a change for a disability is a reasonable adjustment under the equality act 2010, with no cap. from autumn 2027 under the employment rights act 2025 a refusal must also be reasonable. lists the reasons an employer is likeliest to give for the change you want and a line to answer each, writes the statutory request, dates the decision and chaser, checks a refusal (no consultation, reason not on the list, wrong facts, late), dates the safe day to contact acas (three months less a day), and writes the appeal with a trial offered. worked example: alex, refused 8 to 4 for the school run without a meeting. nothing is sent anywhere. pairs with the pre-mortem and reversibility models and the essay write their no first.",
+  },
+  {
+    type: "Tool",
     title: "Tax back on work costs: what can you claim, and for which years?",
     href: "/workcosts",
     snippet:

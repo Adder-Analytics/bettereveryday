@@ -952,6 +952,18 @@ export const tools: Tool[] = [
     essays: ["the-file-theyve-already-read"],
   },
   {
+    id: "flexible",
+    href: "/flexible",
+    name: "Flexible Working: Ask So It's Hard to Refuse, and What If They Say No?",
+    short: "Flexible working",
+    when: "You want to start at 8 and leave at 4 for the school run, or drop to four days, or work from home twice a week. You're about to send a two-line email, or you already did, and the answer came back in two lines too: no, \"we need full cover.\" Nobody sat down with you.",
+    ask: "How do I ask so it's hard to say no, and if they've said no, was it done properly?",
+    does: "For employees in Great Britain (with a cautious read for Northern Ireland). A day-one right since April 2024: two statutory requests in any 12 months, one at a time; two months to decide, appeal included; no refusal without consulting you first, and only for one of eight business reasons. Before you ask: lists the reasons they're likeliest to give for what you're asking (customer demand for different hours, reorganising work for fewer days, quality and performance for working from home) with a line to answer each in the request, warns that an agreed change is permanent unless you ask for a trial or an end date, and writes the statutory request with everything the law requires. Waiting: dates the decision and the chaser, and says when it's late. Refused: checks the refusal (no consultation, a reason not on the list, wrong facts, too late), dates the safe day to contact Acas, notes the uncapped routes (childcare and indirect sex discrimination, disability and reasonable adjustments), and writes the appeal with a trial offered. Agreed: asks for it in writing.",
+    payoff: "now",
+    models: ["pre-mortem", "reversibility"],
+    essays: ["write-their-no-first"],
+  },
+  {
     id: "dismissed",
     href: "/dismissed",
     name: "Dismissed: Do You Have a Claim, and By When?",
@@ -1332,8 +1344,8 @@ export const toolGroups: ToolGroup[] = [
     id: "work",
     title: "Work and Universal Credit: the payslip, the award and what it opens, off sick, let go",
     blurb:
-      "The tax code on your payslip is wrong and nobody's checked, or you wash your own uniform and drive your own car for work and nobody's mentioned it's a tax claim, or you're on Universal Credit and one month's payment drops by hundreds because two paydays landed in it, or the award opens school meals, cheaper broadband and free prescriptions nobody mentioned, or you're off sick and the payslip looks thin, or you've been dismissed and don't know if you can do anything, or you're being made redundant and the money on the way out is worked out by hand. Tax codes are a running total that closes on 5 April, sick pay changed in April 2026, tribunal deadlines in October, unfair dismissal in January 2027; holiday, notice and redundancy pay have rules most payslips get wrong. These check each one against what the law gives you, date what's due, and write the letters.",
-    toolIds: ["taxcode", "workcosts", "uc", "unlocks", "sick", "dismissed", "redundancy", "leaving"],
+      "The tax code on your payslip is wrong and nobody's checked, or you wash your own uniform and drive your own car for work and nobody's mentioned it's a tax claim, or you're on Universal Credit and one month's payment drops by hundreds because two paydays landed in it, or the award opens school meals, cheaper broadband and free prescriptions nobody mentioned, or you're off sick and the payslip looks thin, or you asked to change your hours and got a two-line no, or you've been dismissed and don't know if you can do anything, or you're being made redundant and the money on the way out is worked out by hand. Tax codes are a running total that closes on 5 April, sick pay changed in April 2026, tribunal deadlines in October, unfair dismissal in January 2027; holiday, notice and redundancy pay have rules most payslips get wrong. These check each one against what the law gives you, date what's due, and write the letters.",
+    toolIds: ["taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "redundancy", "leaving"],
   },
   {
     id: "caring",
