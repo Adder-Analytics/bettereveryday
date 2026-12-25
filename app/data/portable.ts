@@ -802,6 +802,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the work costs you were claiming tax relief on" : null),
   },
   {
+    key: "flexible:v1",
+    tool: "Flexible working: ask so it's hard to refuse, and what if they say no?",
+    href: "/flexible",
+    label: "The change you're asking for, where the request is, and the names for the letters",
+    describe: (raw) => (parse(raw) ? "a flexible working request" : null),
+  },
+  {
     key: "taxcode:v1",
     tool: "Is your tax code right?",
     href: "/taxcode",

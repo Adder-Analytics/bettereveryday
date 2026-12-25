@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1372,6 +1372,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "monthly",
             note: "If you'll be on SSP for a while, see which monthly costs are worth pausing until your pay is back.",
+          },
+        },
+      },
+      {
+        id: "flexible",
+        label: "I want to change my hours or work from home, or I asked and they said no.",
+        detail: "Different start and finish times for the school run, fewer days, home working, term-time, and a two-line refusal.",
+        rec: {
+          toolId: "flexible",
+          because:
+            "Every employee can ask from day one, twice a year. The employer has two months, must talk to you before refusing, and can refuse only for one of eight business reasons. It lists the ones they're likeliest to give for what you're asking and what to say first, writes the request with a trial offered, dates the decision, and checks a refusal and writes the appeal.",
+          then: {
+            toolId: "childcare",
+            note: "If your hours change, check what it does to the free hours and Tax-Free Childcare.",
           },
         },
       },

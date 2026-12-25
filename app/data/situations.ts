@@ -2300,6 +2300,28 @@ export const situations: Situation[] = [
     essays: ["every-key-has-its-own-clock"],
   },
   {
+    id: "flexible-refused",
+    title: "You asked to change your hours and got a two-line no",
+    scene:
+      "The after-school club closes at 5:30 and the drive takes forty minutes, so you emailed your team leader asking to work 8 to 4 instead of 9 to 5. Twelve days later: no, \"we need full cover until 5pm.\" Nobody sat down with you, and nobody asked who takes the calls at 8.",
+    question: "Is that the end of it, and how would I ask so it's harder to say no?",
+    models: [
+      {
+        id: "pre-mortem",
+        move: "Imagine the refusal before you send the request. The law allows eight reasons, and for any one change two or three are obvious. Answer them in the request, one line each, and the no has to disagree with something specific.",
+      },
+      {
+        id: "reversibility",
+        move: "An agreed change is permanent, so the manager is deciding forever on a guess. Offer a twelve-week trial with a review, and yes stops being a one-way door.",
+      },
+    ],
+    tool: {
+      id: "flexible",
+      move: "It checks the refusal (refusing without consulting you has been a breach since April 2024), dates the safe day to contact Acas, and writes the appeal answering their reason with a trial offered.",
+    },
+    essays: ["write-their-no-first"],
+  },
+  {
     id: "off-sick",
     title: "You're off sick and the payslip looks thin",
     scene:
@@ -2761,6 +2783,7 @@ export const situationGroups: SituationGroup[] = [
       "uc-two-paydays",
       "uc-unlocks",
       "off-sick",
+      "flexible-refused",
       "dismissed",
       "someone-has-died",
       "baby-on-the-way",
