@@ -5274,6 +5274,62 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/flexible">tool for this</a> on the site. You say what you're asking for and where you are with it. It lists the reasons they're likeliest to give and what to say first, writes the request, dates the decision, checks a refusal against the rules and writes the appeal. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "the-clock-is-their-only-excuse",
+    title: "The Clock Is Their Only Excuse",
+    date: "2026-12-26",
+    excerpt:
+      "Sam's train was late five times in five weeks and Sam never claimed, because each delay felt like a few pounds and it was \"a signal failure\" anyway. Delay Repay doesn't care whose fault it was. Its only defence is the 28-day clock, and how small each claim feels.",
+    readTime: 5,
+    tags: ["decisions", "psychology"],
+    content: `<p>Sam commutes from Reading to Paddington on an annual season ticket that cost £5,104. In five weeks the train was late five times: twenty minutes on a Tuesday, forty on a Thursday, an hour and ten one evening. Each time, Sam thought about claiming, pictured the form asking for a photo of the ticket and the exact departure time, and decided it wasn't worth it for a few pounds. And the announcement had said "a signal failure", so it probably wasn't the train company's fault anyway.</p>
+
+<p>Both of those thoughts are wrong, and the scheme is built so that most people have them.</p>
+
+<h2>No excuse clause</h2>
+
+<p>When a flight is late, the airline can refuse to pay if the cause was "extraordinary circumstances": bad weather, air traffic control, a strike by someone else. Much of the fight over flight compensation is about that clause, and the airline's first reply often leans on it.</p>
+
+<p>Delay Repay has nothing like it. On National Rail in Great Britain, the train company pays whatever caused the delay: weather, a signal failure, a trespasser on the line, another company's broken-down train. The delay is measured at the station on your ticket against the timetable, and that's the whole test. "It wasn't our fault" isn't a reason to refuse, and a company that refuses on that ground is wrong.</p>
+
+<p>So the cause, which feels like the important question, doesn't matter at all. What matters is the date. The claim has to reach the company within 28 days of the journey. After that, they can say no, and usually do.</p>
+
+<h2>The clock is a system that forgets</h2>
+
+<p>Some systems keep a <a href="/models#running-totals">running total</a>: fix the input late and every past error corrects itself. A PAYE tax code works like that until 5 April. Others settle each period on its own and forget, so an error left in March stays in March.</p>
+
+<p>Delay Repay is the second kind, on a rolling 28-day window. Each delay starts its own clock, and every day the oldest one falls off. There's no catching up at the end of the year. A commuter who means to "sort out the claims at some point" is, without noticing, writing off a delay every week or so.</p>
+
+<p>When Sam finally ran the numbers, the first delay was already 34 days old. That one was gone.</p>
+
+<h2>Pennies, added up</h2>
+
+<p>The second thought, that it isn't worth it, is the one the scheme depends on. People treat small amounts differently from large ones. Elke Weber and Gretchen Chapman studied what's called the peanuts effect: people take gambles over small stakes that they'd refuse over large ones, because small sums don't feel as if they count. A claim worth £2.75 feels like nothing, and a two-minute form feels expensive next to it.</p>
+
+<p>Here's the sum the form doesn't show. Most companies count an annual season as 464 single journeys, so Sam's ticket is worth £11 a journey. A 15 to 29 minute delay pays a quarter of that, £2.75. Thirty to 59 minutes pays half, £5.50. An hour or more pays the whole £11. The four delays still inside 28 days come to £22. If the last four weeks were typical, a year of them is about £286: more than five per cent of the ticket, for what adds up to a few minutes a week on a phone.</p>
+
+<p>That's the <a href="/models#sludge">sludge</a> doing its job. Friction doesn't have to stop you; it only has to make each claim feel slightly more trouble than it's worth, and then wait 28 days. Surveys keep finding that fewer than half of the passengers who could claim actually do. The government has promised automatic compensation under Great British Railways, but with no date yet, so the 28 days are still yours to watch.</p>
+
+<h2>Claim from the platform</h2>
+
+<p>The fix isn't willpower. It's moving the decision to the moment it's cheapest. An <a href="/models#implementation-intentions">implementation intention</a> is a plan with a trigger in it: when this happens, I'll do that. "I'll claim at the weekend" has no trigger, and the weekend is when you're least likely to remember Tuesday's 07:32. "When I'm fifteen minutes late at my station, I claim before I leave the platform" has a trigger that arrives on its own, in the place where all the details are fresh: the train, the time, the ticket in your hand.</p>
+
+<p>Two small things make that plan work. Bookmark the company's claim form on your phone. And keep a photo of your season ticket in the same place, so the form's hardest question takes one tap.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Ignore the cause.</strong> Weather, signals, trespass, another company's train: Delay Repay pays the same.</li>
+<li><strong>Price it properly.</strong> On a season, divide the cost by the journeys it counts as (464 for an annual, 40 for a monthly, 10 for a weekly). Then it's 25%, 50% or 100% of that, from 15, 30 and 60 minutes.</li>
+<li><strong>Watch the clock, not the total.</strong> Each delay has its own 28 days. The one to claim first is the oldest.</li>
+<li><strong>Didn't travel?</strong> If the train was cancelled or delayed and you stayed home, the whole unused ticket comes back with no fee, Advance tickets included.</li>
+<li><strong>If they refuse, answer the reason.</strong> Appeal, then complain. After 40 working days, or a final response, the Rail Ombudsman takes it, free.</li>
+</ul>
+
+<p>The line to keep: <em>fifteen minutes late at my station, I claim it before I leave the platform, every time. The cause doesn't matter; the 28 days do.</em></p>
+
+<p>There's a <a href="/train">tool for this</a> on the site. You say what ticket you have, what it cost and how late each train was. It prices each delay to the penny, shows the day each claim runs out and what a year of them adds up to, and writes the refund, the complaint and the Ombudsman summary if you need them. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

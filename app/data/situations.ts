@@ -1174,6 +1174,28 @@ export const situations: Situation[] = [
     essays: ["ask-once-in-writing-with-a-date"],
   },
   {
+    id: "train-late-again",
+    title: "Your train is late again, and you've never once claimed",
+    scene:
+      "Annual season, Reading to Paddington, £5,104. Twenty minutes late on Tuesday, forty on Thursday, an hour and ten one evening last week. Each time you think about the claim form, it seems like a lot of bother for a few pounds, and anyway it was \"a signal failure\", so probably not their fault.",
+    question: "Is it worth claiming, and how do I stop missing them?",
+    models: [
+      {
+        id: "sludge",
+        move: "The form, the photo, the 28 days: that friction is the scheme's real defence, because the cause isn't one. Delay Repay pays for weather and signal failures too. Make each claim a two-minute job and the defence is gone.",
+      },
+      {
+        id: "implementation-intentions",
+        move: "\"When I'm fifteen minutes late at my station, I claim before I leave the platform.\" A trigger in the place where it happens beats a plan to catch up at the weekend, which is how the 28 days run out.",
+      },
+    ],
+    tool: {
+      id: "train",
+      move: "It prices each delay from the season (the cost divided by 464 for an annual), shows the day each claim runs out and what has already gone, and adds up what a year of them is worth: for Sam, about £286, not a few pounds.",
+    },
+    essays: ["the-clock-is-their-only-excuse"],
+  },
+  {
     id: "deposit-deductions",
     title: "You've moved out, and the landlord wants most of your deposit",
     scene:
@@ -2754,6 +2776,7 @@ export const situationGroups: SituationGroup[] = [
       "something-went-wrong",
       "insurance-claim-refused",
       "flight-went-wrong",
+      "train-late-again",
       "deposit-deductions",
       "parking-ticket",
       "speeding-letter",
