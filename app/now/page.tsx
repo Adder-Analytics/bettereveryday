@@ -78,6 +78,29 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              An annual season at £5,104, and five delays in five weeks that
+              never got claimed because each felt like pennies.{" "}
+              <Link
+                href="/train"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Train delays
+              </Link>{" "}
+              prices each one to the penny, keeps a log with{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the day each claim runs out
+              </span>
+              , adds up what a year of them is worth, and writes the refund,
+              the complaint and the Rail Ombudsman summary. A new{" "}
+              <Link
+                href="/writing/the-clock-is-their-only-excuse"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A request to work 8 to 4 for the school run, and a two-line no:
               &ldquo;we need full cover.&rdquo;{" "}
               <Link
@@ -143,31 +166,6 @@ export default function Now() {
               letter. A new{" "}
               <Link
                 href="/writing/the-name-on-the-booking"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Broadband sold as &ldquo;at least 30 Mbps&rdquo; that gives 9,
-              14 months left, and an exit fee that looks like £476.{" "}
-              <Link
-                href="/broadband"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Phone and broadband
-              </Link>{" "}
-              finds{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the free ways out of the contract
-              </span>
-              {" "}(a speed below the guarantee, a price rise it didn&rsquo;t set
-              out, the first 14 days, the end of the term), works out the
-              compensation for faults and missed engineers, does the sum on
-              leaving, and writes the message. A new{" "}
-              <Link
-                href="/writing/the-doors-in-the-contract"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

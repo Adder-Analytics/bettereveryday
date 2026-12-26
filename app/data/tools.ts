@@ -508,6 +508,18 @@ export const tools: Tool[] = [
     essays: ["ask-once-in-writing-with-a-date"],
   },
   {
+    id: "train",
+    href: "/train",
+    name: "Train Late or Cancelled: What's Delay Repay Worth, and by When?",
+    short: "Train delays",
+    when: "The 07:32 was twenty minutes late into the city, again, and an hour late one night last week. You meant to claim, but the form wants a photo of the ticket and it never seems worth it for a few pounds. Or the train was cancelled and you didn't go, or the company refused, paid less, or went quiet.",
+    ask: "What is each delay worth, when does the claim run out, and what do I send if they say no?",
+    does: "For National Rail in Great Britain. Delay Repay pays whatever caused the delay, with no excuse clause, so the only defence is the 28-day clock. Prices each delay to the penny: on a single 25%, 50% or 100% of the fare from 15, 30 and 60 minutes; on a return each leg at 12.5%, 25%, 50%, and the whole return at two hours; on a season, the journey value (weekly ÷ 10, monthly ÷ 40, annual ÷ 464, Flexi ÷ 16) at the same rates, with the double two-hour rate some companies pay shown alongside. Keeps a log of delays with the day each claim runs out, what's already gone, and what a year like the last four weeks adds up to. Didn't travel: the fee-free refund of the unused ticket, Advance included. Refused, underpaid or ignored: the complaint answering their reason (the cause, the minutes, the proof, the date), extra costs under the Consumer Rights Act 2015, the date 40 working days on when the Rail Ombudsman can take it, and the summary for its form.",
+    payoff: "now",
+    models: ["sludge", "implementation-intentions"],
+    essays: ["the-clock-is-their-only-excuse"],
+  },
+  {
     id: "deposit",
     href: "/deposit",
     name: "Get Your Deposit Back",
@@ -1329,8 +1341,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a train that was late again and the claim you never got round to, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
     compact: true,
   },
   {

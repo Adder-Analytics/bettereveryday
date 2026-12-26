@@ -326,6 +326,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Train late or cancelled: what's Delay Repay worth, and by when?",
+    href: "/train",
+    snippet:
+      "Fifteen minutes late at your station, whatever the cause. What each delay is worth to the penny on a single, return or season ticket, the day each claim runs out, the refund if you didn't travel, and the Rail Ombudsman if they say no.",
+    meta: "Train delays — Delay Repay, season tickets, refunds, Rail Ombudsman",
+    titleText:
+      "train delayed train late train cancelled train delay compensation delay repay delay repay 15 delay repay 30 dr15 dr30 claim delay repay how much delay repay season ticket delay repay annual season monthly season weekly season flexi season 464 journeys 40 journeys commuter late train compensation rail compensation rail refund train ticket refund cancelled train refund advance ticket refund no admin fee national rail conditions of travel 28 days claim deadline missed connection strike emergency timetable signal failure trespass weather not their fault delay repay refused delay repay rejected delay repay not paid underpaid rail ombudsman deadlock letter 40 working days train company complaint consumer rights act 2015 taxi hotel stranded last train cancelled realtime trains great british railways automatic compensation".toLowerCase(),
+    bodyText:
+      "train late or cancelled: what's delay repay worth, and by when? (/train): for national rail in great britain. delay repay pays whatever caused the delay, with no extraordinary circumstances clause: weather, signal failures, trespass and other companies' trains all count. most companies pay from 15 minutes (delay repay 15), some from 30. on a single: 25% of the fare for 15 to 29 minutes, 50% for 30 to 59, 100% for 60 or more. on a return each leg counts: 12.5%, 25% and 50% of the return fare, and 100% at two hours. on a season ticket the journey value is the price divided by 10 (weekly), 40 (monthly), 464 (annual) or 16 (flexi season), then the same rates; some companies pay double at two hours. the claim must reach the company within 28 days. delay is measured at the station on your ticket, against the timetable (on strike days usually the emergency timetable). didn't travel because the train was cancelled or delayed: a full refund of the unused ticket with no admin fee, advance tickets included. refused, underpaid or ignored: appeal, then complain; after 40 working days or a final deadlock response the rail ombudsman takes it free, within 12 months. extra costs like a taxi or hotel can be asked for under the consumer rights act 2015. keeps a log of delays with each deadline, what's already lost, and what a year like the last four weeks adds up to, with a calendar file (.ics). worked example: sam's £5,104 annual season, reading to paddington, £11 a journey, about £286 a year. nothing is sent anywhere. pairs with the sludge and implementation intentions models and the essay the clock is their only excuse.",
+  },
+  {
+    type: "Tool",
     title: "Flight delayed or cancelled",
     href: "/flight",
     snippet:

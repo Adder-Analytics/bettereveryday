@@ -484,6 +484,15 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "a flight compensation claim in progress" : null),
   },
   {
+    key: "train:v1",
+    tool: "Train late or cancelled: what's Delay Repay worth, and by when?",
+    href: "/train",
+    label: "Your ticket, the log of delays and where each claim has got to",
+    answerNow: true,
+    subject: subjectField("route"),
+    describe: (raw) => (parse(raw) ? "a log of train delays to claim" : null),
+  },
+  {
     key: "parking:v1",
     tool: "Parking ticket: pay or appeal?",
     href: "/parking",

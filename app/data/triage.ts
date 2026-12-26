@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -770,6 +770,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "rule",
             note: "Three hours late, claim it that week, money not vouchers. Decide that once.",
+          },
+        },
+      },
+      {
+        id: "train",
+        label: "My train was late or cancelled, or the company won't pay my Delay Repay claim.",
+        detail: "Fifteen minutes late again on a season ticket, a cancelled train you didn't take, a claim refused because \"it wasn't our fault\".",
+        rec: {
+          toolId: "train",
+          because:
+            "Delay Repay pays whatever caused the delay, from 15 minutes at most companies, but only if the claim reaches them within 28 days. It prices each delay to the penny, singles, returns and seasons, dates each deadline, writes the refund if you didn't travel, and the complaint and the Rail Ombudsman summary if they say no.",
+          then: {
+            toolId: "rule",
+            note: "Fifteen minutes late, claim it before you leave the platform. Decide that once.",
           },
         },
       },
