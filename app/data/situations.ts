@@ -1560,6 +1560,32 @@ export const situations: Situation[] = [
     essays: ["two-mays"],
   },
   {
+    id: "school-place-refused",
+    title: "Offer day named the wrong school, and you're writing the appeal",
+    scene:
+      "Jordan is 10 and has dyslexia. Hillcrest, a 25-minute walk away, has a literacy base with a specialist teacher. The offer is Northgate: two buses, 55 minutes each way. The appeal draft so far: Hillcrest is outstanding, it's close, and all Jordan's friends are going there.",
+    question: "What should the appeal actually say?",
+    models: [
+      {
+        id: "attribute-substitution",
+        move: "\"Is Hillcrest a good school?\" is the easy question, and most appeals answer it. The panel's question is harder: why does Jordan need Hillcrest rather than Northgate? Put every reason through that, and \"outstanding\" drops out.",
+      },
+      {
+        id: "base-rates",
+        move: "About one heard secondary appeal in five succeeds in England, and infant class size appeals far fewer. Start there, then ask what moves your case above the average: a mistake in their working, or a need only this school meets, with a document behind it.",
+      },
+      {
+        id: "burden-of-proof",
+        move: "At stage one it's the school that has to show one more child would do real harm. Ask how many are in the year group, whether it has gone over its number before, and what exactly the harm would be.",
+      },
+    ],
+    tool: {
+      id: "admission",
+      move: "It tests each of Jordan's reasons: the literacy base, strong (only Hillcrest has it, and there's a report); the journey, fair; friends, weak; \"outstanding\", no weight. Then it writes the statement with the two that count, dates the deadline in school days, and drafts the request for the allocation numbers.",
+    },
+    essays: ["why-this-school-not-school"],
+  },
+  {
     id: "exclusion-short-ones",
     title: "The school keeps suspending your child, a few days at a time",
     scene:
@@ -2811,6 +2837,7 @@ export const situationGroups: SituationGroup[] = [
       "someone-has-died",
       "baby-on-the-way",
       "childcare-codes",
+      "school-place-refused",
       "ehcp-refused",
       "exclusion-short-ones",
       "transport-section-i",

@@ -736,6 +736,18 @@ export const tools: Tool[] = [
     essays: ["every-short-one-counts"],
   },
   {
+    id: "admission",
+    href: "/admission",
+    name: "Refused a School Place: Can You Win the Appeal, and What Do You Write?",
+    short: "School place appeal",
+    when: "Offer day, and the email names a school two buses away, or none you asked for. Or you've moved house mid-year and the school down the road says it's full. You start the appeal the way you'd explain it to a friend: it's outstanding, it's close, all their friends are going.",
+    ask: "Can we win, what does the panel actually weigh, and what do I write by when?",
+    does: "For state schools in England (School Admission Appeals Code 2022). Says which test the panel applies: the two-stage test (were the rules applied correctly, and would one more child prejudice the school, which the school must show; then your child's case for this school weighed against that), or, in Reception to Year 2 where the class would go over 30, the narrow infant class size grounds (a mistake that cost you the place, or a decision no reasonable authority would make; personal reasons can't be weighed). Dates the deadline (at least 20 school days from being told, skipping bank holidays and the holiday you enter), the hearing (within 40 school days of the deadline, or 30 of lodging in-year) and the decision (5 school days). Points you at the mistakes worth checking first (distance, sibling, catchment, faith evidence, a late application, looked-after priority). Tests each reason against the panel's real question, \"why this school and not the offered one?\", and with proof: strong, fair, weak, or no weight (\"it's outstanding\"). Writes the request for the allocation numbers, the appeal statement with only the reasons that count, the waiting list letter and, after a loss, the complaint about how the hearing was run (DfE for academies, the Local Government Ombudsman for council schools). With an EHC plan, says not to appeal but to ask for the school to be named. Calendar file (.ics); success rates (about 1 in 5 heard appeals). Wales, Scotland and Northern Ireland get a pointer.",
+    payoff: "now",
+    models: ["attribute-substitution", "base-rates", "burden-of-proof"],
+    essays: ["why-this-school-not-school"],
+  },
+  {
     id: "transport",
     href: "/transport",
     name: "School Transport: Will the Council Pay, and What Do You Write?",
@@ -1375,10 +1387,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "new-baby",
-    title: "Children: a baby, childcare, support at school, exclusions, school transport, disability, and maintenance after separating",
+    title: "Children: a baby, childcare, a school place, support at school, exclusions, school transport, disability, and maintenance after separating",
     blurb:
-      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. Or the school keeps sending your child home, a few days at a time, and none of it seems worth objecting to; the law counts the days together. Or the council won't pay for the journey to the school your child needs; for a child with an EHC plan, that was usually settled in one sentence of the plan. Or your child needs far more looking after than other children their age, and nobody has said that's what Disability Living Allowance is for. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
-    toolIds: ["baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance"],
+      "Maternity and paternity pay are decided by a week months before the due date that nobody marks, and the claims after the birth are only backdated a few months. Then the nursery bill starts, and the help with it (the 30 funded hours and Tax-Free Childcare) depends on a code issued before the term and an account reconfirmed every three months. Or you've separated, and the maintenance was settled with a round number in a hard week; there's a published formula behind every arrangement, and either of you can ask for it. Or your child is struggling at school and every answer about an EHC plan is no; the legal test is lower than you're told, and the council's timetable is fixed. Or offer day named a school you didn't want, and the appeal you're drafting argues that your first choice is a good school; the panel is asking why your child needs that one and not the one offered. Or the school keeps sending your child home, a few days at a time, and none of it seems worth objecting to; the law counts the days together. Or the council won't pay for the journey to the school your child needs; for a child with an EHC plan, that was usually settled in one sentence of the plan. Or your child needs far more looking after than other children their age, and nobody has said that's what Disability Living Allowance is for. These count back from the dates, price each one, set the law beside what you've been told, and work out the figure the rule would set.",
+    toolIds: ["baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance"],
   },
   {
     id: "money-calls",

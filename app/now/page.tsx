@@ -78,6 +78,28 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              Offer day named a school two buses away, and an appeal that argues the first choice is
+              &ldquo;outstanding&rdquo;.{" "}
+              <Link
+                href="/admission"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                School place appeal
+              </Link>{" "}
+              says which test the panel applies, checks for a mistake first, tests each reason against{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                why this school and not the one offered
+              </span>
+              , dates the deadline in school days, and writes the statement. A new{" "}
+              <Link
+                href="/writing/why-this-school-not-school"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               An annual season at £5,104, and five delays in five weeks that
               never got claimed because each felt like pennies.{" "}
               <Link
@@ -142,30 +164,6 @@ export default function Now() {
               about to close, and writes the claim. A new{" "}
               <Link
                 href="/writing/one-year-falls-off-each-april"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A beachfront hotel swapped seven weeks out for one &ldquo;of a
-              similar standard&rdquo; inland, and ten days to object.{" "}
-              <Link
-                href="/holiday"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Package holiday
-              </Link>{" "}
-              reads a surcharge, a change, a cancellation or a holiday that
-              wasn&rsquo;t as booked against the rules, shows{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                when it&rsquo;s your choice and your money back in 14 days, not a voucher
-              </span>
-              , works out the 8% line or a fair price reduction, and writes the
-              letter. A new{" "}
-              <Link
-                href="/writing/the-name-on-the-booking"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

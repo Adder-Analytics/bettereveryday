@@ -98,6 +98,7 @@ const essayGroups: EssayGroup[] = [
       "the-desk-is-not-the-decision",
       "two-mays",
       "every-short-one-counts",
+      "why-this-school-not-school",
       "the-bus-is-booked-in-section-i",
       "they-dont-know-until-its-written",
       "the-first-no-is-a-draft",

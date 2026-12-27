@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -938,6 +938,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "dla",
             note: "If your child needs far more looking after than others their age, check Disability Living Allowance: it needs no diagnosis either, and it opens Carer's Allowance.",
+          },
+        },
+      },
+      {
+        id: "admission",
+        label: "My child was refused a place at the school we wanted, and I want to appeal.",
+        detail: "Offer day named a school two buses away, or a move mid-year and every school nearby says it's full. Or the appeal was heard and lost.",
+        rec: {
+          toolId: "admission",
+          because:
+            "The panel isn't asking whether the school is good; it's asking why your child needs this one and not the one offered, and in Reception to Year 2 it can barely weigh reasons at all. It checks for a mistake first, tests each reason, dates the deadline in school days, and writes the statement.",
+          then: {
+            toolId: "transport",
+            note: "If the offered school is past the walking distance, the council may have to pay for the journey there.",
           },
         },
       },

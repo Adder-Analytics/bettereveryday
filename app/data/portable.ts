@@ -679,6 +679,15 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "an EHC plan request or appeal you were working on" : null),
   },
   {
+    key: "admission:v1",
+    tool: "Refused a school place: can you win the appeal, and what do you write?",
+    href: "/admission",
+    label: "The school, the dates, any mistakes and your reasons, tested",
+    answerNow: true,
+    subject: subjectField("wanted"),
+    describe: (raw) => (parse(raw) ? "a school place appeal you were preparing" : null),
+  },
+  {
     key: "exclusion:v1",
     tool: "Excluded from school: which meeting, which clock, and what do you write?",
     href: "/exclusion",
