@@ -5330,6 +5330,63 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/train">tool for this</a> on the site. You say what ticket you have, what it cost and how late each train was. It prices each delay to the penny, shows the day each claim runs out and what a year of them adds up to, and writes the refund, the complaint and the Ombudsman summary if you need them. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "why-this-school-not-school",
+    title: "Why This School, Not School",
+    date: "2026-12-27",
+    excerpt:
+      "Jordan's parent had four reasons for the appeal: dyslexia support, the journey, Jordan's friends, and an outstanding Ofsted. The panel was asking a question only two of them answered. Most appeals answer an easier one.",
+    readTime: 5,
+    tags: ["decisions", "psychology"],
+    content: `<p>Jordan is 10 and has dyslexia. On offer day the email named Northgate, two buses and 55 minutes away, and not Hillcrest, a 25-minute walk from home. That evening Jordan's parent started the appeal. It came easily: Hillcrest is rated outstanding. It's close. All of Jordan's friends are going there. And Hillcrest has a literacy base with a specialist teacher, which Jordan's primary school says is exactly what Jordan needs.</p>
+
+<p>Four reasons, all true. Two of them are close to useless, and the draft gave them as much space as the other two.</p>
+
+<h2>The question the panel is asking</h2>
+
+<p>An admission appeal panel in England doesn't ask whether Hillcrest is a good school, or whether Jordan's family would like a place there. In an ordinary appeal it asks two things. First: were the admission rules applied properly, and would one more child cause the school real harm? The school has to show that. Then, if it does: does this child's need for <em>this</em> school outweigh that harm?</p>
+
+<p>That second question has a hidden comparison in it. The panel isn't weighing Hillcrest against nothing. It's weighing Hillcrest against Northgate, the school Jordan already has. Every reason has to be about the difference between the two.</p>
+
+<p>Most first drafts don't answer that. They answer an easier question that sits right next to it: is this a school we want? Daniel Kahneman and Shane Frederick called this <a href="/models#attribute-substitution">attribute substitution</a>. Faced with a hard question, the mind answers an easier one and doesn't notice the swap. "Why does my child need this school rather than that one?" is hard. "Why do I like this school?" is easy, and feels like the same thing.</p>
+
+<h2>The substitution test</h2>
+
+<p>There's a simple way to catch it. Take each reason and ask: <em>could the offered school meet this just as well?</em> If yes, the reason doesn't help, however true it is.</p>
+
+<ul>
+<li><strong>"It's outstanding."</strong> Every school is expected to teach Jordan well. The panel won't rank schools by Ofsted grade, and "better" isn't a need. No weight.</li>
+<li><strong>"Jordan's friends are going."</strong> Friends matter. But Jordan can make friends at Northgate, and nothing is in writing. Weak, unless there's a documented reason, like bullying, that makes the offered school a problem.</li>
+<li><strong>"The journey."</strong> A real difference: a 25-minute walk on lit roads against two buses leaving before 7.40. Fair, and stronger with the route and times printed out.</li>
+<li><strong>"The literacy base."</strong> Hillcrest has it and Northgate doesn't, and an educational psychologist's report says Jordan needs that kind of support. Strong.</li>
+</ul>
+
+<p>Two reasons survive. The statement that leads with them, and leaves the others out, is shorter and much better. A panel hearing a dozen appeals in a day remembers one clear need with a document behind it. Four reasons, two of them weak, make the strong ones look like more of the same.</p>
+
+<h2>Start from the real odds</h2>
+
+<p>It helps to know the <a href="/models#base-rates">base rate</a>. In 2024/25, about one in five heard secondary appeals in England (19.9%) and slightly fewer primary ones (17.7%) went the parent's way. Appeals for Reception to Year 2, where the law limits classes to 30 per teacher, succeed far less often. There the panel can't weigh personal reasons at all. It can only ask whether the rules were applied correctly, whether the class really would go over 30, or whether the refusal was one no reasonable authority would make.</p>
+
+<p>So the average appeal usually loses. What lifts a case above the average is one of two things. The first is a mistake: a distance measured from the wrong point, a sibling not counted, faith evidence lost, an on-time application logged as late. If the rules weren't applied properly and the child would have got a place, the appeal can be won before any reasons are weighed. It's the only route that works in an infant class appeal, and the reason to ask for the allocation figures before writing anything else. The second is a need only this school meets, with proof.</p>
+
+<h2>Make them carry their part</h2>
+
+<p>At the first stage it's the school that has to show harm: the <a href="/models#burden-of-proof">burden of proof</a> sits with them. Parents often concede it without noticing, by opening with "I know the school is full, but..." Don't. Ask instead: how many are in the year group, and what's the admission number? Has the school taken more than that before, including on appeal last year? What exactly would one more child cost: which room, which lessons?</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Accept the offered place.</strong> It doesn't harm the appeal or the waiting list, and refusing it doesn't help.</li>
+<li><strong>Ask for their working.</strong> The criterion you were put in, the distance they used and how, the furthest distance offered.</li>
+<li><strong>Test every reason.</strong> Could the offered school meet it just as well? If yes, drop it.</li>
+<li><strong>Put a document behind each reason that's left.</strong> A report, a letter, the school's own web page, a printed route.</li>
+<li><strong>Watch the date.</strong> The deadline is at least 20 school days from being told. The Easter holidays fall inside it for a 1 March offer.</li>
+</ul>
+
+<p>The line to keep: <em>not why we want this school, but why my child needs it and what the offered school can't do. Every reason gets a document.</em></p>
+
+<p>There's a <a href="/admission">tool for this</a> on the site. You say which year the place is for and where you've got to. It tells you which test the panel will apply, dates the deadline in school days, shows the mistakes worth checking, tests each reason, and writes the request for the numbers and the appeal statement. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

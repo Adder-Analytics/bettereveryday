@@ -602,6 +602,18 @@ const docs: SearchDoc[] = [
   },
   {
     type: "Tool",
+    title: "Refused a school place: can you win the appeal, and what do you write?",
+    href: "/admission",
+    snippet:
+      "Offer day named the wrong school. Which test the panel applies, the deadline in school days, the mistakes to check first, and each reason tested against the panel's real question: why this school, and not the one offered?",
+    meta: "School admission appeals — offer day, infant class size, waiting lists",
+    titleText:
+      "school admission appeal school appeal admissions appeal appeal school place refused school place didn't get school place not offered first choice school offer day national offer day secondary school offer primary school offer reception place year 7 place in-year admission in year transfer moving school school full oversubscribed oversubscription criteria catchment distance measured sibling priority faith school appeal grammar school appeal selective school appeal infant class size appeal ks1 appeal class of 30 independent appeal panel two stage test prejudice balance of prejudice appeal statement appeal letter school appeal hearing waiting list position school appeal success rate lost school appeal complaint appeal panel local government ombudsman school complaints compliance unit school admission appeals code 2022 how to win a school appeal".toLowerCase(),
+    bodyText:
+      "refused a school place: can you win the appeal, and what do you write? (/admission): for state schools in england under the school admission appeals code 2022. two-stage appeals: stage one asks whether the admission arrangements were lawful and correctly applied and whether admitting another child would prejudice efficient education or use of resources, which the school must show; stage two weighs the child's case for this school against that prejudice. infant class size appeals (reception, year 1, year 2, classes of 30 per teacher): the panel can uphold only if admission wouldn't breach the limit, the arrangements were unlawful or wrongly applied and the child would have got a place, or the decision was one no reasonable authority would make; personal reasons like childcare, travel or work can't be weighed. the deadline is at least 20 school days from being told; main round appeals heard within 40 school days of the deadline, in-year within 30 school days of lodging; 10 school days' notice; decision within 5 school days. checks mistakes first: distance measurement, sibling, catchment or feeder, faith evidence, medical or social priority, late application, address, looked-after children. tests each reason with the substitution test (could the offered school meet it just as well?) and proof: strong, fair, weak or no weight. writes the request for allocation numbers, the appeal statement, the waiting list letter (lists kept at least to 31 december, ranked by criteria) and the maladministration complaint (dfe school complaints compliance unit for academies, local government and social care ombudsman for council schools). accept the offered place: it doesn't harm the appeal. with an ehc plan, ask for the school to be named instead. about 19.9% of heard secondary appeals and 17.7% of primary appeals succeeded in 2024/25. worked example: jordan, 10, dyslexia, hillcrest's literacy base. nothing is sent anywhere. pairs with the attribute substitution, base rates and burden of proof models and the essay why this school, not school.",
+  },
+  {
+    type: "Tool",
     title: "Excluded from school: which meeting, which clock, and what do you write?",
     href: "/exclusion",
     snippet:
