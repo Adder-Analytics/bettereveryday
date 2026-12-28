@@ -906,6 +906,15 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "a benefit decision being challenged" : null),
   },
   {
+    key: "overpaid:v1",
+    tool: "Told you were overpaid benefit: do you have to pay it back, and how fast?",
+    href: "/overpaid",
+    label: "The overpayment letter, what caused it and the rate you're paying",
+    answerNow: true,
+    subject: subjectField("what"),
+    describe: (raw) => (parse(raw) ? "a benefit overpayment being sorted out" : null),
+  },
+  {
     key: "repairs:v1",
     tool: "The landlord won't fix it: what now?",
     href: "/repairs",

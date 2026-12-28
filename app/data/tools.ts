@@ -784,6 +784,18 @@ export const tools: Tool[] = [
     essays: ["the-first-no-is-a-draft"],
   },
   {
+    id: "overpaid",
+    href: "/overpaid",
+    name: "Told You Were Overpaid Benefit: Do You Have to Pay It Back, and How Fast?",
+    short: "Benefit overpayment",
+    when: "A letter says you were overpaid Universal Credit, Pension Credit, PIP, Carer's Allowance or Housing Benefit: £2,140, to come out of your money each week from now on. Maybe you told them about the change months ago and nothing happened. Maybe it was their sum that was wrong. It reads like a debt already settled.",
+    ask: "Do I really owe it, can they take it back if it was their mistake, and how fast do I have to pay?",
+    does: "For Great Britain. Splits the letter into its three decisions, each with its own rule. Whether you were overpaid and by how much: a mandatory reconsideration within a month of the letter (13 months for a late one), then the tribunal, with the calculation asked for period by period. Whether they can take it back: for Universal Credit and New Style JSA and ESA almost always, even after their own mistake, leaving a waiver request; for Pension Credit, State Pension, PIP, DLA, Attendance Allowance, Carer's Allowance and the older income-based benefits only if you failed to report something or got it wrong, and it's for the DWP to show that; for Housing Benefit, not after an official error you couldn't have spotted. How fast: always negotiable, with the usual most from Universal Credit (15% of the standard allowance for all deductions together) and from other benefits (£14.40 a week, 2026/27), and how long the debt runs at their rate and at yours. Flags the Carer's Allowance earnings review, and the steps to take first if a letter mentions fraud. Writes the reconsideration, the appeal grounds, the waiver request and the letter for a lower rate, with a calendar file.",
+    payoff: "now",
+    models: ["burden-of-proof", "anchoring", "administrative-burden"],
+    essays: ["three-questions-in-one-letter"],
+  },
+  {
     id: "carers",
     href: "/carers",
     name: "Carer's Allowance: Can You Get It, and Can You Earn This?",
@@ -1353,8 +1365,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a flight that left you stranded, a train that was late again and the claim you never got round to, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "records"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a letter saying you were overpaid benefit, a flight that left you stranded, a train that was late again and the claim you never got round to, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "overpaid", "records"],
     compact: true,
   },
   {

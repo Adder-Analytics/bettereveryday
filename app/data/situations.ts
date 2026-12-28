@@ -2098,6 +2098,28 @@ export const situations: Situation[] = [
     essays: ["the-file-theyve-already-read"],
   },
   {
+    id: "overpaid-benefit",
+    title: "A letter says you were overpaid benefit, and you told them months ago",
+    scene:
+      "Pension Credit. A small pension from an old job started last January, and you rang that week to report it. Nothing changed. Now a letter says £2,140 was overpaid through \"failure to disclose\", and £14.40 a week will come off your payments. It has a table and a signature, and it reads like it's already decided.",
+    question: "Do I really have to pay this back, and does it have to be at their rate?",
+    models: [
+      {
+        id: "burden-of-proof",
+        move: "For Pension Credit and the other older benefits, an overpayment can only be taken back if you failed to report something and that caused it, and the DWP has to show that. \"Failure to disclose\" in the letter is their claim, not a finding. If you rang in the first week, say so, with the date.",
+      },
+      {
+        id: "anchoring",
+        move: "The weekly sum is the first number on the table, so it looks fixed. It isn't: the rate can be lowered or paused if it leaves you short. Think in months, not pounds: £14.40 a week clears £2,140 in nearly three years, and there's no interest on a slower plan.",
+      },
+    ],
+    tool: {
+      id: "overpaid",
+      move: "It splits the letter into its three decisions: whether you were overpaid, whether they can take it back for your benefit, and how fast. It dates the month to challenge, shows how long the debt runs at their rate and yours, and writes the reconsideration, a waiver request and the letter for a lower rate.",
+    },
+    essays: ["three-questions-in-one-letter"],
+  },
+  {
     id: "benefit-decision",
     title: "A benefit decision went against you",
     scene:
@@ -2820,6 +2842,7 @@ export const situationGroups: SituationGroup[] = [
       "holiday-changed",
       "file-you-havent-seen",
       "benefit-decision",
+      "overpaid-benefit",
       "repair-not-fixed",
       "rent-going-up",
       "service-charge-bill",
