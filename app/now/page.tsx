@@ -78,6 +78,28 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A letter saying £2,140 of Pension Credit was overpaid, months after the change was reported by phone.{" "}
+              <Link
+                href="/overpaid"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Benefit overpayment
+              </Link>{" "}
+              splits the letter into{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                three questions: were you overpaid, can they take it back, and how fast
+              </span>
+              , says which are open for your benefit, shows how long the debt runs at their rate and yours, and writes
+              the reconsideration, a waiver request and the letter for a lower rate. A new{" "}
+              <Link
+                href="/writing/three-questions-in-one-letter"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               Offer day named a school two buses away, and an appeal that argues the first choice is
               &ldquo;outstanding&rdquo;.{" "}
               <Link
@@ -140,30 +162,6 @@ export default function Now() {
               decision, and checks a refusal and writes the appeal. A new{" "}
               <Link
                 href="/writing/write-their-no-first"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A care worker&rsquo;s tunic in their own washing machine, 6,000
-              miles a year between clients at 25p a mile, five years of it.{" "}
-              <Link
-                href="/workcosts"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Tax back on work costs
-              </Link>{" "}
-              works out the relief for{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                every tax year a claim can still reach
-              </span>
-              {" "}(the uniform flat rate, the gap to the approved mileage rate,
-              now 55p, past weeks you had to work from home), dates the year
-              about to close, and writes the claim. A new{" "}
-              <Link
-                href="/writing/one-year-falls-off-each-april"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

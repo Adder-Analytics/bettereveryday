@@ -5387,6 +5387,69 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/admission">tool for this</a> on the site. You say which year the place is for and where you've got to. It tells you which test the panel will apply, dates the deadline in school days, shows the mistakes worth checking, tests each reason, and writes the request for the numbers and the appeal statement. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "three-questions-in-one-letter",
+    title: "Three Questions in One Letter",
+    date: "2026-12-28",
+    excerpt:
+      "Pat's letter said £2,140 overpaid, £14.40 a week from now on. It looked like one debt. It was three decisions: whether Pat was overpaid, whether the DWP could take it back, and how fast. Each had its own rule, and Pat had already won the second one without knowing it.",
+    readTime: 6,
+    tags: ["decisions", "psychology"],
+    content: `<p>Pat is 72 and gets Pension Credit. Last January a small pension from an old job started paying, about £45 a week, and Pat rang the Pension Service that week to tell them. Nothing changed. The Pension Credit kept coming at the same rate for eleven months.</p>
+
+<p>Then a letter arrived. It said Pat had been overpaid £2,140 "because you failed to disclose a change in your income", and that £14.40 a week would come out of the payments from now on. It had a reference number, a table and a signature. Pat's first thought was that there must be some mistake. The second was that it didn't matter, because the letter seemed to have settled it.</p>
+
+<p>It hadn't settled anything. That letter holds three separate decisions, and Pat could push back on two of them.</p>
+
+<h2>One letter, three decisions</h2>
+
+<p>The first is <strong>whether you were overpaid, and by how much</strong>. That's a calculation, and calculations go wrong: a change counted from the wrong date, earnings put in the wrong month, an underpayment in the same period that nobody offset. You can ask for a mandatory reconsideration within a month of the date on the letter, and then appeal to an independent tribunal.</p>
+
+<p>The second is <strong>whether they can take it back</strong>. Most people don't know this is a separate question, and the answer depends on which benefit it is.</p>
+
+<ul>
+<li><strong>Universal Credit, New Style JSA and ESA:</strong> almost any overpayment can be recovered, even one that was only the DWP's mistake. The tribunal can decide whether you were overpaid and by how much, but not whether it can be recovered. What's left is asking the DWP to waive it, which it rarely does: the Public Law Project found 75 waivers among 686,756 official-error Universal Credit debts in one year.</li>
+<li><strong>Pension Credit, State Pension, PIP, DLA, Attendance Allowance, Carer's Allowance and the older income-based benefits:</strong> an overpayment can only be recovered if you misrepresented something or failed to report a change, and that caused it. An honest mistake still counts. But if you told them and they didn't act, it's their error, and they can't recover it.</li>
+<li><strong>Housing Benefit:</strong> the council can recover almost anything, unless it was an official error and you couldn't reasonably have realised you were being paid too much.</li>
+</ul>
+
+<p>The third is <strong>how fast</strong>. The figure in the letter is a starting point, not the law. From Universal Credit, all deductions together are normally capped at 15% of your standard allowance. From the older benefits and Housing Benefit, the usual rate is £14.40 a week. Either can be lowered, or paused, if repaying means going without essentials. Off benefit, it's a repayment plan based on what you can afford.</p>
+
+<h2>Who has to prove it</h2>
+
+<p>Pat's letter said "failure to disclose". That phrase sounds like a finding. For Pension Credit, it's a claim the DWP has to make good. The <a href="/models#burden-of-proof">burden of proof</a> is on the department: it has to show what Pat failed to tell them, when, and that this caused the overpayment. Pat rang in the first week. If there's a record of the call, the failure to disclose never happened, and £2,140 of official error can't be recovered from Pat at all.</p>
+
+<p>This happens more than it should, because the letter is written as if the second question doesn't exist. It goes straight from "you were overpaid" to "this is how you'll repay it". Nothing in it says "and we have decided this is recoverable, and you can challenge that". So people answer the question the letter asks, which is how to pay, and never ask the one it skips.</p>
+
+<h2>The first rate is an anchor</h2>
+
+<p>The third question has a different trap. The rate in the letter is the first number anyone puts on the table, and first numbers stick. <a href="/models#anchoring">Anchoring</a> is the finding that an opening figure pulls every later judgement towards it, even when everyone knows it's arbitrary. A rate that arrives printed in a table looks fixed, so people either accept it or panic about it. Few ring up and offer a different one.</p>
+
+<p>The useful frame is time, not weekly pounds. At £14.40 a week, £2,140 takes about two years and ten months. At £63.73 a month, the 15% cap for a single person over 25 on Universal Credit, £1,850 takes 30 months. Benefit overpayments carry no interest, so a slower rate costs nothing extra. It only takes longer, and that's usually far better than falling behind on rent or council tax, which have real consequences.</p>
+
+<p>The one move that does cost something is ignoring it. Off benefit, the DWP can ask an employer to take it from wages, and since 2026, as a last resort and after checking what you can afford, it can take it from a bank account. A plan you agreed is always better than one imposed on you.</p>
+
+<h2>Only one of the three has a clock</h2>
+
+<p>The reason to separate the questions is that they run on different clocks. The first two have to be challenged within a month of the letter: a late request can be accepted up to 13 months with a good reason, but it's not something to rely on. The third has no deadline at all. You can ring about the rate any time, and should do it now, while the other two are being decided.</p>
+
+<p>That's the <a href="/models#administrative-burden">administrative burden</a> problem. When challenging something takes effort, people give up on whatever looks hardest, and a letter that rolls three decisions into one makes all of them look hard. Split them up and two are short letters, and the third is a phone call.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Read it as three questions.</strong> Were you overpaid and by how much? Can they take it back? How fast?</li>
+<li><strong>Ask for the calculation inside the month.</strong> Period by period: what was paid, what should have been, and why. Check the dates against your own.</li>
+<li><strong>If you told them, say when and how.</strong> For every benefit except Universal Credit and the New Style ones, that can be the end of it. Find the journal entry, the letter, the phone log.</li>
+<li><strong>If it was their mistake on Universal Credit,</strong> ask for a waiver anyway. It costs one letter.</li>
+<li><strong>Set the rate yourself.</strong> Work out your income and spending, and offer what you can keep up. A free debt adviser can help with the figures.</li>
+<li><strong>If the letter mentions fraud, an interview or a penalty,</strong> get free advice before you answer anything.</li>
+</ul>
+
+<p>The line to keep: <em>a letter that says I was overpaid is three questions, not one bill. I ask for the calculation inside the month, I say when I told them, and I agree a rate I can actually keep.</em></p>
+
+<p>There's a <a href="/overpaid">tool for this</a> on the site. You say which benefit, what caused it, and what they're taking. It tells you which of the three questions are still open for that benefit, dates the month, shows how long the debt runs at their rate and at yours, and writes the reconsideration, the waiver request and the letter asking for a lower rate. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

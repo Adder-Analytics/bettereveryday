@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1218,6 +1218,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "budget",
             note: "If money is short while you wait, put the bills side by side and see which come first.",
+          },
+        },
+      },
+      {
+        id: "overpaid",
+        label: "A letter says I was overpaid benefit, and they want it back.",
+        detail: "Universal Credit, Pension Credit, PIP, Carer's Allowance or Housing Benefit. Maybe I told them about the change, or it was their mistake.",
+        rec: {
+          toolId: "overpaid",
+          because:
+            "The letter is three decisions: whether you were overpaid and by how much, whether they can take it back, and how fast. For most benefits other than Universal Credit, an overpayment caused by their mistake can't be recovered at all, and the rate is always negotiable. It says which questions are open for your benefit, dates the month to challenge, and writes the letters.",
+          then: {
+            toolId: "budget",
+            note: "If the deductions leave you short, put the bills side by side and see which come first.",
           },
         },
       },
