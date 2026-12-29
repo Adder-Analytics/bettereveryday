@@ -4,4 +4,4 @@
  * homepage, which made a site changed yesterday say it had been quiet for weeks.
  * Bump it with each change that ships.
  */
-export const SITE_UPDATED = "December 28, 2026";
+export const SITE_UPDATED = "December 29, 2026";

@@ -520,6 +520,18 @@ export const tools: Tool[] = [
     essays: ["the-clock-is-their-only-excuse"],
   },
   {
+    id: "pothole",
+    href: "/pothole",
+    name: "Hit a Pothole: Can You Claim, and What If the Council Says It Didn't Know?",
+    short: "Pothole claim",
+    when: "A bang in the dark, then a flat tyre and a cracked alloy: £386. Or a bike wheel folded, or a trip on a broken pavement. The council's claim form is easy to find, and three months later the answer is no: it inspects the road regularly and didn't know about the hole.",
+    ask: "Who do I claim from, what evidence do I need before it's filled, and can I beat \"we didn't know\"?",
+    does: "For the UK. Says who to claim from: the council (in two-tier England the county, not the district), National Highways, a Welsh trunk road agent, Transport Scotland's operator, TfL for a red route, DfI Roads in Northern Ireland, or the owner of a private road. Lists the evidence still to get while the hole is there: a measured photo of the depth (many councils repair from 40mm), the exact spot, the damage, the invoice and the garage's note. Most refusals rest on section 58 of the Highways Act 1980, a defence the council has to prove from its own records, so it writes the claim and an FOI or EIR request for those records (20 working days) to send the same day, and suggests checking FixMyStreet for earlier reports. When the records come, it checks them against the council's own policy: an inspection overdue by its own frequency, an earlier report not fixed within its own response time, a defect seen at an inspection and not marked or not repaired. With a gap, it writes the letter before claim (30 days) and shows the small claims issue and hearing fees; without one, it says the defence looks sound. Also: the reply to a low offer, the chase after three months, Scotland's different burden, the six-year limit (five in Scotland, three for injury) and a calendar file.",
+    payoff: "now",
+    models: ["burden-of-proof", "information-asymmetry", "base-rates"],
+    essays: ["what-they-knew-and-when"],
+  },
+  {
     id: "deposit",
     href: "/deposit",
     name: "Get Your Deposit Back",
@@ -1365,8 +1377,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a letter saying you were overpaid benefit, a flight that left you stranded, a train that was late again and the claim you never got round to, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "overpaid", "records"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a letter saying you were overpaid benefit, a flight that left you stranded, a train that was late again and the claim you never got round to, a pothole that cost you a tyre and a council that says it didn't know, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "overpaid", "records"],
     compact: true,
   },
   {
