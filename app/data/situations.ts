@@ -1196,6 +1196,32 @@ export const situations: Situation[] = [
     essays: ["the-clock-is-their-only-excuse"],
   },
   {
+    id: "pothole-refused",
+    title: "A pothole cost you a tyre, and the council says it didn't know",
+    scene:
+      "A B-road after dark, a bang, and next morning a flat tyre and a cracked alloy: £386. You photographed the hole with a tape measure in it and claimed. Three months later: \"The council operates a reasonable system of inspection and was not aware of the defect. Under section 58 of the Highways Act 1980 it is not liable.\" It reads like a ruling.",
+    question: "Is that the end of it, or can I argue?",
+    models: [
+      {
+        id: "burden-of-proof",
+        move: "Section 58 is a defence the council has to prove, for that stretch of road, not a rule you have to disprove. \"We inspect regularly\" is its claim. Ask for the evidence: the policy, the inspection dates, the reports it had.",
+      },
+      {
+        id: "information-asymmetry",
+        move: "Everything that decides the claim is in the council's files, and the refusal doesn't show any of it. A records request (20 working days) closes the gap. Send it with the claim next time, not after the no.",
+      },
+      {
+        id: "base-rates",
+        move: "Councils pay about one claim in five, so a refusal is the expected first answer, not a judgement on yours. What moves the odds is specific: an overdue inspection, or an earlier report that wasn't fixed in their own time.",
+      },
+    ],
+    tool: {
+      id: "pothole",
+      move: "It writes the records request, then checks what comes back against the council's own rules. For Alex: an inspection due every three months that was six weeks overdue, and a FixMyStreet report still unfixed two weeks after the council's own 28 days ran out. Then it writes the letter before claim and shows the £50 court fee.",
+    },
+    essays: ["what-they-knew-and-when"],
+  },
+  {
     id: "deposit-deductions",
     title: "You've moved out, and the landlord wants most of your deposit",
     scene:
@@ -2825,6 +2851,7 @@ export const situationGroups: SituationGroup[] = [
       "insurance-claim-refused",
       "flight-went-wrong",
       "train-late-again",
+      "pothole-refused",
       "deposit-deductions",
       "parking-ticket",
       "speeding-letter",

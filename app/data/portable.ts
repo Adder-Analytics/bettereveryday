@@ -493,6 +493,15 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "a log of train delays to claim" : null),
   },
   {
+    key: "pothole:v1",
+    tool: "Hit a pothole: can you claim, and what if the council says it didn't know?",
+    href: "/pothole",
+    label: "Where it happened, the evidence, the claim and what the council's records showed",
+    answerNow: true,
+    subject: subjectField("place"),
+    describe: (raw) => (parse(raw) ? "a pothole claim in progress" : null),
+  },
+  {
     key: "parking:v1",
     tool: "Parking ticket: pay or appeal?",
     href: "/parking",

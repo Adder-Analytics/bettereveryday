@@ -5450,6 +5450,67 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/overpaid">tool for this</a> on the site. You say which benefit, what caused it, and what they're taking. It tells you which of the three questions are still open for that benefit, dates the month, shows how long the debt runs at their rate and at yours, and writes the reconsideration, the waiver request and the letter asking for a lower rate. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "what-they-knew-and-when",
+    title: "What They Knew, and When",
+    date: "2026-12-29",
+    excerpt:
+      "Alex's pothole claim came back with the most common answer there is: the council inspects the road and didn't know about the hole. It reads like a ruling. It's a defence the council has to prove, from records only it holds, and Alex's records showed two gaps.",
+    readTime: 6,
+    tags: ["decisions", "psychology"],
+    content: `<p>Alex hit the pothole on Mill Lane after dark in September. There was a bang, the steering pulled, and by the next morning the front tyre was flat and the alloy had a crack across one spoke. The tyre place quoted £386. Alex went back in daylight, photographed the hole with a tape measure in it (just over 50mm deep), and filled in the council's online claim form that evening.</p>
+
+<p>Three months later the answer came. "The council operates a reasonable system of highway inspection and was not aware of this defect prior to your incident. It therefore has a defence under section 58 of the Highways Act 1980 and is not liable."</p>
+
+<p>That letter goes out a lot. In 2025 councils paid out on about one pothole claim in five, according to FOI figures gathered by Confused.com. When the RAC asked nine councils why they'd refused, 74% of the refusals had used this ground: we didn't know.</p>
+
+<h2>What section 58 actually says</h2>
+
+<p>Section 41 of the Highways Act makes the highway authority maintain the road. Section 58 gives it a defence if it proves it took reasonable care to keep that part of the road safe for traffic. Two parts of that are easy to miss.</p>
+
+<p>The first is <em>proves</em>. The <a href="/models#burden-of-proof">burden of proof</a> is on the council. You don't have to show that its system is unreasonable. It has to show that its system is reasonable, and that it actually followed it.</p>
+
+<p>The second is <em>that part of the road</em>. The courts have said the defence is about the stretch where the accident happened, not the council's network as a whole. A fine policy for the county doesn't help if Mill Lane missed its inspection.</p>
+
+<p>In practice the defence is a handful of documents. They are the inspection policy, which says how often each kind of road should be checked; the inspection log for that stretch; any reports of the defect, with dates; and the council's response times for defects of different sizes. If those line up, the defence usually works. A pothole that opened between two proper inspections, and that nobody reported, is the claim councils win, and fairly.</p>
+
+<h2>The records are on their side of the desk</h2>
+
+<p>The refusal letter says none of this. It gives the council's conclusion and leaves out the evidence for it. That's <a href="/models#information-asymmetry">information asymmetry</a> at its simplest. Everything that decides the claim is in the council's files, and the person on the other side has only the conclusion. So most people take the conclusion as the answer and stop.</p>
+
+<p>But those files aren't private. Inspection logs and defect reports are information a public authority holds about the state of a road. You can ask for them under the Freedom of Information Act or the Environmental Information Regulations, and the council has 20 working days to answer. Most people don't think of it until after the refusal, and that's three months lost. The better time is the day you claim. Send the claim to the claims team and a records request to the information team, and the records arrive about when the decision does.</p>
+
+<p>Alex had done that, more by luck than plan, and the records came a week after the refusal. They showed two things.</p>
+
+<ul>
+<li><strong>The inspection was overdue.</strong> The council's own policy put Mill Lane in a category inspected every three months. The last inspection before the incident was in early May. The next was due by early August, and none had happened by the September evening Alex hit the hole.</li>
+<li><strong>It had been reported.</strong> Someone had reported the hole on FixMyStreet six weeks before. The council's own response time for a defect of that depth was 28 days, which had run out more than two weeks before the incident.</li>
+</ul>
+
+<p>Either one would have damaged the defence. Together they left "we didn't know" with nothing to stand on. The council's own documents showed that it should have known, and that it did.</p>
+
+<h2>One in five is the start, not your odds</h2>
+
+<p>The one-in-five figure is worth knowing for a different reason. It's a <a href="/models#base-rates">base rate</a>: across all claims, most fail. That tells you a refusal is the expected first answer, so getting one says little about your claim in particular. It doesn't tell you your own chances. Those depend on facts the average hides, and the records are where those facts are. A claim with an overdue inspection and an unfixed report is not an average claim.</p>
+
+<p>The base rate also cuts the other way. If the records show a timely inspection, no earlier report and nothing seen, the defence is probably sound. Then the honest answer is that a court claim is a gamble. It's a smallish one, since the issue fee on £386 is £50 and you get it back if you win, but most people in that position would rather let it go. The point of asking is to find out which kind of claim you have, not to assume you've got the good kind.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Measure it before they fill it.</strong> A photo with a ruler down into the hole and another across it. Many councils treat 40mm as the depth that needs repair, and once the hole is filled, your photo is the only record of how deep it was.</li>
+<li><strong>Report it the same day,</strong> and search FixMyStreet and the council's map for earlier reports. A dated report from before your incident is the strongest thing a claim can have.</li>
+<li><strong>Claim from the right authority.</strong> That's usually the council, and in two-tier areas the county council. It's National Highways for most motorways and major A roads in England, and DfI Roads in Northern Ireland.</li>
+<li><strong>Ask for the records the same day.</strong> The policy and the road's category in it, a year of inspections there, every report of the defect, and the response times.</li>
+<li><strong>Read the refusal as a claim, not a ruling.</strong> Check it against what their records actually show. With a gap, send a letter before claim with 30 days to pay. Without one, weigh it honestly.</li>
+</ul>
+
+<p>Scotland works differently: there's no section 58, and it's for you to show the council knew or ought to have known. The records are the evidence there too.</p>
+
+<p>The line to keep: <em>measure it before they fill it, report it the same day, and ask for the records with the claim, not after the refusal.</em></p>
+
+<p>There's a <a href="/pothole">tool for this</a> on the site. You say where it was, what hit it and where the claim has got to. It says who to claim from and what evidence is still missing, and it writes the claim and the records request. When the records come, it checks them against the council's own policy and writes the letter before claim. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

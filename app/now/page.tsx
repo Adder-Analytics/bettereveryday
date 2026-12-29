@@ -78,6 +78,29 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A £386 tyre and wheel, and a refusal that says the council inspects the road and didn&rsquo;t know.{" "}
+              <Link
+                href="/pothole"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Pothole claim
+              </Link>{" "}
+              writes the claim and{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the request for their inspection records, to send the same day
+              </span>
+              , then checks what comes back against the council&rsquo;s own policy: an overdue inspection, an earlier
+              report not fixed in time, a defect seen and passed. It writes the letter before claim and shows the court
+              fee. A new{" "}
+              <Link
+                href="/writing/what-they-knew-and-when"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A letter saying £2,140 of Pension Credit was overpaid, months after the change was reported by phone.{" "}
               <Link
                 href="/overpaid"
@@ -138,30 +161,6 @@ export default function Now() {
               the complaint and the Rail Ombudsman summary. A new{" "}
               <Link
                 href="/writing/the-clock-is-their-only-excuse"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A request to work 8 to 4 for the school run, and a two-line no:
-              &ldquo;we need full cover.&rdquo;{" "}
-              <Link
-                href="/flexible"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Flexible working
-              </Link>{" "}
-              lists the reasons an employer is likeliest to give for what
-              you&rsquo;re asking and{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the answer to put in first
-              </span>
-              , writes the request with a trial offered, dates the two-month
-              decision, and checks a refusal and writes the appeal. A new{" "}
-              <Link
-                href="/writing/write-their-no-first"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
