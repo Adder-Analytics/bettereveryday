@@ -2124,6 +2124,32 @@ export const situations: Situation[] = [
     essays: ["the-file-theyve-already-read"],
   },
   {
+    id: "lost-money",
+    title: "There might be money of yours somewhere, and you don't know where",
+    scene:
+      "A friend at work found £2,600 in a Child Trust Fund she'd never heard of. You were born in 2003 too. You've also had three jobs since school, and moved twice. You've never had savings, so it feels like there can't be anything to find, and a text last month said a firm could \"release your fund\" for a fee.",
+    question: "Is there anything to find, and how do I look without paying someone?",
+    models: [
+      {
+        id: "defaults",
+        move: "Most lost money was never chosen. HMRC opened a Child Trust Fund for every child born from September 2002 to January 2011, and since 2012 employers have enrolled staff into pensions by default. The default made the account; nothing defaults it back to you.",
+      },
+      {
+        id: "administrative-burden",
+        move: "The searches are free, but each asks for details from years ago: the address then, the name then, the employer's name then. Gather them once and every form takes minutes.",
+      },
+      {
+        id: "sludge",
+        move: "Firms that charge to find a Child Trust Fund or pension are selling a free form. HMRC writes about Child Trust Funds only by post; a text saying yours is ready is a scam.",
+      },
+    ],
+    tool: {
+      id: "unclaimed",
+      move: "For Sam: a Child Trust Fund (born in the window, never claimed), a pension from the warehouse job (after auto-enrolment, over 22), Premium Bonds prizes sent to the family home, and credit on the first flat's energy account. Eight free searches, each with what it needs, and the letters.",
+    },
+    essays: ["search-by-who-you-were"],
+  },
+  {
     id: "overpaid-benefit",
     title: "A letter says you were overpaid benefit, and you told them months ago",
     scene:
@@ -2870,6 +2896,7 @@ export const situationGroups: SituationGroup[] = [
       "file-you-havent-seen",
       "benefit-decision",
       "overpaid-benefit",
+      "lost-money",
       "repair-not-fixed",
       "rent-going-up",
       "service-charge-bill",

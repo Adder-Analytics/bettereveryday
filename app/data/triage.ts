@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "unclaimed", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1316,6 +1316,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "challenge",
             note: "If it's a benefit decision, the one-month reconsideration deadline doesn't wait for the file.",
+          },
+        },
+      },
+      {
+        id: "unclaimed",
+        label: "I might have money somewhere I've lost track of, or someone who died might.",
+        detail: "A Child Trust Fund, a pension from an old job, an old bank account or Premium Bonds, credit on an old energy account.",
+        rec: {
+          toolId: "unclaimed",
+          because:
+            "Lost money is filed under the details that were true at the time: the old address, the old name, the old employer. It collects those once, lists the free searches likeliest first (a Child Trust Fund if you were born from September 2002 to January 2011, a pension for each job after auto-enrolment), says what each needs, writes the letters and dates the chase.",
+          then: {
+            toolId: "pension",
+            note: "Found a pension and thinking of taking money from it? Work out the tax first.",
           },
         },
       },

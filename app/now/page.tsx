@@ -78,6 +78,28 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              Born in 2003, three jobs since school, two moves, and no idea there was a Child Trust Fund.{" "}
+              <Link
+                href="/unclaimed"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Lost money
+              </Link>{" "}
+              takes the old names, addresses and employers once and turns them into{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                a list of free searches, likeliest first
+              </span>
+              : the Child Trust Fund, a pension for each job after auto-enrolment, old accounts, Premium Bonds prizes,
+              energy credit. It writes the letters, dates the chase, and has a mode for executors. A new{" "}
+              <Link
+                href="/writing/search-by-who-you-were"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A £386 tyre and wheel, and a refusal that says the council inspects the road and didn&rsquo;t know.{" "}
               <Link
                 href="/pothole"
@@ -138,29 +160,6 @@ export default function Now() {
               , dates the deadline in school days, and writes the statement. A new{" "}
               <Link
                 href="/writing/why-this-school-not-school"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              An annual season at £5,104, and five delays in five weeks that
-              never got claimed because each felt like pennies.{" "}
-              <Link
-                href="/train"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Train delays
-              </Link>{" "}
-              prices each one to the penny, keeps a log with{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the day each claim runs out
-              </span>
-              , adds up what a year of them is worth, and writes the refund,
-              the complaint and the Rail Ombudsman summary. A new{" "}
-              <Link
-                href="/writing/the-clock-is-their-only-excuse"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

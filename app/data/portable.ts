@@ -646,6 +646,14 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the subject access request you were tracking" : null),
   },
   {
+    key: "unclaimed:v1",
+    tool: "Money you've lost track of: is some of it yours, and where do you look?",
+    href: "/unclaimed",
+    label: "Old names, addresses and employers, what you once had, and where each search has got to",
+    answerNow: true,
+    describe: (raw) => (parse(raw) ? "a search for lost money in progress" : null),
+  },
+  {
     key: "carfinance:v1",
     tool: "Car on finance: hand it back, sell it, or keep paying, and are you owed commission?",
     href: "/carfinance",

@@ -1000,6 +1000,18 @@ export const tools: Tool[] = [
     essays: ["the-file-theyve-already-read"],
   },
   {
+    id: "unclaimed",
+    href: "/unclaimed",
+    name: "Money You've Lost Track Of: Is Some of It Yours, and Where Do You Look?",
+    short: "Lost money",
+    when: "You were born in 2004 and someone mentions a Child Trust Fund you've never heard of. Or you've had six jobs and can name the pension from one of them. Or you married, moved four times, and have a feeling there was a building society book once. Or a parent has died, and nobody knows what they had or where.",
+    ask: "Is there money of mine (or theirs) sitting somewhere, and how do I find it without paying anyone?",
+    does: "For the UK. Collects the old names, addresses and employers once, because every free search is filed under the details that were true at the time, and turns them into a list of searches, likeliest first, each with what to have to hand, what comes back and how long it takes. A Child Trust Fund for anyone born 1 September 2002 to 2 January 2011 (HMRC's free form; average about £2,310; about 827,000 unclaimed). A workplace pension for each past employer, through the Pension Tracing Service, marked likely for jobs after auto-enrolment at 22 or over (the average lost pot is about £6,220). Old bank, building society and NS&I accounts through My Lost Account, once per name. Premium Bonds prizes (about 2.85 million unclaimed). Credit left on old energy accounts (Ofgem says it can be claimed at any time). Shares and uncashed dividends through the registrar, old life policies and endowments, a deposit that never came back, and tax overpaid. Mark each search asked, found or nothing there, and it dates the chase, with a calendar file. Writes the letters to a pension scheme, an old energy supplier, a bank and a Child Trust Fund provider, and a search sheet to keep beside you. For an executor: the Death Notification Service, a year of redirected post, pension death benefits, and the twelve months Premium Bonds stay in the draws. Warns about paid finders and the scam texts that copy all of this.",
+    payoff: "now",
+    models: ["defaults", "administrative-burden", "sludge"],
+    essays: ["search-by-who-you-were"],
+  },
+  {
     id: "flexible",
     href: "/flexible",
     name: "Flexible Working: Ask So It's Hard to Refuse, and What If They Say No?",
@@ -1377,8 +1389,8 @@ export const toolGroups: ToolGroup[] = [
     id: "money-letters",
     title: "A letter, bill or message wants money — or you're owed some",
     blurb:
-      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a letter saying you were overpaid benefit, a flight that left you stranded, a train that was late again and the claim you never got round to, a pothole that cost you a tyre and a council that says it didn't know, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, or an organisation quoting a file about you that you've never seen. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
-    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "overpaid", "records"],
+      "A parking ticket, a speeding letter, a catch-up bill, an energy bill you've fallen behind on, more debts than money to pay them, a council tax reminder, a mortgage payment you can't make, a tax return due, a collector chasing an old debt, a court claim form, a bailiff's letter, a benefit decision that went against you, a letter saying you were overpaid benefit, a flight that left you stranded, a train that was late again and the claim you never got round to, a pothole that cost you a tyre and a council that says it didn't know, a package holiday changed, cancelled or not as booked, a purchase that went wrong, a phone or broadband contract that went up, slowed down or stopped working, an insurance claim turned down, a message that wants paying now, money lost to a scam the bank won't pay back, an organisation quoting a file about you that you've never seen, or money of yours (or of someone who died) sitting in an account, a pension or a Child Trust Fund under an old name or address. Each comes with a rule most people don't know and a deadline that won't wait. These turn the rule into a number, a letter you can send and the date to send it by.",
+    toolIds: ["scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "parking", "speeding", "catchup", "energy", "budget", "counciltax", "mortgage", "taxreturn", "collector", "claim", "bailiff", "challenge", "overpaid", "records", "unclaimed"],
     compact: true,
   },
   {
