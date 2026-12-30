@@ -5511,6 +5511,61 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/pothole">tool for this</a> on the site. You say where it was, what hit it and where the claim has got to. It says who to claim from and what evidence is still missing, and it writes the claim and the records request. When the records come, it checks them against the council's own policy and writes the letter before claim. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "search-by-who-you-were",
+    title: "Search by Who You Were",
+    date: "2026-12-30",
+    excerpt:
+      "Sam had never had savings, so there was nothing to find. There was a Child Trust Fund, a pension and some Premium Bonds prizes, all filed under an address Sam hadn't lived at for years. Lost money is rarely lost. It's filed under who you used to be.",
+    readTime: 5,
+    tags: ["decisions", "psychology"],
+    content: `<p>Sam is 23, works in a warehouse, and has never had savings. When a friend at work said she'd found £2,600 in a Child Trust Fund, Sam's first thought was that it couldn't apply. "I've never put money anywhere. What would there be to find?"</p>
+
+<p>Quite a lot, as it turned out, and none of it was money Sam had decided to save.</p>
+
+<h2>Money nobody chose</h2>
+
+<p>Every child born in the UK between 1 September 2002 and 2 January 2011 got a Child Trust Fund, with at least £250 paid in by the government. Where a parent never picked a provider, HMRC opened one itself. In 2026 HMRC said about 827,000 of these accounts had matured, at 18, and hadn't been claimed. The average was about £2,310.</p>
+
+<p>Pensions work the same way. Since auto-enrolment began in 2012, employers have had to put staff aged 22 or over earning more than £10,000 a year into a pension unless they opt out. Most people don't opt out, which was the point. It's the clearest success there is for <a href="/models#defaults">defaults</a>: millions of people now save who never chose to. But the default runs only one way. It opens the pot when you start a job. Nothing closes it, or follows you, when you leave. The Pensions Policy Institute counted more than three million lost pots in 2026, averaging about £6,220.</p>
+
+<p>Sam's warehouse job started at 21 and went past 22, so a pension there is close to certain. A grandparent bought Premium Bonds once, and any prize letters went to the family home. The first flat's energy was on a direct debit that ran ahead of the bills. None of it was a decision, and that's why none of it was remembered.</p>
+
+<h2>It isn't lost. It's misfiled.</h2>
+
+<p>The odd thing about lost money is that almost none of it is lost. The pension scheme knows exactly what it holds. The bank knows the balance to the penny. NS&amp;I knows which bond won. What they've lost is <em>you</em>, because they filed it under the details you gave them at the time: the address you had then, the surname you had then, the employer's name before it was bought.</p>
+
+<p>So the free searches all work on old details. The Pension Tracing Service searches by the employer's name as it was. My Lost Account, which covers more than 70 banks and building societies as well as NS&amp;I, matches on old addresses and old names. An old energy supplier needs the address and the dates you lived there. Search under who you are today and most of it won't turn up.</p>
+
+<p>That's the whole trick, and it's why the searches feel harder than they are. Each form is a few minutes. What takes the time is remembering: the flat in 2022, the name on the account before the wedding, what the supermarket was called before the takeover. That's <a href="/models#administrative-burden">administrative burden</a>, the learning cost and not the compliance cost, and it works as a filter. Nobody designed it, but it still decides who gets their money back. The fix is to do the remembering once. Write the list of old addresses, old names and old employers on one page, and every form after that is copying.</p>
+
+<h2>The fee for a free form</h2>
+
+<p>Where there's friction, someone sells a way round it. Firms offer to find your Child Trust Fund, or "release" an old pension, for a fee or a share. The HMRC form is free. So is the Pension Tracing Service. So is My Lost Account. That's <a href="/models#sludge">sludge</a> turned into a business: the friction is real, and the fix for sale is one you could get free.</p>
+
+<p>The scams copy the real thing. HMRC writes about Child Trust Funds only by post, so a text saying yours is ready is fake. Ofgem doesn't contact anyone about old energy credit. A cold call offering to move a pension you'd forgotten about is a warning in itself. Some old pensions carry guarantees that a transfer would throw away, so find out what it is before you move it.</p>
+
+<h2>No clock, but a cost</h2>
+
+<p>Most of the deadlines on this site are legal ones. This kind of money mostly has none. A matured Child Trust Fund stays the holder's. A Premium Bonds prize can be claimed at any time. A bank account that's been dormant for fifteen years can pass to the Reclaim Fund and still be claimed back through the bank. Ofgem says closed-account credit can be claimed at any time.</p>
+
+<p>That sounds like a reason to leave it. It's the opposite. With no deadline, nothing will ever make it urgent, so it waits for ever. Meanwhile an old pension can be paying charges while you don't look at it, and each year the trail gets colder: firms merge, the post stops, the people who'd remember die. The one real clock comes after a death. Premium Bonds stay in the draws for twelve months from the date of death, and then have to be cashed in.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Write the trail down once:</strong> every address since childhood, every name you've used, every employer with the years and what it was called then.</li>
+<li><strong>Born from September 2002 to January 2011?</strong> Use HMRC's free Find a Child Trust Fund form. The reply names the provider, usually within three weeks.</li>
+<li><strong>Every job after 2012 where you were 22 or over:</strong> look up the employer's name on the Pension Tracing Service, then write to the scheme.</li>
+<li><strong>Run My Lost Account once for each name,</strong> listing every old address. It covers NS&amp;I, so it also finds Premium Bonds with a lost holder's number.</li>
+<li><strong>Ask each old energy supplier</strong> whether the closed account was left in credit.</li>
+<li><strong>Pay nobody,</strong> and treat any text or call about money waiting for you as a scam until you've checked it yourself.</li>
+</ul>
+
+<p>The line to keep: <em>search by who you were, every old name, address and employer, and never pay anyone to find what's free to find.</em></p>
+
+<p>There's a <a href="/unclaimed">tool for this</a> on the site. You give it your date of birth, your old addresses and names, and your past employers. It lists the searches, likeliest first, with what each needs and what comes back. It writes the letters and dates the chase, and there's a mode for an executor looking for what someone left. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
