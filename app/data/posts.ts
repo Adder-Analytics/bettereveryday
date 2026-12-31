@@ -5566,6 +5566,63 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/unclaimed">tool for this</a> on the site. You give it your date of birth, your old addresses and names, and your past employers. It lists the searches, likeliest first, with what each needs and what comes back. It writes the letters and dates the chase, and there's a mode for an executor looking for what someone left. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "write-for-the-report",
+    title: "Write for the Report",
+    date: "2026-12-31",
+    excerpt:
+      "Priya's first objection to next door's extension was about the view, the house price and the builders. None of it could be weighed. The decision is a report an officer writes, with a section that answers each objection. The letter that works is the one that can be copied into it.",
+    readTime: 5,
+    tags: ["decisions", "psychology"],
+    content: `<p>The letter from the council came on a Tuesday. Priya's neighbours at number 14 had applied for a two-storey side and rear extension, and she had 21 days to comment. She wrote her objection that evening, and it was heartfelt. The extension would ruin the view from the garden. It would knock thousands off her house. The building work would go on for months, and the street was narrow enough already.</p>
+
+<p>Every one of those points would have been set aside.</p>
+
+<h2>Who reads it</h2>
+
+<p>Most people picture a planning decision as a vote: a committee of councillors, a room full of objectors, a count of the letters. For a house extension, that's almost never how it works. The decision is made by a planning officer, and the officer writes a report. Somewhere in it is a section headed something like "Representations", which lists the points neighbours raised and answers each one. Then comes the assessment, and then the recommendation.</p>
+
+<p>That report is the real audience for your letter. Since 31 October 2026 it's even more so in England. Under the new national scheme of delegation, householder applications have to be decided by officers. The old triggers that sent a case to committee, such as a set number of objections or a ward councillor calling it in, no longer apply to them. A petition with forty names on it becomes one line in the report: "40 objections were received, raising concerns about character and amenity." One precise letter can become a paragraph, and sometimes a condition.</p>
+
+<p>The officer is also bound by what the law lets them weigh, which is "material planning considerations". Those include privacy, daylight, whether a wall would be overbearing, noise from a new use, parking and road safety, the character of the street, trees, flooding, heritage and wildlife. They don't include your view (there's no right to one in planning), your house price, the boundary, the shared wall, a covenant in your deeds, who the applicant is, or the disruption of building work. These matter, but they're private matters, so the officer has to note them and move on. Priya's whole first draft was in that second list.</p>
+
+<h2>What's obvious to you isn't on the drawings</h2>
+
+<p>When Priya finally opened the drawings, the real problems were there. There was a new first-floor window in the side wall, serving a bedroom, about eight metres from her own bedroom window. The rear of the extension ran four metres deep at two storeys, right on the boundary and just south of her kitchen, whose only window faced that way.</p>
+
+<p>She already knew both of these. She could picture the wall from the sink. That's the trap. The psychologists Thomas Gilovich, Kenneth Savitsky and Victoria Medvec called it the <a href="/models#illusion-of-transparency">illusion of transparency</a>: we overestimate how much of what we know and feel is visible to other people. "It will be overbearing" feels like a complete thought when you're standing in the kitchen. To an officer reading plans at a desk, with a site visit spent on the applicant's side of the fence, it's a general worry.</p>
+
+<p>What turns it into something they can use is what the drawings can't show: which window, which room, how far, how high, which way it faces. Then add the council's own test. Most councils have a design guide for extensions. A common rule is that a new wall shouldn't cross a 45-degree line drawn from the middle of the nearest window of a habitable room. Another looks for around 21 metres between facing windows. "The rear wall fails the council's 45-degree test from my kitchen window, which is the only window in the room" is a sentence an officer can check, and quote.</p>
+
+<p>Then invite them to see it from your side. Officers can ask to visit a neighbour's property, and many will if offered. Ten minutes at your kitchen window does more than a page of adjectives.</p>
+
+<h2>Ask for what they can give</h2>
+
+<p>The <a href="/models#base-rates">base rate</a> is the other thing a first draft ignores. In England, about 88% of planning applications are granted. An officer who finds harm usually doesn't refuse. They negotiate amended plans, or approve with conditions. So a letter that only asks for refusal is betting against nearly nine in ten. A letter that says what would overcome the objection gives the officer something to do.</p>
+
+<p>For Priya that meant three things. The side window should be obscure-glazed and fixed shut below 1.7 metres. The first floor should be shortened so it passes the 45-degree test. And the building work should be limited to set hours. That last one is the builders point, turned into something a council can attach to a permission. None of them is a defeat. The window condition alone fixes the thing that would have bothered her every night for twenty years.</p>
+
+<p>That's <a href="/models#bargaining-in-the-shadow">bargaining in the shadow</a> of the decision. Once you know which of your points the council can weigh, you also know what's worth raising with the neighbours over the fence, before anyone writes anything.</p>
+
+<h2>The window is the window</h2>
+
+<p>There's one more reason to get the letter right the first time: there's no second go. Neighbours have no right of appeal against a planning permission anywhere in the UK. The only challenge is a judicial review, which needs a legal error, not a different judgment, and has to be brought within weeks. If the applicant appeals a refusal of a house extension in England, the inspector reads what you sent the first time, and nobody can add anything. The 21 days on the letter (14 in Northern Ireland) are the time you have. Most councils will still read a late comment if it's in before the decision. None has to.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Open the drawings,</strong> not just the description. The elevations show the windows. The plans show depth and distance to the boundary.</li>
+<li><strong>Find the council's design guide for extensions</strong> and the test it uses, then say how this scheme fails it.</li>
+<li><strong>Measure and photograph</strong> from the room and the garden that would be affected.</li>
+<li><strong>Write numbered points, one harm each:</strong> what, where, how far, and the planning words for it (overlooking, loss of light, overbearing).</li>
+<li><strong>Leave out what can't count,</strong> and take it where it belongs: the Party Wall Act for the shared wall, the title for a covenant, environmental health for noise at 7am.</li>
+<li><strong>End with what you'd accept,</strong> and invite the officer round.</li>
+</ul>
+
+<p>The line to keep: <em>write the paragraph you want to see in the officer's report: the harm, measured, in their terms, and the condition that would fix it.</em></p>
+
+<p>There's a <a href="/planning">tool for this</a> on the site. You tick what's worrying you and it sorts what counts from what doesn't, saying where each private matter goes instead. It asks for the specifics, dates the deadline, and writes the letter in the officer's terms, ending with the conditions you'd accept. It also covers a grant, an appeal and building without permission. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
