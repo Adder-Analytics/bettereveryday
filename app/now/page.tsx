@@ -78,6 +78,29 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              A council letter: next door wants a two-storey extension, and you have 21 days.{" "}
+              <Link
+                href="/planning"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Planning next door
+              </Link>{" "}
+              sorts what the officer can weigh (privacy, light, a wall that looms) from what they must set aside (the view,
+              the house price, the builders), asks for{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                which window, which room, how far
+              </span>
+              , and writes the objection in the officer&rsquo;s terms, ending with the conditions you&rsquo;d accept. It
+              covers a grant, an appeal and building without permission too. A new{" "}
+              <Link
+                href="/writing/write-for-the-report"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               Born in 2003, three jobs since school, two moves, and no idea there was a Child Trust Fund.{" "}
               <Link
                 href="/unclaimed"
@@ -144,29 +167,7 @@ export default function Now() {
               </Link>{" "}
               goes with it.
             </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              Offer day named a school two buses away, and an appeal that argues the first choice is
-              &ldquo;outstanding&rdquo;.{" "}
-              <Link
-                href="/admission"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                School place appeal
-              </Link>{" "}
-              says which test the panel applies, checks for a mistake first, tests each reason against{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                why this school and not the one offered
-              </span>
-              , dates the deadline in school days, and writes the statement. A new{" "}
-              <Link
-                href="/writing/why-this-school-not-school"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-</ul>
+          </ul>
         </section>
 
         {/* What it's built on — the principles that decide what gets built and,

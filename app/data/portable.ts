@@ -618,6 +618,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the service charge bill you were checking" : null),
   },
   {
+    key: "planning:v1",
+    tool: "A planning application next door: object, and what actually counts?",
+    href: "/planning",
+    label: "The application, where it's got to, what worries you and the specifics, and the conditions you'd accept",
+    describe: (raw) => (parse(raw) ? "the planning application you were responding to" : null),
+  },
+  {
     key: "holiday:v1",
     tool: "Package holiday: changed, cancelled or ruined — what are you owed?",
     href: "/holiday",

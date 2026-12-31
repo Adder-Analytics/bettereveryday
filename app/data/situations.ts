@@ -2102,6 +2102,32 @@ export const situations: Situation[] = [
     essays: ["delay-cap-or-delete"],
   },
   {
+    id: "planning-next-door",
+    title: "Next door wants to build, and you have 21 days to say something",
+    scene:
+      "A letter from the council: your neighbours have applied for a two-storey side and rear extension. Your first draft says it'll ruin the view, knock thousands off the house, and the builders will be a nightmare. Three other neighbours have said they'll sign a petition. You haven't opened the drawings.",
+    question: "What do I write that will actually make a difference?",
+    models: [
+      {
+        id: "illusion-of-transparency",
+        move: "You can see the problem from your kitchen; the officer will see drawings and the street. \"It will be overbearing\" feels self-evident to you and reads as a general worry to them. Which window, which room, how far, how high: that's what makes it visible to someone who wasn't there. Then invite them round.",
+      },
+      {
+        id: "base-rates",
+        move: "About 88% of planning applications in England are granted. A letter that only asks for refusal is betting against that. One that also says what would make it acceptable (obscure glass, a shorter first floor) gives the officer something they can actually do.",
+      },
+      {
+        id: "bargaining-in-the-shadow",
+        move: "Every conversation with the neighbour happens in the shadow of what the officer would decide. Know which of your points the council can weigh, and you know what's worth asking them to change before anyone writes anything.",
+      },
+    ],
+    tool: {
+      id: "planning",
+      move: "For Priya: the view, the price and the builders come out (the builders become a condition on hours). What goes in is a side window 8m from her bedroom and a 4m wall that fails the council's 45-degree test from her only kitchen window, with obscure glass and a shorter first floor as the fix, and an invitation to see it from her side. Comment by the date on the letter.",
+    },
+    essays: ["write-for-the-report"],
+  },
+  {
     id: "file-you-havent-seen",
     title: "They keep quoting a file you've never seen",
     scene:
@@ -2900,6 +2926,7 @@ export const situationGroups: SituationGroup[] = [
       "repair-not-fixed",
       "rent-going-up",
       "service-charge-bill",
+      "planning-next-door",
       "notice-to-leave",
       "council-turned-away",
       "redundancy-offer",

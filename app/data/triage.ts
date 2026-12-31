@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "unclaimed", "repairs", "rent", "notice", "homeless", "servicecharge", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "unclaimed", "repairs", "rent", "notice", "homeless", "servicecharge", "planning", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1344,6 +1344,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "budget",
             note: "If the bill lands on top of other arrears, see which come first.",
+          },
+        },
+      },
+      {
+        id: "planning",
+        label: "A neighbour has applied for planning permission, or is building something.",
+        detail: "A council letter or a notice on a lamp post about an extension, a house in a garden or a change of use; or it's already granted, or being built with no permission.",
+        rec: {
+          toolId: "planning",
+          because:
+            "The decision is an officer's report that answers each objection, and only planning harm counts: privacy, light, a wall that looms, noise, parking, the look of the street. It sorts your worries into what counts and what doesn't (and where the rest goes instead), dates the 21 days, and writes the letter in the officer's terms, ending with the conditions you'd accept. It also covers a grant, an appeal and building without permission.",
+          then: {
+            toolId: "crux",
+            note: "Want to talk to them before it turns into letters? Find where you actually disagree.",
           },
         },
       },

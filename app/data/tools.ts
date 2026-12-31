@@ -988,6 +988,18 @@ export const tools: Tool[] = [
     essays: ["delay-cap-or-delete"],
   },
   {
+    id: "planning",
+    href: "/planning",
+    name: "A Planning Application Next Door: Object, and What Actually Counts?",
+    short: "Planning next door",
+    when: "A letter from the council, or a notice on a lamp post: next door wants a two-storey extension, the house behind wants to build in its garden, or the place over the road wants to become an HMO. You have 21 days, and your first draft is about the view, the house price and the builders. Or it's already granted, or it's being built and nobody applied.",
+    ask: "What can the council actually weigh, what do I write, and by when?",
+    does: "For England, Wales, Scotland and Northern Ireland. The decision is an officer's report that lists each objection and answers it, so it sorts what's worrying you into what the officer can weigh (privacy, light, a wall that looms, noise from the use, parking, the street's character, trees, flooding, heritage, wildlife) and what must be set aside (the view, the house price, the boundary and party wall, the building work, a covenant, who's applying), saying where each private matter goes instead: the Party Wall Act, the title, environmental health. Asks for the specifics that make a point usable, which window, which room, how far, how high, and writes the objection in that order, ending with the change or conditions you'd accept (obscure glass, no balcony, a smaller first floor, building hours, no further extensions) and an invitation to see it from your side, because most applications are granted (about 88% in England). Dates the 21 days (14 in Northern Ireland). Handles England's larger-home-extension notice (only light, privacy and overbearing count, 42 days or it's allowed), a late comment, a grant (no neighbour appeal; judicial review within six weeks, or about three months in Scotland and Northern Ireland; a complaint and the ombudsman for a process fault), a refusal, an applicant's appeal (no new comments on England's householder appeals; usually five weeks otherwise), and building without permission (the enforcement report; ten years in England from 25 April 2024). Notes that from 31 October 2026 officers decide householder applications in England and objection counts no longer send them to committee.",
+    payoff: "now",
+    models: ["illusion-of-transparency", "base-rates", "bargaining-in-the-shadow"],
+    essays: ["write-for-the-report"],
+  },
+  {
     id: "records",
     href: "/records",
     name: "Your Records: Get What They Hold on You, and What If They Don't Reply?",
@@ -1395,10 +1407,10 @@ export const toolGroups: ToolGroup[] = [
   },
   {
     id: "renting",
-    title: "Renting and your home: repairs, the rent, a notice to leave, the deposit, the council, the service charge",
+    title: "Your home: repairs, the rent, a notice to leave, the deposit, the council, the service charge, the extension next door",
     blurb:
-      "The landlord won't fix the damp, is putting the rent up, wants the home back, or is keeping the deposit, or you're about to lose your home and need the council. Or you own a flat on a lease and the service charge bill has a roof in it nobody mentioned. The rules for renters in England changed on 1 May 2026, and social tenants now have Awaab's Law. These check where you stand, date what matters, and write the letter.",
-    toolIds: ["repairs", "rent", "notice", "homeless", "deposit", "servicecharge"],
+      "The landlord won't fix the damp, is putting the rent up, wants the home back, or is keeping the deposit, or you're about to lose your home and need the council. Or you own a flat on a lease and the service charge bill has a roof in it nobody mentioned. Or a planning notice says next door wants to build a two-storey wall along your fence. The rules for renters in England changed on 1 May 2026, and social tenants now have Awaab's Law. These check where you stand, date what matters, and write the letter.",
+    toolIds: ["repairs", "rent", "notice", "homeless", "deposit", "servicecharge", "planning"],
   },
   {
     id: "work",
