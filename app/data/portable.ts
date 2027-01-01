@@ -761,6 +761,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the Universal Credit months you were planning around" : null),
   },
   {
+    key: "care:v1",
+    tool: "Help at home: get the council to assess, and what counts?",
+    href: "/care",
+    label: "Who it's for, what's hard and how, where it's got to, and what caring is doing to you",
+    describe: (raw) => (parse(raw) ? "the care assessment you were asking for" : null),
+  },
+  {
     key: "carehome:v1",
     tool: "Paying for a care home: who should pay, and how long does the money last?",
     href: "/carehome",

@@ -120,6 +120,7 @@ const essayGroups: EssayGroup[] = [
       "same-money-different-tax",
       "the-pound-that-costs-86",
       "sign-it-on-a-good-day",
+      "as-if-you-werent-there",
       "the-house-question",
       "the-month-with-two-paydays",
       "the-figure-you-would-get-anyway",

@@ -1778,6 +1778,32 @@ export const situations: Situation[] = [
     essays: ["sign-it-on-a-good-day"],
   },
   {
+    id: "care-at-home",
+    title: "After Christmas at Mum's: she's not managing, she says she's fine, and you're already doing it all",
+    scene:
+      "Joan is 84 and lives alone. Over Christmas you found a nearly empty fridge, a bath she can't get out of, and that one of two falls left her on the kitchen floor for three hours. She says she's fine. You already drive over three times a week for the shopping, washing and cleaning, around a full-time job, and you're not sleeping. You haven't asked the council because they'll only say she has you.",
+    question: "Will the council do anything, and what do I say?",
+    models: [
+      {
+        id: "counterfactual-baseline",
+        move: "What the assessor sees is Joan with you. The need is Joan without you. The law agrees: eligibility is decided as if no carer were there, and what you're willing and able to keep doing comes in only at the plan. Describe the week you'd have if you stopped.",
+      },
+      {
+        id: "response-shift",
+        move: "\"I'm fine\" is measured against a yardstick that has moved for two years. Ask what happens instead: how long the wash takes, when the last fall was, what's in the fridge on day three.",
+      },
+      {
+        id: "administrative-burden",
+        move: "The first call often ends with a leaflet. The duty to assess doesn't depend on her money or your help, so put the request in writing, in the test's words, and date a chaser.",
+      },
+    ],
+    tool: {
+      id: "care",
+      move: "For Joan: five of the ten outcomes, each with how it's hard (meals only with help, washing unsafe and all morning, falls, a home kept going by you, nobody to see). The letter asks for her needs to be assessed as if you weren't there, says you can't keep up the current level, asks for your own carer's assessment, an OT, and a date within ten working days. Her savings don't stop it, and the house isn't counted.",
+    },
+    essays: ["as-if-you-werent-there"],
+  },
+  {
     id: "care-home-house",
     title: "A parent can't go home from hospital, and the family is talking about selling the house",
     scene:
@@ -2949,6 +2975,7 @@ export const situationGroups: SituationGroup[] = [
       "child-maintenance-figure",
       "carers-allowance-limit",
       "parent-forgetting",
+      "care-at-home",
       "care-home-house",
       "no-will-unmarried",
       "parent-wont-claim",

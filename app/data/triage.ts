@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "unclaimed", "repairs", "rent", "notice", "homeless", "servicecharge", "planning", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "unclaimed", "repairs", "rent", "notice", "homeless", "servicecharge", "planning", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "care", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1064,6 +1064,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "carers",
             note: "If you're caring 35 hours a week or more, check Carer's Allowance and its earnings limit.",
+          },
+        },
+      },
+      {
+        id: "care",
+        label: "Someone I look after is struggling at home, and we haven't asked the council, or it said no.",
+        detail: "Meals, washing, falls, the stairs; or you're doing it all and can't keep it up. Or they're in hospital and discharge is coming.",
+        rec: {
+          toolId: "care",
+          because:
+            "The council must assess anyone who may need care, whatever their money, and the house isn't counted for care at home. The test counts doing something only with help, or with pain, risk or far too slowly, as \"can't\", and it's carer-blind: your help doesn't count against them. It sorts what's hard into the ten areas the law lists, writes the request in those words with a carer's assessment for you, and handles the delay, the \"not eligible\" and the discharge.",
+          then: {
+            toolId: "attendance",
+            note: "Over State Pension age and needing help with personal care? Attendance Allowance isn't means-tested, and the form asks the same questions.",
           },
         },
       },

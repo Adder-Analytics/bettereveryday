@@ -5623,6 +5623,67 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/planning">tool for this</a> on the site. You tick what's worrying you and it sorts what counts from what doesn't, saying where each private matter goes instead. It asks for the specifics, dates the deadline, and writes the letter in the officer's terms, ending with the conditions you'd accept. It also covers a grant, an appeal and building without permission. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "as-if-you-werent-there",
+    title: "As If You Weren't There",
+    date: "2027-01-01",
+    excerpt:
+      "Sarah does her mother's shopping, washing and cleaning three times a week, and hasn't asked the council for help because they'll only say Joan has her. The law says the opposite: needs are judged as if no carer were there. On the counterfactual baseline, the legal meaning of \"unable\", and describing the week you'd have if you stopped.",
+    readTime: 6,
+    tags: ["decisions", "psychology"],
+    content: `<p>Sarah spent Christmas at her mother's. Joan is 84 and lives alone in the house she's had for forty years. Between the mince pies, Sarah noticed things. The fridge held a pint of milk and some ham two weeks past its date. Joan hadn't had a bath since September, because she couldn't get out of it, and was washing at the sink, which took most of the morning. She mentioned, in passing, that she'd had two falls since October, and that after the second she'd been on the kitchen floor for three hours until a neighbour heard her.</p>
+
+<p>Joan says she's fine. Sarah already drives over three times a week, forty minutes each way, around a full-time job. She does the shopping, the washing and the cleaning, and she isn't sleeping. She hasn't asked the council for anything. "They'll only say she has me," she says. "And anyway, she's got savings. It's means-tested."</p>
+
+<p>Both halves of that are wrong, and the first is wrong in an interesting way.</p>
+
+<h2>The fridge is full because of Sarah</h2>
+
+<p>Imagine a social worker visiting on a Thursday, the day after Sarah's been. The fridge is stocked. The kitchen is clean. The washing is folded. Joan, who has dressed for the visit and is having a good hour, says she manages. What the visitor is looking at is not Joan's life. It's Joan's life plus Sarah.</p>
+
+<p>That's a problem with a name. Every judgement that something is or isn't needed is a comparison with a world you can't see: the same person, the same week, without the thing. The statistician Donald Rubin built modern causal inference on it in 1974: each case has two potential outcomes, with and without, and you only ever observe one. The mistake is to treat the one you can see as the baseline. I've called it the <a href="/models#counterfactual-baseline">counterfactual baseline</a>. It's why a flood wall that works makes floods look rare, and why the quiet January of 2000 was taken as proof the millennium bug had been hype. The better the support works, the less it seems to be needed.</p>
+
+<p>Families are full of flood walls. And the people who are the wall are the least likely to count themselves, because what they do doesn't feel like "care". It's just Thursday.</p>
+
+<h2>The law already corrects for it</h2>
+
+<p>Here's the part Sarah doesn't know. In England, the Care Act 2014 and its statutory guidance say that a person's needs are assessed whether or not a carer is meeting them. The assessment is, in the jargon, carer-blind. Only afterwards, when the council draws up a care and support plan, does it ask what the carer is <em>willing</em> and <em>able</em> to keep doing. Both words matter. Sarah can say what she won't keep doing, as well as what she can't.</p>
+
+<p>So "they'll only say she has me" has it backwards. The right way to describe Joan's needs is as if Sarah weren't there. What wouldn't get done if she stopped tomorrow? That's the need. What she chooses to carry on with is a separate conversation, and it's one she gets to have.</p>
+
+<p>Sarah also has her own right to an assessment, as a carer, under a different section of the same Act, with its own test: whether caring is damaging her health or stopping her working, sleeping, or seeing anyone. She doesn't need Joan's agreement to ask for it.</p>
+
+<h2>"Can't" is bigger than it sounds</h2>
+
+<p>The national test in England has three parts. The needs come from a physical or mental impairment or illness, and frailty counts. Because of them the person is unable to achieve two or more of ten outcomes listed in the regulations: managing nutrition; personal hygiene; toilet needs; being appropriately clothed; using the home safely; keeping a habitable home; relationships; work, training or volunteering; using local facilities and transport; and caring for a child. And as a result there's a significant impact on their wellbeing.</p>
+
+<p>The word that does the work is "unable", and the regulations define it more widely than anyone does at a kitchen table. It includes being able to do something only with help, where prompting and supervision count. It also includes doing it alone but with significant pain, distress or anxiety; doing it alone in a way that endangers your health or safety; and doing it alone but taking significantly longer than would normally be expected.</p>
+
+<p>Run Joan through that and "I'm fine" comes apart. She can wash, but not safely, and it takes all morning: unable. She can move around the house, until she falls: unable. She eats, but only what Sarah brings: unable. The house is habitable because Sarah cleans it: unable, once you take Sarah out of the picture, which the law says you must. She sees nobody but Sarah and the postman: that's relationships. That's five, against a threshold of two.</p>
+
+<p>The gap between Joan's "fine" and the legal "unable" is the <a href="/models#response-shift">response shift</a> I wrote about in <a href="/writing/what-i-manage-means">What "I Manage" Means</a>: after two years of slow decline, the yardstick has moved. The cure is the same. Don't ask how she is. Ask what happens, how long it takes, and when the last fall was.</p>
+
+<h2>The money comes later</h2>
+
+<p>The other half of Sarah's reason, "it's means-tested", is true but beside the point. The duty to assess applies whatever the council thinks of the person's money, and the assessment is free. For care at home, the house isn't counted at all. Below £14,250 in savings, savings aren't counted either. Above £23,250 Joan would pay for her own care, but the council must still assess her, and if asked must arrange the care itself, often at a better rate than she'd find alone. Some things are free whatever the money: equipment and small adaptations up to £1,000, such as rails and a bath seat, and up to six weeks of reablement. None of it starts until someone asks.</p>
+
+<p>That's the <a href="/models#administrative-burden">administrative burden</a> at work. The first phone call often ends with a leaflet, and a leaflet feels like an answer. So put the request in writing, in the words of the test, and put a date in the calendar for chasing it.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Describe the week without you.</strong> If you stopped tomorrow, what wouldn't get done? Write that down, not what gets done now.</li>
+<li><strong>Use the ten outcomes,</strong> and for each one say how it's hard: only with help, with pain or distress, unsafely, or far too slowly.</li>
+<li><strong>Keep a diary for a week,</strong> nights included. The assessment is one visit on what may be a good day.</li>
+<li><strong>Say what you're not willing or able to keep doing.</strong> It belongs in the plan, and you're allowed to say it.</li>
+<li><strong>Ask for a carer's assessment</strong> for yourself in the same letter.</li>
+<li><strong>Get the decision in writing,</strong> with reasons. If it says "not eligible", challenge it need by need.</li>
+</ul>
+
+<p>The line to keep: <em>describe the worst day, as if no one were helping, in the words of the test.</em></p>
+
+<p>There's a <a href="/care">tool for this</a> on the site. You tick what's hard and say how, and it sorts it into the ten outcomes, says whether the national test looks met, and writes the request with a carer's assessment for you. It also handles a delay, a "not eligible", a care plan that leaves a need out, and a hospital discharge. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
