@@ -78,6 +78,29 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              After Christmas at Mum&rsquo;s: an empty fridge, a bath she can&rsquo;t get out of, and &ldquo;I&rsquo;m fine&rdquo;.{" "}
+              <Link
+                href="/care"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Care at home
+              </Link>{" "}
+              sorts what&rsquo;s hard into the ten areas the law lists, asks how (help, pain, risk, time), and writes the
+              request for a council assessment in the test&rsquo;s words, with the rule that matters most:{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                needs are judged as if the family weren&rsquo;t helping
+              </span>
+              . It asks for a carer&rsquo;s assessment for you, and handles a delay, a &ldquo;not eligible&rdquo; and a
+              hospital discharge. A new{" "}
+              <Link
+                href="/writing/as-if-you-werent-there"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               A council letter: next door wants a two-storey extension, and you have 21 days.{" "}
               <Link
                 href="/planning"
@@ -139,28 +162,6 @@ export default function Now() {
               fee. A new{" "}
               <Link
                 href="/writing/what-they-knew-and-when"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A letter saying £2,140 of Pension Credit was overpaid, months after the change was reported by phone.{" "}
-              <Link
-                href="/overpaid"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Benefit overpayment
-              </Link>{" "}
-              splits the letter into{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                three questions: were you overpaid, can they take it back, and how fast
-              </span>
-              , says which are open for your benefit, shows how long the debt runs at their rate and yours, and writes
-              the reconsideration, a waiver request and the letter for a lower rate. A new{" "}
-              <Link
-                href="/writing/three-questions-in-one-letter"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay
