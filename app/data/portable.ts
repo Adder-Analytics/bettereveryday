@@ -590,6 +590,13 @@ export const STORES: StoreDescriptor[] = [
     describe: (raw) => (parse(raw) ? "the power of attorney you were working out" : null),
   },
   {
+    key: "badge:v1",
+    tool: "Blue Badge: do you qualify, and what do you write?",
+    href: "/badge",
+    label: "Who it's for, the benefits that count, the journey from the car to the door, and where the application has got to",
+    describe: (raw) => (parse(raw) ? "the Blue Badge application you were writing" : null),
+  },
+  {
     key: "pip:v1",
     tool: "PIP: could you get it, and what do you write?",
     href: "/pip",

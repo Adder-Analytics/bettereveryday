@@ -5684,6 +5684,75 @@ export const posts: Post[] = [
 
 <p>There's a <a href="/care">tool for this</a> on the site. You tick what's hard and say how, and it sorts it into the ten outcomes, says whether the national test looks met, and writes the request with a carer's assessment for you. It also handles a delay, a "not eligible", a care plan that leaves a need out, and a hospital discharge. Nothing is sent anywhere.</p>`,
   },
+  {
+    slug: "from-the-car-to-the-door",
+    title: "From the Car to the Door",
+    date: "2027-01-02",
+    excerpt:
+      "Margaret wrote \"can walk about 200 yards\" on her Blue Badge form, because she once could. Leo's mother attached his autism diagnosis. Both were refused, and both forms described the wrong thing. On why \"how far can you walk?\" gets a best-day answer, why a diagnosis isn't evidence of a journey, and what to write instead.",
+    readTime: 6,
+    tags: ["decisions", "psychology"],
+    content: `<p>Margaret is 71 and has COPD. The Blue Badge form asked how far she could walk, and she wrote "about 200 yards". That was true, in a way. Three years ago she walked to the post box and back most days. It was also the distance she'd walk if she had to: the day the car was blocked in, the day the lift was broken.</p>
+
+<p>The council refused on the papers. "The information provided does not demonstrate very considerable difficulty walking."</p>
+
+<p>Last week she paced the distance from a parking space to the supermarket door. It was 40 metres. She stopped twice to get her breath, used a trolley to lean on inside, and afterwards sat in the car for ten minutes before she could drive home. None of that was on the form.</p>
+
+<h2>Three answers to a different question</h2>
+
+<p>"How far can you walk?" sounds like a question with one answer. It gets three, and none of them is the one the assessor needs.</p>
+
+<p>The first is the distance you <em>once</em> walked. Slow decline moves the yardstick: the psychologists Mirjam Sprangers and Carolyn Schwartz called it <a href="/models#response-shift">response shift</a>, and it's why people who are getting worse often rate themselves the same. "About 200 yards" was Margaret's number in 2023, and she never updated it, because nobody updates a number they don't measure.</p>
+
+<p>The second is the distance you <em>could</em> walk, on your best day, if you had to. People answer capacity questions with their ceiling. It feels honest, and understating feels like lying. But the ceiling isn't the test.</p>
+
+<p>The third is what happens on the way. The stops, the breathlessness, the pain, the speed, the ten minutes in the car. That's the one that decides it, and it's the one the question doesn't ask.</p>
+
+<h2>What the test is actually about</h2>
+
+<p>In England the Blue Badge has two routes. The first needs no test at all: some people qualify from a benefit they already get, such as 8 points or more for moving around in PIP, or the higher mobility rate of DLA. More on that below.</p>
+
+<p>The second is "subject to further assessment", and for walking the words are "very considerable difficulty whilst walking". Councils look at the distance, but also at the speed, the pain, the breathlessness, the balance, the way of walking, the need for an aid or someone's arm, and how long it takes to recover. The journey in question is the one from a vehicle to a destination, and the assessor's unstated question is whether it can be done reliably, and then done again on the way back.</p>
+
+<p>Read that way, Margaret's supermarket trip is very considerable difficulty. Under 50 metres before stopping; breathless; slow; a long recovery. Her form said a number from three years ago.</p>
+
+<h2>A diagnosis is not a journey</h2>
+
+<p>Leo is six and autistic. He has no sense of danger from traffic, and twice this year he has pulled free in a car park and run between moving cars. His mother wrote "autism, ADHD" on the form and attached the diagnosis letter from the paediatrician.</p>
+
+<p>Since 2019 the criteria in England have included people who can't make any journey without a risk of serious harm to their health or safety, or without very considerable psychological distress. It was written for children like Leo. But a diagnosis says what a condition is called, and the test asks what happens in the car park. Plenty of autistic children walk calmly from the car to the door, and the assessor knows it. The diagnosis letter, however good, answers a question nobody asked.</p>
+
+<p>What answers it is the incident. On 3 October, in the Tesco car park, he pulled his hand free and ran between two moving cars. He has to be held on to from the moment the car door opens. A school report or a safety plan that says the same. That's evidence of a journey.</p>
+
+<h2>The desk is a filter</h2>
+
+<p>Margaret's refusal came from a desk check, a reading of the form and whatever was attached. Councils use them because most applications are clear one way or the other. The Local Government and Social Care Ombudsman has said, more than once, that this is fine as a filter, and not fine as the whole decision. In one case it put it plainly: desk assessments can identify applicants who are clearly eligible or clearly ineligible, but they "cannot be the sole basis for deciding eligibility for all applicants". In another it found fault because the council hadn't offered a face-to-face assessment.</p>
+
+<p>So a refusal on the papers isn't a verdict on Margaret's lungs. It's a verdict on her form. That's the <a href="/models#administrative-burden">administrative burden</a> at work: the refusal reads as an answer, and many people stop there. The reply is to ask for the reasons, describe the journey this time, and ask to be seen in person. There's no statutory appeal in England, but there is a reconsideration, a complaint and the ombudsman.</p>
+
+<h2>The score that doesn't count</h2>
+
+<p>One more trap, because it catches people who've done everything right. In England, PIP points open the badge without a test in two ways: 8 or more for moving around, or exactly 10 points for planning and following journeys, the descriptor for someone who can't make any journey because of overwhelming psychological distress. Twelve points in that same activity, for someone who can't follow even a familiar route without another person, doesn't count automatically. It's a higher score that doesn't open the door.</p>
+
+<p>Wales and Scotland do count 12 points. In England, the same evidence usually gets there through the further assessment instead. But you have to know to send it, and people who see "12 points" on their award letter reasonably assume they're done.</p>
+
+<p>Part of why this matters so much is that the badge is a <a href="/models#gateway-value">gateway</a>. It's worth far more than the parking. It's whether the surgery, the school gate and the hospital are reachable at all.</p>
+
+<h2>What to do</h2>
+
+<ul>
+<li><strong>Measure the distance this week.</strong> Walk from a parking space to a shop door with a phone counting steps, and count the stops. Memory says further.</li>
+<li><strong>Describe a typical day and a bad day,</strong> and how many days are bad. Not the best day, and not the day you had no choice.</li>
+<li><strong>Describe what happens on the way:</strong> the stops, the pain, the breath, the speed, the arm you hold, the time in the car afterwards.</li>
+<li><strong>For a journey that's unsafe or overwhelming, describe an incident with a date,</strong> not the diagnosis. Ask whoever wrote the diagnosis to describe the incident too.</li>
+<li><strong>Check the award letter</strong> for the points in each mobility activity. In England, 12 for planning journeys isn't automatic; apply under further assessment with the same evidence.</li>
+<li><strong>If a desk says no, ask for the reasons and to be seen in person.</strong></li>
+</ul>
+
+<p>The line to keep: <em>describe the journey from the car to the door on a typical day, not the diagnosis and not the best day.</em></p>
+
+<p>There's a <a href="/badge">tool for this</a> on the site. It checks the automatic routes for your nation first, flags the score that doesn't count, then asks what happens on the journey and writes it in the criteria's words. It also writes the chaser and the reconsideration, and dates the renewal. Nothing is sent anywhere.</p>`,
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
