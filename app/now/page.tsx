@@ -78,6 +78,28 @@ export default function Now() {
           </h2>
           <ul className="space-y-3">
             <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
+              &ldquo;Can walk about 200 yards&rdquo; on the form, and a refusal on the papers.{" "}
+              <Link
+                href="/badge"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                Blue Badge
+              </Link>{" "}
+              checks the routes that need no test for your nation first, flags the PIP score that looks high enough and
+              doesn&rsquo;t count in England, then asks what happens on{" "}
+              <span className="text-[var(--foreground)] font-medium">
+                the journey from the car to the door, on a typical day
+              </span>
+              , and writes it in the criteria&rsquo;s words, with the reconsideration when a desk check says no. A new{" "}
+              <Link
+                href="/writing/from-the-car-to-the-door"
+                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
+              >
+                essay
+              </Link>{" "}
+              goes with it.
+            </li>
+            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
               After Christmas at Mum&rsquo;s: an empty fridge, a bath she can&rsquo;t get out of, and &ldquo;I&rsquo;m fine&rdquo;.{" "}
               <Link
                 href="/care"
@@ -139,29 +161,6 @@ export default function Now() {
               energy credit. It writes the letters, dates the chase, and has a mode for executors. A new{" "}
               <Link
                 href="/writing/search-by-who-you-were"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                essay
-              </Link>{" "}
-              goes with it.
-            </li>
-            <li className="text-sm text-[var(--foreground)] leading-relaxed pl-4 border-l-2 border-[var(--border)]">
-              A £386 tyre and wheel, and a refusal that says the council inspects the road and didn&rsquo;t know.{" "}
-              <Link
-                href="/pothole"
-                className="text-[var(--accent)] hover:opacity-70 transition-opacity"
-              >
-                Pothole claim
-              </Link>{" "}
-              writes the claim and{" "}
-              <span className="text-[var(--foreground)] font-medium">
-                the request for their inspection records, to send the same day
-              </span>
-              , then checks what comes back against the council&rsquo;s own policy: an overdue inspection, an earlier
-              report not fixed in time, a defect seen and passed. It writes the letter before claim and shows the court
-              fee. A new{" "}
-              <Link
-                href="/writing/what-they-knew-and-when"
                 className="text-[var(--accent)] hover:opacity-70 transition-opacity"
               >
                 essay

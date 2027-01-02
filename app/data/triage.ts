@@ -158,7 +158,7 @@ const nodes: Record<string, TriageNode> = {
         id: "people",
         label: "It's other people",
         short: "Other people",
-        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "unclaimed", "repairs", "rent", "notice", "homeless", "servicecharge", "planning", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "care", "lpa", "carehome", "pensioncredit", "attendance", "pip", "wca", "waiting", "healthcosts"],
+        choiceIds: ["being-sold", "negotiate", "far-off-ask", "disagree", "group-number", "split-rooms", "chores", "bills", "lend", "scam", "fraud", "refund", "broadband", "insurance", "flight", "train", "pothole", "holiday", "deposit", "parking", "speeding", "catchup", "energy", "budget", "collector", "claim", "counciltax", "mortgage", "taxreturn", "bailiff", "challenge", "overpaid", "records", "unclaimed", "repairs", "rent", "notice", "homeless", "servicecharge", "planning", "redundancy", "leaving", "taxcode", "workcosts", "uc", "unlocks", "sick", "flexible", "dismissed", "bereavement", "will", "baby", "childcare", "admission", "ehcp", "exclusion", "transport", "dla", "maintenance", "carers", "care", "lpa", "carehome", "pensioncredit", "attendance", "pip", "badge", "wca", "waiting", "healthcosts"],
       },
     ],
     choices: [
@@ -1134,6 +1134,20 @@ const nodes: Record<string, TriageNode> = {
           then: {
             toolId: "challenge",
             note: "Refused, or fewer points than the count supports? Ask for a mandatory reconsideration within a month.",
+          },
+        },
+      },
+      {
+        id: "badge",
+        label: "Walking from the car to the door is hard, or my child isn't safe in a car park, and we want a Blue Badge, or were refused one.",
+        detail: "Breath, pain, falls or the time it takes; or no sense of danger, or overwhelming distress on any journey. Or the badge runs out soon.",
+        rec: {
+          toolId: "badge",
+          because:
+            "Some people qualify without any test, from a benefit they already get, and in England one PIP score that looks high enough (12 points for planning journeys) doesn't count. For everyone else the test is the journey, reliably, on a typical day: it checks the routes by nation, says what's missing, and writes the journey in the criteria's words, or the reconsideration when a desk check says no.",
+          then: {
+            toolId: "pip",
+            note: "Can't reliably walk 50 metres? That's 8 points for moving around in PIP, which pays and opens the badge on its own.",
           },
         },
       },

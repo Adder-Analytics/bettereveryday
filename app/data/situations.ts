@@ -1778,6 +1778,28 @@ export const situations: Situation[] = [
     essays: ["sign-it-on-a-good-day"],
   },
   {
+    id: "blue-badge-refused",
+    title: "Refused a Blue Badge on the papers, when every trip to the shop means stopping for breath",
+    scene:
+      "Margaret is 71 and has COPD. She wrote \"can walk about 200 yards\" on the form, because she once could, and the council refused after a desk check: no very considerable difficulty walking. Last week, 40 metres from the car to the supermarket door, she stopped twice for breath, leaned on a trolley inside, and sat in the car for ten minutes before she could drive home.",
+    question: "Is it worth asking again, and what do I say this time?",
+    models: [
+      {
+        id: "response-shift",
+        move: "\"About 200 yards\" is the yardstick from three years ago. Measure the distance this week, count the stops, and write down the ten minutes in the car afterwards.",
+      },
+      {
+        id: "administrative-burden",
+        move: "A refusal on the papers feels like a verdict. It's a filter: ask for the reasons and to be seen in person, because the ombudsman has said a desk check can't decide a case that isn't clear-cut.",
+      },
+    ],
+    tool: {
+      id: "badge",
+      move: "For Margaret: under 50 metres, breathless, slow, a long recovery: very considerable difficulty walking on the further assessment route. The reconsideration asks for an in-person mobility assessment, says the test is more than distance, and replaces \"200 yards\" with last week's trip, dated, stops and all.",
+    },
+    essays: ["from-the-car-to-the-door"],
+  },
+  {
     id: "care-at-home",
     title: "After Christmas at Mum's: she's not managing, she says she's fine, and you're already doing it all",
     scene:
@@ -2981,6 +3003,7 @@ export const situationGroups: SituationGroup[] = [
       "parent-wont-claim",
       "parent-says-i-manage",
       "pip-it-depends",
+      "blue-badge-refused",
       "uc-health-form",
       "nhs-waiting-referral",
       "nhs-penalty-letter",
